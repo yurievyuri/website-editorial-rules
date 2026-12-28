@@ -1,4 +1,4 @@
-# Website text rules · version 3.1
+# Website text rules · version 3.2
 
 Edition of 28 December 2026. Instructions for the writer, human or model, and for the editor. They work for any project, service and language. Anything specific to one project goes into its project card, not here. Evidence and links live separately in [Evidence and sources](SOURCES.md). You don't need them to write a text.
 
@@ -12,7 +12,7 @@ Edition of 28 December 2026. Instructions for the writer, human or model, and fo
 
 ## How to use the rules
 
-Start here and open modules by task. Within your route, apply version 3.1 in full.
+Start here and open modules by task. Within your route, apply version 3.2 in full.
 
 | Task | Sequence |
 |---|---|
@@ -75,7 +75,7 @@ Fill it in once. Before each text, check whether the service or the price has ch
 | Markets and languages | Countries and languages in order of importance, and what confirms demand. No data: take the order from Priority markets |
 | Service | What it does, what it doesn't, price, limits, countries. Where this is known from and as of what date |
 | Main action | Sign-up, trial or booking, the link, how it is measured |
-| Language and tone | Formal or informal address, two samples of good text |
+| Language and tone | [Form of address](LOCALIZATION.md#form-of-address) in each language, polite by default. Two samples of good text |
 | Author and review | Name, experience, author page, who reviews, conflicts of interest |
 | Published pages | Address and need of each page |
 | Channels | Where pages and followers already exist, who answers questions, how much time there is |

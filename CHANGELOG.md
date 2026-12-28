@@ -2,6 +2,11 @@
 
 The rules have a version such as 3.1. The plugin adds a third number, which grows with each release: 3.1.2 is the second set of fixes to rules 3.1. Install or update the plugin to get the newest one.
 
+## 3.2.0 · 28 December 2026
+
+- Localization: the reader is addressed politely by default, with the right form and an example for 12 languages and variants. Polish uses Państwo or a sentence with no address, not "wy".
+- Quality gate: Q12 also checks that one form of address is used everywhere.
+
 ## 3.1.3 · 28 December 2026
 
 - Added this changelog, a [guide for changes](CONTRIBUTING.md) and an automatic run of the tests on every pull request.

@@ -1,4 +1,4 @@
-# Localization · 3.1
+# Localization · 3.2
 
 [Routes and priorities](CORE.md)
 
@@ -28,20 +28,47 @@ Compare terms and typical questions with two independently written local texts. 
 | Group | Language and market | hreflang code | What to watch |
 |---|---|---|---|
 | 1 | English, general | `en` | One spelling standard. Separate US and UK versions if prices or laws differ |
-| 1 | Spanish, Latin America | `es` | Neutral: ustedes, computadora, celular. Each country has its own prices and laws |
-| 1 | Spanish, Spain | `es-ES` | vosotros, ordenador, móvil. A text for Mexico looks foreign here, and the other way round |
+| 1 | Spanish, Latin America | `es` | Neutral: usted and ustedes, computadora, celular. Each country has its own prices and laws |
+| 1 | Spanish, Spain | `es-ES` | ordenador, móvil, and vosotros if the site is informal. A text for Mexico looks foreign here, and the other way round |
 | 1 | Portuguese, Brazil | `pt-BR` | A site language of its own: the Spanish version doesn't replace it. Address with você |
-| 1 | German | `de` | Choose du or Sie and keep to it. Check Austria and Switzerland |
-| 1 | French | `fr` | Choose tu or vous. Check Belgium, Switzerland and Canada |
-| 1 | Italian | `it` | Choose tu or Lei |
+| 1 | German | `de` | Sie by default. Check Austria and Switzerland |
+| 1 | French | `fr` | vous by default. Check Belgium, Switzerland and Canada |
+| 1 | Italian | `it` | Lei by default |
 | 2 | Polish, Dutch, Romanian, Czech, Portuguese for Portugal | `pl`, `nl`, `ro`, `cs`, `pt-PT` | Write together with the rest if the site has the language. If not, add after group 1 |
 
 - An article comes out in all the site's languages at once. For how, see [An article in every language](#an-article-in-every-language). The group shows what to check first and which language to add if it's missing.
 - The site's languages include Spanish for Latin America and Brazilian Portuguese. The exception is a service that doesn't work there: record the reason.
-- A Latin American country gets its own version (`es-MX`, `es-AR`, `es-CO`) when the price, law, payment or examples differ. Don't multiply the same words for five countries. Argentina uses vos, which the regional version doesn't have.
+- A Latin American country gets its own version (`es-MX`, `es-AR`, `es-CO`) when the price, law, payment or examples differ. Don't multiply the same words for five countries. Informal texts in Argentina use vos, which the regional version doesn't have.
 - Google doesn't support the code `es-419`. Mark the general version `es`.
 - Before writing, check that the service is available in the country: interface language, currency, payment method, support. If it isn't, don't promise sign-up.
 - Base local conclusions on data from that market. For shared studies, keep the real country and sample. A Mexican example proves nothing about Chile.
+
+### Form of address
+
+Address the reader politely in every language that has a polite form. English doesn't show the difference, so choose the form before writing and don't take it from the English version. Polite doesn't mean the same pronoun everywhere: a literal copy of the Russian "вы" sounds wrong in Polish.
+
+| Language | Polite form | Example | What to avoid |
+|---|---|---|---|
+| Russian | вы, lowercase | Выберите время и подтвердите запись. | ты. A capital Вы on a public page |
+| Ukrainian | ви, lowercase | Виберіть час і підтвердьте запис. | ти |
+| Polish | Państwo with a third-person verb, or a sentence with no address | Mogą Państwo wybrać termin. Wystarczy wybrać termin i potwierdzić wizytę. | wy to one reader, "Pan/Pani" with a slash, past forms that guess the gender: wybrałeś |
+| Czech | vy | Vyberte čas a potvrďte rezervaci. | ty |
+| German | Sie, Ihr | Wählen Sie eine Uhrzeit und bestätigen Sie den Termin. | du |
+| French | vous | Choisissez une heure et confirmez le rendez-vous. | tu |
+| Italian | Lei, usually only in the verb | Scelga un orario e confermi l'appuntamento. | tu |
+| Spanish | usted, usually only in the verb | Elija una hora y confirme la cita. | tú, vos, vosotros |
+| Portuguese, Portugal | Third-person verb without a pronoun | Escolha uma hora e confirme a marcação. | tu, and the word você, which many find rude |
+| Portuguese, Brazil | você, the ordinary neutral form | Escolha um horário e confirme o agendamento. | A stiff "o senhor / a senhora" |
+| Dutch | u, uw | Kies een tijd en bevestig uw afspraak. | je, jouw |
+| Romanian | Second person plural, dumneavoastră | Alegeți o oră și confirmați programarea. | tu |
+
+1. **Another language:** find its usual polite form in local texts and add a row. In Swedish, Danish and Norwegian, websites address readers with du, so don't invent a polite form there.
+2. **Informal address** is possible if the owner chose it for this site and language. Many sites in Poland, Italy, Spain and Latin America use it. Record the choice in the project card. If nothing is recorded, write politely.
+3. **One form everywhere:** heading, text, FAQ, description, buttons, form hints, emails and the page after the button. Buttons may keep the form usual for the interface, such as Zapisz in Polish.
+4. **An invented or quoted dialogue** keeps the form natural for its speakers.
+5. **When you update an old page,** don't mix the two forms. Change the whole page or keep its form and tell the owner.
+
+No native speaker has checked the examples. They show the form of address, not finished wording.
 
 ### An article in every language
 
@@ -51,7 +78,7 @@ The facts are shared, and each language has its own text.
 2. **Main version.** Complete steps 4–8 in one language, usually the one with more sources. Don't start the others while it has critical remarks.
 3. **From scratch for each language:** main query, title, H1, description, address, FAQ questions, story, examples, prices, laws, links to sources and related pages.
 4. **Write the text** from the plan and register instead of translating sentence by sentence. Sections may change if the local reader needs something else. Keep the values and strength of shared conclusions. Check regional conditions separately.
-5. **A separate pass per language:** the language card, then numbers and limitations against the register. A check by the same model remains a self-check.
+5. **A separate pass per language:** the language card, the [form of address](#form-of-address) in every sentence, then numbers and limitations against the register. A check by the same model remains a self-check.
 6. **A native speaker** first reads risky topics, main pages and languages where errors were found before. Mark the rest "not checked by a native speaker" in the appendix.
 7. **Release.** Finished versions come out together. A version with a critical error stays back and doesn't hold up the others. Set hreflang only to existing pages and update it when the next one is added.
 8. **The topic doesn't suit a country** (another law, no service): don't make that version, and record the reason. An empty copy is worse than none.
@@ -65,7 +92,7 @@ The facts are shared, and each language has its own text.
 Once for each pair of language and country. Spanish for Spain and Spanish for Mexico are two pairs.
 
 1. Find three to five good texts of the same genre by native speakers.
-2. Record the form of address, whether jokes and calls to action fit, and the format of dates, numbers and prices.
+2. Record the [form of address](#form-of-address), whether jokes and calls to action fit, and the format of dates, numbers and prices.
 3. Collect queries afresh in local search. Don't translate keywords.
 4. List five to ten phrases that give away a literal translation.
 5. Take local examples, prices, units and laws. Write in that language from the start instead of translating a finished text.

@@ -4,7 +4,7 @@ A page can read smoothly and still be useless: the figure has no source, the adv
 
 They work for any site and language. Whatever is specific to your project goes into a short project card, not into the rules.
 
-**Current version:** 3.1, 28 December 2026. See [what changed](CHANGELOG.md) and [how to suggest a change](CONTRIBUTING.md).
+**Current version:** 3.2, 28 December 2026. See [what changed](CHANGELOG.md) and [how to suggest a change](CONTRIBUTING.md).
 
 ## What changes in the text
 
@@ -75,7 +75,7 @@ The sample is a trial text, so the script lists what still blocks its release. I
 
 ## What we know about the result
 
-On 28 December 2026 we compared these rules with a much shorter version on six pairs of texts. The full rules won two pairs, the short ones won one, and three had no winner. That is too few to prove that either is better, and all the judges were AI models. We kept the full rules because the short version failed three of the five conditions set in advance. The [report](pilot/REPORT.md) has the details.
+On 28 December 2026 we compared version 3.1 of these rules with a much shorter version on six pairs of texts. The full rules won two pairs, the short ones won one, and three had no winner. That is too few to prove that either is better, and all the judges were AI models. We kept the full rules because the short version failed three of the five conditions set in advance. The [report](pilot/REPORT.md) has the details.
 
 Nobody has measured yet how the rules affect traffic or sign-ups. Record your own baseline before you change a page, as [Measurement](rules/MEASUREMENT.md) describes.
 

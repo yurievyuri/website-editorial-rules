@@ -27,6 +27,7 @@ These rules apply because the project owner decided so, not because they are pro
 - The emphasis is on sites outside Russia in any language. Russia is not a priority.
 - The priority is all main European languages and Latin America.
 - Articles are written in all languages at once.
+- The reader is addressed politely in every language that has a polite form.
 
 ## Search and AI systems
 
@@ -115,6 +116,8 @@ Not checked: LinkedIn's rules (the open page didn't contain what we needed), Tel
 | Platforms differ within the region | GWI survey, second quarter of 2026, by retellings: [Brazil](https://bizolaunch.com/social-media-platforms-brazil) WhatsApp 94.3%, Instagram 90.4%, YouTube 74.6%. [Mexico](https://sentirsocial.com/en/blog/redes-sociales-mas-usadas-en-mexico) Facebook 91.6%, WhatsApp 90.4%, TikTok 79.0% | Share of people who use them, not visits to sites | Observation |
 | Don't use `es-419` | [Google](https://developers.google.com/search/docs/specialty/international/localized-versions): an ISO 639-1 language and an ISO 3166-1 country are supported, `es-419` and `EU` aren't. A separate address is advised for a general language version. hreflang links are mutual | The code is common in other software | Platform |
 | Spain and Latin America separately | [vosotros and ustedes](https://en.wikipedia.org/wiki/T%E2%80%93V_distinction_in_the_world%27s_languages), [differences in vocabulary](https://translationworks.eu/spanish-spain-vs-latin-america). Brazilian and European Portuguese also differ | Secondary sources, no native speaker checked | Editorial |
+| Polite address by default | Proton's guides ask for the polite form in [Russian](https://localize.proton.me/t/guidance-for-russian/115), [Czech](https://localize.proton.me/t/guidance-for-czech/3402), [French](https://localize.proton.me/t/guidance-for-french/75), [Dutch](https://localize.proton.me/t/guidance-for-dutch/122), [Romanian](https://localize.proton.me/t/guidance-for-romanian/3422), [Ukrainian](https://localize.proton.me/t/guidance-for-ukrainian/3430) and [Latin American Spanish](https://localize.proton.me/t/guidance-for-spanish-latin-america/112), and [Planview's](https://design.planview.com/content/writing-guidelines/localization-guidelines) in German. In Portugal, [avoid the word você](https://help.unbabel.com/hc/en-us/articles/360023124113-Language-Guidelines-Portuguese-PT) | Practice differs. Proton uses the informal form in German, Italian, Polish and Spanish for Spain. In [51 company sites](https://audazrevista.com/business-spanish-latin-america-formality) from five Latin American countries, informal commands were far more common: 281 against 9. Excerpts read | Owner |
+| Polish: Państwo or no address | A [guide on EU funds](https://funduszeeuropejskie.gov.pl/media/18476/Jak_pisac_o_Funduszach_Europejskich_120810.pdf) recommends Państwo for online communication | It dates from 2010. Today's [gov.pl guide](https://www.gov.pl/web/redakcyjne-abc/prosty-jezyk) advises the opposite: ty, and no Państwo. We chose politeness | Owner |
 | An article in all the site's languages at once | The owner already works this way | Google warns about mass pages without value, so each version has its own check and local content | Owner, check: editorial |
 
 ### Russia, if the project targets it

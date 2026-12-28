@@ -1,4 +1,4 @@
-# SEO · 3.1
+# SEO · 3.2
 
 [Routes and priorities](CORE.md)
 

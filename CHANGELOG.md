@@ -1,0 +1,29 @@
+# Changelog
+
+The rules have a version such as 3.1. The plugin adds a third number, which grows with each release: 3.1.2 is the second set of fixes to rules 3.1. Install or update the plugin to get the newest one.
+
+## 3.1.3 · 28 December 2026
+
+- Added this changelog, a [guide for changes](CONTRIBUTING.md) and an automatic run of the tests on every pull request.
+- Added the author, repository address and keywords to the plugin description.
+- Added licenses: CC BY 4.0 for the texts and skills, MIT for `tools/`.
+
+## 3.1.2 · 28 December 2026
+
+- Fact check: before a step uses another company's product, open that company's own terms.
+- Research: don't build a story on a deleted post.
+- Writing: a new plan for articles that help the reader choose a way.
+- Article check: links to your own site may stay out of the source list with `--own-site`.
+
+## 3.1.1 · 28 December 2026
+
+- Quality gate: how to review a page that is already published, with an order of urgency.
+- Fact check: which source to trust when sources about the service disagree.
+- New script `check_page.py` for saved HTML pages.
+
+## 3.1.0 · 28 December 2026
+
+- The rules are in English and split into modules. This is the first public version, so earlier drafts aren't included.
+- Four Claude skills: write, review, localize and distribute.
+- Scripts for checking articles and numbers.
+- A comparison of the full and short rules. The full ones stay.

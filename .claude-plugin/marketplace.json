@@ -1,0 +1,12 @@
+{
+  "name": "editorial-rules",
+  "owner": { "name": "Yura Yurev" },
+  "description": "Website text rules packaged as Claude skills.",
+  "plugins": [
+    {
+      "name": "editorial-rules",
+      "source": "./",
+      "description": "Skills that apply the website text rules in this repository."
+    }
+  ]
+}

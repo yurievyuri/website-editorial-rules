@@ -1,0 +1,186 @@
+# Evidence and sources
+
+Appendix to the [rules](CORE.md). You don't need it to write a text.
+
+**How we checked.** On 28 December 2026, Claude opened the pages through the search service Keenable. It returns page text, sometimes from a saved copy. Some long pages were read selectively, for one question. This is a self-check, not an independent review.
+
+| Status | What it means |
+|---|---|
+| **Platform** | The search engine's documentation says so |
+| **Experiment** | Compared with a control, but under its own conditions |
+| **Association** | An observation: the cause isn't proven |
+| **Editorial** | Our decision or the owner's |
+| **Hypothesis** | Worth testing on your own site |
+
+## Owner's decisions
+
+These rules apply because the project owner decided so, not because they are proven to improve search. All were made on 28 December 2026.
+
+- Start with the reader's pain, not with a feature.
+- An article always has a story or real-life examples.
+- An article always has a block of facts for AI.
+- An article always has an FAQ or another useful block.
+- An article ends with a step into the service.
+- Every text works for SEO, AEO and GEO.
+- The rules are universal for all the owner's projects.
+- The goal is to attract an audience through every available free opportunity.
+- The emphasis is on sites outside Russia in any language. Russia is not a priority.
+- The priority is all main European languages and Latin America.
+- Articles are written in all languages at once.
+
+## Search and AI systems
+
+| Rule | What is known | Limitation | Status |
+|---|---|---|---|
+| AEO and GEO build on ordinary SEO | [Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide): "still SEO". [Yandex](https://yandex.ru/support/webmaster/ru/alice.md): the model relies on sources that rank high | Appearance isn't guaranteed | Platform |
+| To take part in Google's AI features, a page is indexed and may appear with a snippet, and the site is included in these features in Search Console | [Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) | Meeting the conditions doesn't guarantee appearance | Platform |
+| Don't make a page for every wording | [Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) counts it as mass content creation if the aim is manipulation | | Platform |
+| Answer related sub-questions | Google and [Yandex](https://yandex.ru/support/webmaster/ru/alice.md) describe splitting a query into several searches | The documentation doesn't promise that separate sections raise citations | Mechanism: platform. Benefit of sections: hypothesis |
+| No need to chop text into pieces or write in a special language for AI | [Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) calls it unnecessary | Google Search only | Platform |
+| Your own contribution | [Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) puts unique, useful content above its other advice | Outside studies disagree. [One](https://searchengineland.com/why-most-original-data-never-gets-cited-481676): 11.3 citations against 3.4, but only eight pages had data, and 75 of their 90 citations came from one topic. [Another](https://api.on-page.ai/research/ai-citation-study) found no difference | Advice: platform. Size of benefit unknown |
+| Heading and paragraphs answer a person's question | [468,037 citations](https://arxiv.org/abs/2610.15033): pages where they match the question are cited more often | Abstract read. A conclusion from a second paper that version 1.0 attributed to it isn't confirmed by its abstract | Association |
+| The answer in the first third | [18,012 ChatGPT citations](https://searchengineland.com/chatgpt-citations-content-study-469483): 44.2% come from the first 30% of the text | Doesn't prove that moving an answer up adds citations. It helps the reader anyway | Association |
+| Questions in subheadings, tables | [SISTRIX, 96,418 addresses](https://www.sistrix.com/blog/citation-worthiness-study/): cited 1.4 times as often with a question in H2, and 1.8 with tables for ChatGPT | Pages of one domain were compared, but it is an observation | Association |
+| FAQ and markup bring citations by themselves | SISTRIX sees an association (FAQPage 1.5). [Two](https://arxiv.org/abs/2610.15033) [papers](https://arxiv.org/abs/2609.35077v1) found no effect within one site | The sources disagree | Hypothesis |
+| Figures, quotes, links to sources | [The GEO experiment](https://arxiv.org/pdf/2311.09735v2): +30–40% on one visibility measure | gpt-3.5-turbo and five sources per query. Today's search systems work differently | Experiment, transfer: hypothesis |
+| No hidden text or attempts to steer AI answers | [Google](https://developers.google.com/search/docs/essentials/spam-policies) and [Bing](https://www.bing.com/webmasters/help/webmasters-guidelines-30fba23a) treat these as violations | | Platform |
+| Links between articles | [42 sites](https://unveilseo.com/blog/topic-clusters-internal-links-study): 17.3% in the top three against 14.3%. [HubSpot](https://unveilseo.com/blog/hubspot-internal-linking-study): +44% chance of the top ten with query words in the link | The authors say only a before-and-after test would show the cause | Association |
+| A full version in each language | [Weglot](https://www.weglot.com/blog/multilingual-coverage-ai-citations): 22.9% against 11.6% cited. [Temso](https://www.temso.ai/data/Home-advantage): 74–90% of sources are in the language of the question | Weglot compared English and Spanish, and sells translation | Association |
+| Update the substance | [Fractl, 330 pages](https://www.frac.tl/content-refresh-study/): a median of 18 citations against 9. [AIclicks](https://aiclicks.io/blog/does-content-freshness-matter-in-ai-search): there is an association, no cause shown | Good pages are updated more often | Association |
+| Don't change the date without edits | [The Otterly experiment](https://otterly.ai/blog/publication-date-ai-citations-experiment): +31.5% citations on 10 articles, two controls −10.6% | It deceives the reader, so we don't use it | Editorial |
+| Mentions on other platforms | [Ahrefs, 10,000 brands](https://ahrefs.com/blog/mention-types-ai-visibility/): correlation with Reddit mentions 0.75 | Google [advises against](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) seeking insincere mentions | Association |
+| Text in HTML without scripts | [Vercel, 2024](https://vercel.com/blog/the-rise-of-the-ai-crawler). Google can process JavaScript | An old measurement, crawlers may have changed | Observation |
+| Real buttons, links and field labels | [web.dev](https://web.dev/articles/ai-agent-site-ux) | | Platform |
+| The llms.txt file | [Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) doesn't use it | No harm found from an existing file | We don't add it specially |
+
+## Measuring visibility in AI
+
+[SISTRIX](https://www.sistrix.com/blog/measuring-ai-visibility/) analyzed 10,826 daily series: four models, eight countries.
+
+- One day, 20 different questions: the typical deviation is about ±9.5 points. That covers roughly two thirds of cases. For 95% of cases the spread is twice as wide.
+- About 70 questions give ±5, and about 200 give ±3.
+- Change on a constant set of 20 questions: ±4.8 for a day and ±1.8 for a weekly average.
+- Your own set of questions usually flatters the brand: in three cases out of four its result beats the market one.
+
+These numbers describe SISTRIX data. Calculate the spread for your own set.
+
+## Free channels
+
+Checked on 28 December 2026. Platform rules change, so open them again before publishing.
+
+| Rule | What is known | Limitation | Status |
+|---|---|---|---|
+| Search remains the base | [Usermaven](https://usermaven.com/research/saas-signup-channel-mix-benchmark), 94 companies, 545,795 sign-ups: the median share of search is 16.9%, social 0.3%, AI answers 0.0%, direct 50.4%. [SE Ranking](https://seranking.com/blog/social-media-traffic-research-study), 63,987 sites: search 46.98% of traffic, social 10.12%, AI 0.18% | Shares depend heavily on the sample. The first consists of the service's clients. "Direct" includes lost sources | Association |
+| One or two platforms besides search | Our choice, to leave the strength to answer people | The best number hasn't been studied | Editorial |
+| A post is useful without a click | [Buffer](https://buffer.com/resources/data-linkedin-links), 3.1 million LinkedIn posts with a link: 28% fewer impressions with a link card, 16% fewer with the address in the text. [Socialinsider](https://www.socialinsider.io/blog/zero-click-content): on Facebook, posts without a link engage better in every format | A comparison within the same accounts, but not an experiment. Impressions aren't visits. Other platforms weren't checked | Association |
+| The copy is closed to indexing | [Google](https://developers.google.com/search/docs/crawling-indexing/canonicalization-troubleshooting): canonical isn't recommended for syndicated copies, and the most effective solution is to block indexing of the copy | Medium and similar platforms offer only [canonical](https://help.medium.com/hc/en-us/articles/360033930293) | Platform |
+| Discover | [Google](https://developers.google.com/search/docs/appearance/google-discover): no special markup needed, image from 1200 px, traffic less predictable than from search | Appearance isn't guaranteed | Platform |
+| Links for rankings | [Google](https://developers.google.com/search/docs/essentials/spam-policies) counts as spam links given for goods, excessive exchange, weak directories and forum signatures with query words | An ordinary link for the reader isn't covered | Platform |
+| Reviews without reward or selection | [Google Maps](https://support.google.com/contributionpolicy/answer/7400114) bans a reward for a review and asking only happy clients | | Platform |
+| Disclose the connection next to the advice | [FTC, United States](https://ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers): a note only in the profile isn't enough | Check local rules for other countries | US law, our rule everywhere |
+
+**What the platforms say**
+
+| Platform | Rule |
+|---|---|
+| [Reddit](https://support.reddithelp.com/hc/en-us/articles/360043504051-Spam) | Mass repeats for reach are banned. If your contribution is mostly links to your business, watch the frequency. Each community has its own rules |
+| [Hacker News](https://news.ycombinator.com/newsguidelines.html) | Your own work is fine occasionally, asking for votes isn't. Generated text is banned in submissions and comments, and in comments so is text edited by AI. [Show HN](https://news.ycombinator.com/showhn.html) is for things people can try: articles, landing pages and sign-up pages don't qualify |
+| [Product Hunt](https://help.producthunt.com/en/articles/479557-how-to-post-a-product) | A person posts from a personal account, not a company |
+| [YouTube](https://support.google.com/youtube/answer/2801973) | Banned: identical "check out my channel" comments, videos made only to take people off the platform, and a stream of uniform AI videos. AI use should be disclosed |
+| [Quora](https://help.quora.com/hc/en-us/articles/360000470706-Platform-Policies) | No questions asked for advertising, no repeated text, no excessive promotion of one service |
+| [Medium](https://help.medium.com/hc/en-us/articles/360006362473-Medium-s-Distribution-Guidelines-How-curators-review-stories-for-Boost-General-and-Network-Distribution) | Texts whose main aim is sign-ups or traffic don't get wide distribution. AI text is limited too |
+| [DEV](https://dev.to/terms) | No writing mainly for advertising or links. A post with a link instead of the full text doesn't qualify |
+| [Stack Overflow](https://stackoverflow.com/help/promotion) | Disclose a connection to the product in the answer itself. A link only supports what is written |
+| [Pinterest](https://policy.pinterest.com/en/community-guidelines) | Repeats and links to derivative or deceptive sites are banned |
+| [AlternativeTo](https://alternativeto.net/faq/) | No contacts or links in the program description |
+| [gutefrage](https://www.gutefrage.net/policy), Germany | Posts advertising goods and services are removed as spam |
+| [Qiita](https://qiita.com/terms), Japan | Articles whose main aim is advertising or SEO are banned |
+
+**Email.** United States: [CAN-SPAM](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) requires an honest subject, an advertising notice, a postal address and a clear way to unsubscribe. United Kingdom: [ICO](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing) requires consent, with a narrow exception for your own past customers. EU: [Article 13 of the ePrivacy Directive](https://consenttheater.org/law/eprivacy/art-13) requires prior consent, with an exception for your own customers and similar goods, and [messengers](https://smtpedia.com/edpb-legitimate-interest-guidelines-email-marketing-consent) are covered too. We read summaries, not the acts themselves. Check Latin American countries separately: we found no common rule, so we ask for consent everywhere.
+
+Not checked: LinkedIn's rules (the open page didn't contain what we needed), Telegram on self-promotion, individual Reddit communities, local platforms in other countries.
+
+### Markets and languages
+
+| Rule | What is known | Limitation | Status |
+|---|---|---|---|
+| The search engine depends on the country | Statcounter, November 2026: [world](https://gs.statcounter.com/search-engine-market-share): Google 91.08%, Bing 4.68%, Yandex 1.1%. [Japan](https://gs.statcounter.com/search-engine-market-share/all/japan): Google 61.04%, Bing 30.89%. [Korea](https://gs.statcounter.com/search-engine-market-share/all/south-korea): Google 54.69%, Naver 36.39% | One counter's estimate, shares change by month | Observation |
+| Reddit isn't strong everywhere | [A summary for December 2026](https://bitsfrombytes.com/reddit-statistics): share of users in Brazil 14.9%, Germany 13.1%, Spain 9.0%, France 8.9%, Korea 4.5%, Japan 2.3% | Secondary source, excerpt read | Observation |
+| Forums are visible in search | [Ahrefs](https://ahrefs.com/blog/discussions-and-forums-serps): Google's discussions block includes Reddit in 83.9% of cases, Facebook in 38.3%, Quora in 32% | 145 million results pages, United States only | Association |
+| A separate address, one language, no redirect | [Google](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites): language is determined from visible text, and automatic redirects aren't advised | | Platform |
+| A person checks the translation | [Google](https://developers.google.com/search/docs/essentials/spam-policies) calls mass pages without value spam, including those made by automatic translation. Machine translation itself isn't banned | A required native-speaker check is our rule | Platform and editorial |
+| European languages in group 1 | [Eurobarometer 540](https://webgate.ec.europa.eu/ebsm/api/public/deliverable/download?deliverableId=92148&doc=true), 2024: German is the mother tongue of 19% of people in the EU, French 15%, Italian 13%, Spanish and Polish 9% each, Dutch 5%. 50% can speak English | Share of residents, not demand for a topic | List: owner. Order: editorial |
+| Latin America | DataReportal, October 2026: [Brazil](https://datareportal.com/reports/digital-2027-brazil) has 185 million internet users. Mexico [111 million](https://andromedamkt.com/en/estadisticas-redes-sociales-mexico) by a retelling. [A year earlier](https://influencers.network/blog/influencer-marketing/influencer-marketing-latin-america): Colombia 41.7 million, Argentina 41.6 million | Market size isn't demand for your service | Observation |
+| Search in the region | Statcounter, November 2026: Google has 90.84% in [South America](https://gs.statcounter.com/search-engine-market-share/all/south-america), 89.25% in [Brazil](https://gs.statcounter.com/search-engine-market-share/all/brazil), 84.89% in [Mexico](https://gs.statcounter.com/search-engine-market-share/all/mexico) with Bing at 12.37%. In [Europe](https://gs.statcounter.com/search-engine-market-share/all/europe) Google has 88.28%, and in [Czechia](https://gs.statcounter.com/search-engine-market-share/all/czech-republic) Seznam has 14.08% | One counter | Observation |
+| Platforms differ within the region | GWI survey, second quarter of 2026, by retellings: [Brazil](https://bizolaunch.com/social-media-platforms-brazil) WhatsApp 94.3%, Instagram 90.4%, YouTube 74.6%. [Mexico](https://sentirsocial.com/en/blog/redes-sociales-mas-usadas-en-mexico) Facebook 91.6%, WhatsApp 90.4%, TikTok 79.0% | Share of people who use them, not visits to sites | Observation |
+| Don't use `es-419` | [Google](https://developers.google.com/search/docs/specialty/international/localized-versions): an ISO 639-1 language and an ISO 3166-1 country are supported, `es-419` and `EU` aren't. A separate address is advised for a general language version. hreflang links are mutual | The code is common in other software | Platform |
+| Spain and Latin America separately | [vosotros and ustedes](https://en.wikipedia.org/wiki/T%E2%80%93V_distinction_in_the_world%27s_languages), [differences in vocabulary](https://translationworks.eu/spanish-spain-vs-latin-america). Brazilian and European Portuguese also differ | Secondary sources, no native speaker checked | Editorial |
+| An article in all the site's languages at once | The owner already works this way | Google warns about mass pages without value, so each version has its own check and local content | Owner, check: editorial |
+
+### Russia, if the project targets it
+
+| Platform | Rule |
+|---|---|
+| [Habr](https://habr.com/ru/docs/help/rules/) | Advertising only in a company blog or once in the self-promotion hub. Useful links on topic are welcome, but without tags |
+| [vc.ru](https://vc.ru/rules) | Links to your own projects are allowed in the community's interest. Posts promoting commercial services are banned. You may carry over your own text from another site |
+| [Dzen](https://dzen.ru/help/ru/requirements/spam.html) | External links are allowed if advertising isn't the only value. A fragment continued on your site and text created almost entirely automatically count as spam |
+| [Pikabu](https://pikabu.ru/information/rules) | The whole material goes in the post. Links to your own pages are allowed with the "my own" tag if they aren't advertising. AI content has a separate tag |
+
+**Advertising your own service.** By [a retelling of the regulator's answers](https://xn--h1adz0ax.xn--p1ai/news/chto-yavlyaetsya-reklamoy-razmeshchennaya-na-sobstvennom-sayte-i-v-socsetyah-otvety-na-voprosy), information about your goods on your own site is usually not advertising. [An analysis of a 2026 letter](https://rcnav.ru/blog/banner-s-aktsiei-na-svoem-saite-kogda-eto-reklama-i-nuzhen-li-erid) extends this to your own social media. On someone else's platform, such a post may count as advertising. We didn't open the regulator's order and letter. This isn't legal advice.
+
+## Structured data
+
+| Question | What is known | Status |
+|---|---|---|
+| Is it needed for Google's AI answers | [Not required](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), but still a useful part of SEO | Platform |
+| May invisible content be marked up | [No](https://developers.google.com/search/docs/appearance/structured-data/sd-policies) | Platform |
+| Required article fields | [None](https://developers.google.com/search/docs/appearance/structured-data/article), fill in those that apply | Platform |
+| FAQ in Google results | [Not shown since 7 May 2026](https://developers.google.com/search/updates), HowTo removed too | Platform |
+| FAQ in Yandex results | [Yandex's page](https://yandex.ru/support/webmaster/ru/supported-schemas/q-and-a) describes QAPage for user answers, one question per page. We found no special display for FAQPage | Platform |
+| Does it affect Yandex rankings | [Not directly](https://yandex.ru/support/webmaster/ru/schema-org/semantic-faq) | Platform |
+| Bing | [May help understanding, doesn't guarantee appearance](https://www.bing.com/webmasters/help/webmasters-guidelines-30fba23a) | Platform |
+| Do citations grow after adding it | [Ahrefs, 1,885 pages and 4,000 controls](https://ahrefs.com/blog/schema-ai-citations/): no noticeable growth, and −4.6% in AI Overviews, which is statistically significant | Observation with a control. The pages were already being cited |
+| Do chatbots read it | [searchVIU](https://www.searchviu.com/en/guides/schema-markup-ai/): none named a price that was only in JSON-LD | An experiment on one page |
+
+## Reading and living language
+
+| Rule | What was shown | Limitation |
+|---|---|---|
+| A short, familiar word | [12 languages, 548 people](https://sciencedirect.com/science/article/pii/S0749596X23000967): each extra letter added about 20 ms to reading a word | Alphabetic languages, adult native speakers |
+| Related words close together | [37 languages](https://pmc.ncbi.nlm.nih.gov/articles/PMC4547262/): links are shorter than random ones | Describes language, not a benefit for a site |
+| From known to new | [Russian, 40 and 51 native speakers](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1344366/full): such sentences were rated higher | Single sentences, small groups |
+| Brief, scannable, no advertising | [51 people](https://www.nngroup.com/articles/concise-scannable-and-objective-how-to-write-for-the-web/): usability 124% higher | Data from 1997 |
+| A story is remembered better | [More than 33,000 participants](https://pmc.ncbi.nlm.nih.gov/articles/PMC8219577/): g = 0.55 | About memory, not trust or sales |
+| A story doesn't persuade more than figures | [13,113 participants](https://pubmed.ncbi.nlm.nih.gov/36278821): difference 0.016, not significant | |
+| We don't trust readability formulas | [13 languages, 582 people](https://pmc.ncbi.nlm.nih.gov/articles/PMC12267863): general complexity measures predicted reading poorly | A small set of measures |
+| Instructions split into steps | [20 models](https://arxiv.org/abs/2507.11538): with 500 requirements the best followed 68% | The requirements in the experiment were simple |
+
+## Forums
+
+Reddit [bans commercial use of its content](https://redditinc.com/policies/user-agreement) without written consent. So we take the topic and question, retell it in general terms, and keep links to personal health stories in the editor's appendix.
+
+## Not rechecked
+
+These links came from version 1.0 together with the rules that relied on them. **The check date above doesn't cover them.** Treat them as preliminary until reopened.
+
+| Where used | Sources |
+|---|---|
+| Language | [Plain-language contracts](https://escholarship.org/uc/item/5k09w2td) (the numbers weren't on the open page), [concrete words](https://schulich.yorku.ca/news/new-schulich-research-the-secret-to-superior-customer-service-be-concrete/), [conversational style](https://www.teachermagazine.com/au_en/articles/engaging-students-through-a-conversational-writing-style), [reading subheadings](https://www.nngroup.com/articles/layer-cake-pattern-scanning/), [Japanese word order](https://link.springer.com/article/10.1007/s10936-016-9433-3) |
+| Machine text | [Nine languages](https://arxiv.org/html/2502.11614), [the pull toward English](https://aclanthology.org/2025.acl-long.193.pdf), [editing by writers](https://arxiv.org/pdf/2409.14509v2) |
+| FAQ | [NN/g report](https://media.nngroup.com/media/reports/free/Strategic_Design_for_Frequently_Asked_Questions.pdf), [NN/g article](https://www.nngroup.com/articles/faqs-deliver-value/), [Adobe](https://experienceleague.adobe.com/en/docs/authoring-guide/using/style-guide/faq-guidance), [digital.gov](https://digital.gov/guides/plain-language/writing/special-cases) |
+| Next step | [HubSpot on links in text](https://web.archive.org/web/20191220101555/https:/blog.hubspot.com/marketing/blog-anchor-text-call-to-action-study), [topics closer to a choice](https://www.searchenginejournal.com/bottom-of-funnel-keywords-seo/489814/), [login before benefit](https://www.nngroup.com/articles/login-walls/), [pop-ups](https://www.nngroup.com/articles/popups/) |
+| Reviews and retelling | [FTC rule](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-465), [finding original Reddit posts](https://pmc.ncbi.nlm.nih.gov/articles/PMC9463657) |
+| Methods | [Job story](https://intercom.com/blog/accidentally-invented-job-stories), [GOV.UK user needs](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/identify-user-needs/), [awareness levels](https://designify.design/blog/awareness-levels-copywriting), [Diátaxis](https://diataxis.fr/map/), [Copyhackers sweeps](https://copyhackers.com/the-zero-risk-sweep/), [Nora Gal](https://www.gruzdova.com/post/nora-gal-slovo-zhivoe-i-mertvoe-razbor), [Gary Provost](https://waywordradio.org/gary-provost-writing-advice) |
+
+## Technical sample
+
+The home page and [one article](https://novella.observer/en/articles/spain-pay-transparency-royal-decree-law-39-2026) of novella.observer were opened directly on 28 December 2026.
+
+| What we checked | Result |
+|---|---|
+| Text without scripts | Present in the article's source HTML |
+| JSON-LD | Organization, WebSite, Article, FAQPage, BreadcrumbList. The syntax is valid |
+| FAQ and markup | All five questions and answers are on the page word for word |
+| Languages | Nine versions with hreflang and x-default |
+| robots.txt | Search crawlers admitted, training crawlers blocked |
+| Not checked | External validators, indexing, Search Console, mobile view |

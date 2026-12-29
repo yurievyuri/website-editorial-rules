@@ -10,7 +10,7 @@ The rules live in `${CLAUDE_PLUGIN_ROOT}/rules`. If this skill and the rules dif
 1. Read `${CLAUDE_PLUGIN_ROOT}/rules/ILLUSTRATIONS.md` and `IMAGES.md` in the same folder. Read the article in full.
 2. Look for `illustration-style.md` in the user's project. If there is an approved style, use it. If not, show three styles of one scene as pictures, recommend one and wait for the choice. Never mark a style as approved yourself.
 3. Propose the idea of the picture in one sentence and choose how to make it. Go on without asking, unless the user wants to approve each idea.
-4. See which image tools you really have. If there is no image generator, draw in code what suits code, and for the rest hand over the request, the references, the size and the file name. Never say that an image exists if you haven't opened it.
+4. See which image tools you really have. If there is no image generator, draw in code only what the rules allow, look for ready artwork with a suitable license, and for the rest hand over the request, the references, the size and the file name. Never say that an image exists if you haven't opened it.
 5. Record the license of each source photo before you rework it. If the license is unknown, use the photo only to learn facts.
 6. Save the request, make the versions, then open each picture and look at it next to the references. Go through the "Illustration check".
 7. Add the row to the list of images in `illustration-style.md`. Give the user the picture, its alt text and caption, and the credit or label it needs.

@@ -57,10 +57,13 @@ Under it, keep a list of images:
 | What you need | How to make it |
 |---|---|
 | A diagram, a chart, exact words or numbers | Code: SVG or HTML. Every number comes from the [claim register](FACT-CHECK.md) |
-| A simple scene from a few shapes | Code or an image generator, whichever keeps the style |
-| A scene with people, light or texture | An image generator, such as ChatGPT |
+| A symbol or a scene from plain shapes | Code |
+| People, animals, hands, complex objects | Artwork by an illustrator with a license that allows changes, or an image generator, such as ChatGPT. Don't build them from code |
+| Light, texture, a detailed place | An image generator |
 | A real product, place, person or event | A real photo. Don't generate it |
 | The service's screen | A [screenshot](IMAGES.md#screenshots) |
+
+Several ready drawings go into one picture only if they come from one set, with the same line and colors. Add your own part that carries the idea, so the picture doesn't look like every other site that uses the set.
 
 If you have no image generator, give the owner a package: the finished request, the reference files in order, the size and the file name. Say that the image isn't made yet.
 
@@ -101,7 +104,7 @@ Changing a photo beyond recognition doesn't give you the right to use it. The ri
 
 1. The picture shows the idea of this article, and the test reader named it.
 2. Placed next to the references, it looks like part of the same set: technique, colors, line, people.
-3. Hands, faces, objects, clocks and devices are correct. There are no stray letters or logos.
+3. People and objects look drawn by a skilled hand. If a figure is stiff or a thing is hard to recognize, change the way of making it. A good idea doesn't excuse a weak drawing. Hands, faces, objects, clocks and devices are correct. There are no stray letters or logos.
 4. It reads at a width of 360 px and survives the crop for a social preview. If a platform shows a square, make a separate version: a wide scene loses its edges.
 5. Every source photo has a license that allows rework, and its credit is on the page if required.
 6. A picture that could be taken for a real photo carries a [visible label](IMAGES.md#rights-and-ai-images). The mark the generator put into the file is still there after compression.

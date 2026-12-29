@@ -1,4 +1,4 @@
-# Free channels · 3.3
+# Free channels · 3.4
 
 [Routes and priorities](CORE.md)
 
@@ -17,7 +17,7 @@ Goal: bring the right people without paying for placement. Take one topic and ch
 | Google Discover | The topic is interesting even without a query | An exact heading, an image from 1200 px, `max-image-preview:large` | Build a plan on it: the traffic is unpredictable |
 | Forums and communities | Your question is asked there | A full answer on the spot. A link only if it adds to the answer | Identical answers, a hidden connection to the service |
 | Article platforms | Your audience reads there | A self-contained version with a local example | A fragment "continued on our site" |
-| Social networks and messengers | You have followers or a visible author | One thought, table or case, clear without a click | "New article out" |
+| Social networks and messengers | You have followers or a visible author | One thought, table or case, clear without a click. How to write it: [Social posts](SOCIAL-POSTS.md) | "New article out" |
 | Short and long video | The action is easier to show | One question, one demonstration, a transcript on the site | Reading the article aloud |
 | Your own mailing list | People have agreed to receive it | The full benefit, one link | Bought lists, emails and messages without consent and an unsubscribe option |
 | Directories and launches | The product can be tried now | An exact description, screenshots, limitations, an author who answers questions | Ask for votes, submit to directories without readers |
@@ -49,7 +49,7 @@ Don't carry a platform's popularity from one country to another: Reddit is promi
 | Table | An image with its source and text beside it |
 | A fact with your own measurement | A letter to a publication: number, method, limit |
 | Steps | A video or cards |
-| An FAQ question | A separate short post |
+| An FAQ question | A separate short [post](SOCIAL-POSTS.md) |
 
 1. The reader benefits even without following the link.
 2. The condition and limitation travel with the fact. A short post doesn't lose the caveat.

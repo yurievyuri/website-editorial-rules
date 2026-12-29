@@ -1,4 +1,4 @@
-# Localization · 3.3
+# Localization · 3.4
 
 [Routes and priorities](CORE.md)
 
@@ -92,7 +92,7 @@ The facts are shared, and each language has its own text.
 Once for each pair of language and country. Spanish for Spain and Spanish for Mexico are two pairs.
 
 1. Find three to five good texts of the same genre by native speakers.
-2. Record the [form of address](#form-of-address), whether jokes and calls to action fit, and the format of dates, numbers and prices.
+2. Record the [form of address](#form-of-address), whether [jokes](WRITING.md#humor) and calls to action fit, and the format of dates, numbers and prices.
 3. Collect queries afresh in local search. Don't translate keywords.
 4. List five to ten phrases that give away a literal translation.
 5. Take local examples, prices, units and laws. Write in that language from the start instead of translating a finished text.

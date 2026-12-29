@@ -1,4 +1,4 @@
-# Website text rules · version 3.3
+# Website text rules · version 3.4
 
 Edition of 29 December 2026. Instructions for the writer, human or model, and for the editor. They work for any project, service and language. Anything specific to one project goes into its project card, not here. Evidence and links live separately in [Evidence and sources](SOURCES.md). You don't need them to write a text.
 
@@ -12,14 +12,14 @@ Edition of 29 December 2026. Instructions for the writer, human or model, and fo
 
 ## How to use the rules
 
-Start here and open modules by task. Within your route, apply version 3.3 in full.
+Start here and open modules by task. Within your route, apply version 3.4 in full.
 
 | Task | Sequence |
 |---|---|
 | New article | Steps 0–1 below → [research](RESEARCH.md) → [evidence check](FACT-CHECK.md) → [writing](WRITING.md) → [images](IMAGES.md) → [search](SEO.md) and [answer check](GEO-AEO.md) → [acceptance and handover](QUALITY-GATE.md) |
 | Reference page, comparison, product page | The same path with the cuts from the table below. Risk matters more than format |
 | Any new market or parallel release | [Localization](LOCALIZATION.md) before collecting material and again when accepting each version |
-| Distribution and evaluation | [Channels](DISTRIBUTION.md) → [measurement](MEASUREMENT.md). Record baseline figures before you change anything |
+| Distribution and evaluation | [Channels](DISTRIBUTION.md) → [social posts](SOCIAL-POSTS.md) → [measurement](MEASUREMENT.md). Record baseline figures before you change anything |
 | Edit or audit | Find the affected IDs in the [claim register](FACT-CHECK.md), compare versions and pass [acceptance](QUALITY-GATE.md) |
 
 ## Choose a route
@@ -34,6 +34,7 @@ Start here and open modules by task. Within your route, apply version 3.3 in ful
 | Edit of a finished text | Limits of the edit, then steps 3 and 5–9 for the changed places and every repeat of them |
 | Update | [After publication](MEASUREMENT.md#after-publication), then steps 3–9 for the changes |
 | Distribution of a finished text | Step 0, [Free channels](DISTRIBUTION.md), step 7 for each version |
+| Post for LinkedIn, Facebook, Threads, X or Reddit | Step 0, [Free channels](DISTRIBUTION.md), [Social posts](SOCIAL-POSTS.md) with its post check |
 | Audit | Leave the original unchanged. Follow [Review of a published page](QUALITY-GATE.md#review-of-a-published-page) |
 | Site setup | [Structured data](SEO.md#structured-data) and [Site setup](SEO.md#site-setup) |
 
@@ -75,7 +76,7 @@ Fill it in once. Before each text, check whether the service or the price has ch
 | Markets and languages | Countries and languages in order of importance, and what confirms demand. No data: take the order from Priority markets |
 | Service | What it does, what it doesn't, price, limits, countries. Where this is known from and as of what date |
 | Main action | Sign-up, trial or booking, the link, how it is measured |
-| Language and tone | [Form of address](LOCALIZATION.md#form-of-address) in each language, polite by default. Two samples of good text |
+| Language and tone | [Form of address](LOCALIZATION.md#form-of-address) in each language, polite by default. Whether [humor](WRITING.md#humor) fits. Two samples of good text |
 | Author and review | Name, experience, author page, who reviews, conflicts of interest |
 | Published pages | Address and need of each page |
 | Channels | Where pages and followers already exist, who answers questions, how much time there is |

@@ -1,4 +1,4 @@
-# Writing · 3.3
+# Writing · 3.4
 
 [Routes and priorities](CORE.md)
 
@@ -138,7 +138,30 @@ For any language. Change only what gets in the way of reading.
 >
 > **Alive.** Clients forget appointments, and that's normal: a week holds a hundred other things. Remind them the day before. If plans have changed, you'll know early.
 
+Join thoughts with ordinary words: "but", "so", "because". A row of separate statements sounds like a manual. Read the text aloud and rewrite what you wouldn't say.
+
 Keep the author's voice. Don't add mistakes, slang or personal experience to seem human. Don't aim for a score in an AI detector.
+
+### Humor
+
+Articles and posts may be funny, and now and then a little cynical, if that makes them livelier and more human. A text without a joke is fine too.
+
+**No jokes** where the reader needs a strictly professional tone: contracts and terms, medicine, law, finance, safety instructions, news of a failure. The same goes for replies to complaints, for other people's debts, dismissals and tragedies, and for politics.
+
+1. **The target** is the situation, habits, advertising promises, the way the trade works, or ourselves. Never the reader, a client, a competitor, a nation, a profession or a person in trouble.
+2. **The joke grows out of the topic.** An unrelated meme leads away from the thought.
+3. **Facts are said straight:** a figure, price, condition or promise carries no irony. An exaggeration is obvious at once.
+4. **Usefulness follows cynicism.** A text that only grumbles isn't published.
+5. **Take the joke out.** If the meaning went with it, the text isn't ready. If you doubt that it's funny, leave it out.
+6. **How much:** one joke per post, one or two per article.
+7. **Another language** gets the joke rewritten so it's funny there, a new one or none. Don't translate it word for word.
+
+In an article, a joke fits the story, an example or a transition. Titles, headings, the description, the first answer, tables, the facts for AI, the FAQ, prices and the call to action stay straight: people and AI systems quote them on their own, and a joke there can pass for a fact.
+
+| Wrong | Right |
+|---|---|
+| Clients forgot everything again, what can you expect from them 😂 | The chair, at least, was on time. |
+| Our competitors still use fax machines, lol | A reminder sent a week ahead mostly exists so you can say you sent one. If you'd also like the client to turn up, write the day before. |
 
 ## Other pages
 

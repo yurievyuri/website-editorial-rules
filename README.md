@@ -4,7 +4,7 @@ A page can read smoothly and still be useless: the figure has no source, the adv
 
 They work for any site and language. Whatever is specific to your project goes into a short project card, not into the rules.
 
-**Current version:** 3.3, 29 December 2026. See [what changed](CHANGELOG.md) and [how to suggest a change](CONTRIBUTING.md).
+**Current version:** 3.4, 29 December 2026. See [what changed](CHANGELOG.md) and [how to suggest a change](CONTRIBUTING.md).
 
 ## What changes in the text
 
@@ -61,6 +61,7 @@ Start with [the routes and main rules](rules/CORE.md): a table there shows which
 | Is it ready to publish? | [Quality gate](rules/QUALITY-GATE.md) |
 | How do I release it in other languages? | [Localization](rules/LOCALIZATION.md) |
 | Where can I share it for free? | [Free channels](rules/DISTRIBUTION.md), [more channels](guides/CHANNELS.md) |
+| How do I write a post for LinkedIn, Facebook, Threads, X or Reddit? | [Social posts](rules/SOCIAL-POSTS.md), with examples in English and Russian |
 | Did it work, and did it pay off? | [Measurement](rules/MEASUREMENT.md), [economics](guides/BUSINESS.md), [measuring quality](guides/QUALITY.md) |
 | What are the rules based on? | [Evidence and sources](rules/SOURCES.md) |
 

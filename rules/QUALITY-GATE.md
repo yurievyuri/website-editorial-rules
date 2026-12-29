@@ -1,4 +1,4 @@
-# Quality gate · 3.3
+# Quality gate · 3.4
 
 [Routes and priorities](CORE.md)
 
@@ -17,7 +17,7 @@ Fill in a row for each question: **ID | Yes, No, Not checked or Not applicable |
 | Q07 | Are the origin of stories and questions, rights and anonymity confirmed? | articles |
 | Q08 | Are risky advice, the country and the required review checked? | risky topics |
 | Q09 | Does the meaning survive when the intro, table or facts are taken separately? | everything |
-| Q10 | What does each block add? Are repeats and clichés gone? | articles |
+| Q10 | What does each block add? Are repeats and clichés gone? Do jokes follow the [humor rules](WRITING.md#humor)? | articles |
 | Q11 | Are the feature, limitations, action address, starting conditions and the price, or a way to learn it, confirmed? Give a response time only if confirmed. | product texts |
 | Q12 | Are metadata, links, [images](IMAGES.md#image-check) and language versions ready? Is the reader addressed in one form, polite unless the owner chose otherwise? | everything |
 | Q13 | Does the markup match the text, and which checks passed? | everything with markup |

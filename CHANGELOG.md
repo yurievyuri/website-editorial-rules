@@ -2,6 +2,12 @@
 
 The rules have a version such as 3.1. The plugin adds a third number, which grows with each release: 3.1.2 is the second set of fixes to rules 3.1. Install or update the plugin to get the newest one.
 
+## 3.4.0 · 29 December 2026
+
+- New module [Social posts](rules/SOCIAL-POSTS.md): how to write for LinkedIn, Facebook, Threads, X and Reddit, with examples in English and Russian and a check before posting.
+- Writing: [humor](rules/WRITING.md#humor) and light cynicism are welcome in posts and articles, with limits on the target, the place and the topic. The rhythm rule now asks you to read the text aloud.
+- Quality gate: Q10 also checks jokes.
+
 ## 3.3.0 · 29 December 2026
 
 - New module [Images and screenshots](rules/IMAGES.md): when an image is needed, where it goes, how to take a screenshot, what search and AI systems need, rights and AI images.

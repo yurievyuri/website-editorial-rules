@@ -1,4 +1,4 @@
-# Images and screenshots · 3.3
+# Images and screenshots · 3.4
 
 [Routes and priorities](CORE.md)
 

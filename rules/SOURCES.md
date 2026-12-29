@@ -29,6 +29,9 @@ These rules apply because the project owner decided so, not because they are pro
 - Articles are written in all languages at once.
 - The reader is addressed politely in every language that has a polite form.
 - Every article has a cover. Images inside the text are added only when they do a job.
+- Posts for social networks inherit all the main rules.
+- Humor, and sometimes light cynicism, is welcome in posts and articles where a strictly professional tone isn't needed.
+- Texts are lively and readable, with the rhythm of a person.
 
 ## Search and AI systems
 
@@ -121,7 +124,32 @@ Checked on 28 December 2026. Platform rules change, so open them again before pu
 
 **Email.** United States: [CAN-SPAM](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) requires an honest subject, an advertising notice, a postal address and a clear way to unsubscribe. United Kingdom: [ICO](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing) requires consent, with a narrow exception for your own past customers. EU: [Article 13 of the ePrivacy Directive](https://consenttheater.org/law/eprivacy/art-13) requires prior consent, with an exception for your own customers and similar goods, and [messengers](https://smtpedia.com/edpb-legitimate-interest-guidelines-email-marketing-consent) are covered too. We read summaries, not the acts themselves. Check Latin American countries separately: we found no common rule, so we ask for consent everywhere.
 
-Not checked: LinkedIn's rules (the open page didn't contain what we needed), Telegram on self-promotion, individual Reddit communities, local platforms in other countries.
+Not checked: Telegram on self-promotion, individual Reddit communities, local platforms in other countries.
+
+### Social posts and humor
+
+Checked on 29 December 2026. Papers were read as abstracts or excerpts, not in full.
+
+| Rule | What is known | Limitation | Status |
+|---|---|---|---|
+| LinkedIn: length and fold | [LinkedIn](https://www.linkedin.com/help/linkedin/answer/a528176): up to 3,000 characters. The fold at about 140 on a phone comes from [a third party](https://getinkpost.com/guides/linkedin-character-limits) | The fold depends on the device | Length: platform. Fold: observation |
+| LinkedIn: a point of view, no bait | LinkedIn limits [generic text it classifies as AI slop](https://news.linkedin.com/2026/how-linkedin-is-tackling-ai-slop) and ["comment to agree" prompts](https://news.linkedin.com/2026/ImprovingTheFeed) | It doesn't publish how it recognizes them | Platform |
+| LinkedIn: say if AI wrote most of it | [LinkedIn](https://www.linkedin.com/help/linkedin/answer/a1481496) recommends it if the context doesn't make it obvious | A recommendation, not a duty | Platform |
+| LinkedIn: documents | [Buffer](https://buffer.com/resources/data-best-content-format-social-media): the highest engagement of all formats, 21.77% | Engagement, not visits | Association |
+| Facebook: no requests for likes and tags | [Meta](https://transparency.meta.com/features/approach-to-ranking/content-distribution-guidelines/engagement-bait/) shows them less | | Platform |
+| Facebook: few links and tags | [Meta](https://creators.facebook.com/blog/combating-unoriginal-content): captions with no links and no more than five hashtags do best | Said about captions in general | Platform |
+| Facebook: a monthly cap on links | [Meta](https://www.facebook.com/help/1929252614431792): some Pages have a cap on posts, reels and comments with links. On 29 December 2026 the page listed eight a month without a subscription | In the autumn [other sites](https://evokad.com/facebook-2-link-limit-business-pages) quoted two from the same page. The number changes, so look at your own Page | Platform |
+| Threads: limits and the AI label | [Documentation](https://developers.facebook.com/documentation/threads/posts): 500 characters, emoji counted in bytes, five links, one topic, a label for AI content, text included | Written for posting through the API | Platform |
+| X: length and tags | [280 characters](https://docs.x.com/fundamentals/counting-characters), a link counts as 23, an emoji as 2. [No more than two hashtags](https://help.x.com/en/using-x/how-to-use-hashtags) is advice | Subscribers can write more | Platform |
+| X: a link in the post | [Buffer](https://buffer.com/resources/links-on-x/), 18.8 million posts up to August 2025: links from non-paying accounts got almost no engagement. [A summary](https://replyrunner.com/blog/do-links-hurt-reach-on-x) of 2026 data and X's statements found no penalty | The sources disagree. The newer sample is 60 accounts | Association |
+| Reddit: label AI text | [Reddit](https://support.reddithelp.com/hc/en-us/articles/41180423371156) asks for a tag or another sign | Communities may ban such text altogether | Platform |
+| Reddit: the title | The [API documentation](https://www.reddit.com/dev/api/#POST_api_submit) sets 300 characters, and [Reddit Help](https://support.reddithelp.com/hc/en-us/articles/205191195-Can-I-edit-my-posts-and-comments) says a title can't be edited | Read as quoted by [others](https://redditmarketingjournal.com/articles/how-to-write-a-reddit-title-people-click.html). A community may set a shorter limit | Platform |
+| Reddit: one post in ten about yourself | [Reddiquette](https://support.reddithelp.com/hc/en-us/articles/205926439-Reddiquette) calls it a widely used rule of thumb | A custom, not a rule | Platform |
+| Answer comments | [Buffer](https://buffer.com/resources/replying-to-comments-boosts-engagement), almost 2 million posts: engagement is higher by 42% on Threads, 30% on LinkedIn, 9% on Facebook, 8% on X | Livelier posts may simply get more replies | Association |
+| Humor apart from facts | [A 2009 meta-analysis](https://link.springer.com/article/10.1007/s11747-008-0096-y): humor in advertising draws attention and raises the wish to buy, but lowers trust in the source | Advertising, not posts or articles | Experiments, transfer: hypothesis |
+| Joke about yourself, not others | [Three experiments, 2026](https://emerald.com/insight/content/doi/10.1108/jrim-04-2026-0274/full/html): a brand's joke about itself improved its rating, a joke about a competitor got likes but didn't. [Warren and McGraw](https://leeds-faculty.colorado.edu/mcgrawp/pdf/warren.mcgraw.2016a.pdf): a joke about one group of people didn't help the brand | [Other](https://onlinelibrary.wiley.com/doi/10.1002/mar.70035) studies found a gain from barbed humor among loyal fans, and a loss among everyone else | Experiments, transfer: hypothesis |
+| No jokes in replies to complaints | [A 2021 study](https://doi.org/10.1177/1094670521989448): observers react worse when a company laughs at the person complaining than when it laughs with them | Kind humor sometimes did as well as an apology. We chose the cautious way | Editorial |
+| Light cynicism, the number of jokes, emoji and tags, the tone in each network | Our choice and the owner's | No study of exactly this was found, and the sample posts weren't tested on readers | Owner and editorial |
 
 ### Markets and languages
 
@@ -152,6 +180,8 @@ Not checked: LinkedIn's rules (the open page didn't contain what we needed), Tel
 | [Pikabu](https://pikabu.ru/information/rules) | The whole material goes in the post. Links to your own pages are allowed with the "my own" tag if they aren't advertising. AI content has a separate tag |
 
 **Advertising your own service.** By [a retelling of the regulator's answers](https://xn--h1adz0ax.xn--p1ai/news/chto-yavlyaetsya-reklamoy-razmeshchennaya-na-sobstvennom-sayte-i-v-socsetyah-otvety-na-voprosy), information about your goods on your own site is usually not advertising. [An analysis of a 2026 letter](https://rcnav.ru/blog/banner-s-aktsiei-na-svoem-saite-kogda-eto-reklama-i-nuzhen-li-erid) extends this to your own social media. On someone else's platform, such a post may count as advertising. We didn't open the regulator's order and letter. This isn't legal advice.
+
+**Advertising on social networks.** By [a review of the law](https://companies.rbc.ru/useful/zakon-72-fz-gde-teper-zaprescheno-razmeschat-reklamu), since 1 September 2025 advertising has been banned in Russia on Facebook and Threads and on platforms with restricted access. [Another list](https://safronov-marketing.ru/blog/reklama-v-zapreshchennyh-socsetyah) puts X and LinkedIn among them. Lawyers disagree on when a post about your own service becomes advertising, so don't publish an offer there without asking one. We read reviews, not the law itself.
 
 ## Structured data
 

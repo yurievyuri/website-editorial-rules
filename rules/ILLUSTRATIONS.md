@@ -58,10 +58,12 @@ Under it, keep a list of images:
 |---|---|
 | A diagram, a chart, exact words or numbers | Code: SVG or HTML. Every number comes from the [claim register](FACT-CHECK.md) |
 | A symbol or a scene from plain shapes | Code |
-| People, animals, hands, complex objects | Artwork by an illustrator with a license that allows changes, or an image generator, such as ChatGPT. Don't build them from code |
+| People, animals, hands, complex objects | Artwork by an illustrator with a license that allows changes, or an image generator, such as ChatGPT. Draw them in code only with a tested drawing method: approved examples to compare with and a check of every part up close |
 | Light, texture, a detailed place | An image generator |
 | A real product, place, person or event | A real photo. Don't generate it |
 | The service's screen | A [screenshot](IMAGES.md#screenshots) |
+
+A ready drawing skill can give you such a method. For example, the [illustration skills by Meng To](https://github.com/MengTo/Skills/tree/main/agent-skills/illustration) (MIT, opened 29 December 2026) hold 14 vector styles with sample pictures. Read a skill and its scripts before you run them, and choose one style for the whole site.
 
 Several ready drawings go into one picture only if they come from one set, with the same line and colors. Add your own part that carries the idea, so the picture doesn't look like every other site that uses the set.
 
@@ -105,6 +107,9 @@ Changing a photo beyond recognition doesn't give you the right to use it. The ri
 1. The picture shows the idea of this article, and the test reader named it.
 2. Placed next to the references, it looks like part of the same set: technique, colors, line, people.
 3. People and objects look drawn by a skilled hand. If a figure is stiff or a thing is hard to recognize, change the way of making it. A good idea doesn't excuse a weak drawing. Hands, faces, objects, clocks and devices are correct. There are no stray letters or logos.
+   - Look at hands, faces and feet at three times the size or more. The thumb is on the correct side, and every hand leads back to a shoulder.
+   - A standing foot touches the ground, and a sitting person's weight rests on something.
+   - Two outlines either overlap clearly or stand clearly apart.
 4. It reads at a width of 360 px and survives the crop for a social preview. If a platform shows a square, make a separate version: a wide scene loses its edges.
 5. Every source photo has a license that allows rework, and its credit is on the page if required.
 6. A picture that could be taken for a real photo carries a [visible label](IMAGES.md#rights-and-ai-images). The mark the generator put into the file is still there after compression.

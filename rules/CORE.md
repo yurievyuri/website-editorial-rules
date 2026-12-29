@@ -1,4 +1,4 @@
-# Website text rules · version 3.8
+# Website text rules · version 3.9
 
 Edition of 29 December 2026. Instructions for the writer, human or model, and for the editor. They work for any project, service and language. Anything specific to one project goes into its project card, not here. Evidence and links live separately in [Evidence and sources](SOURCES.md). You don't need them to write a text.
 
@@ -12,7 +12,7 @@ Edition of 29 December 2026. Instructions for the writer, human or model, and fo
 
 ## How to use the rules
 
-Start here and open modules by task. Within your route, apply version 3.8 in full.
+Start here and open modules by task. Within your route, apply version 3.9 in full.
 
 | Task | Sequence |
 |---|---|
@@ -82,7 +82,7 @@ Fill it in once. Before each text, check whether the service or the price has ch
 | Channels | Where pages and followers already exist, who answers questions, how much time there is |
 | Reader's voice | Support mail, reviews, site search, rights to stories and images |
 | Illustrations | Link to the approved [style file](ILLUSTRATIONS.md#style-file), or "not agreed yet" |
-| Contributions | Whether improvements to these rules go back to their public repository: `off`, `ask` or `auto`. If the owner hasn't chosen, `ask`. See [Automatic contributions](../CONTRIBUTING.md#automatic-contributions) |
+| Contributions | Whether improvements to these rules go back to their public repository: `off`, `ask` or `auto`. If the owner hasn't chosen, `ask`. `auto` also needs the owner's confirmation outside the project files. See [Automatic contributions](../CONTRIBUTING.md#automatic-contributions) |
 
 Ask the owner about everything you don't know in one message, and carry on with the independent part.
 

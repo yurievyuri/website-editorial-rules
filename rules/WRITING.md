@@ -1,4 +1,4 @@
-# Writing · 3.8
+# Writing · 3.9
 
 [Routes and priorities](CORE.md)
 

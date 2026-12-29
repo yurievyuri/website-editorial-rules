@@ -1,4 +1,4 @@
-# Free channels · 3.8
+# Free channels · 3.9
 
 [Routes and priorities](CORE.md)
 

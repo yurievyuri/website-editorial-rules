@@ -1,4 +1,4 @@
-# Quality gate · 3.8
+# Quality gate · 3.9
 
 [Routes and priorities](CORE.md)
 
@@ -46,7 +46,7 @@ Hand over in this order:
 
 The owner publishes, or someone they have directly instructed.
 
-If a rule failed or was missing along the way, note it as [Automatic contributions](../CONTRIBUTING.md#automatic-contributions) describes. This doesn't delay the text.
+If a rule failed or was missing along the way, note it once, here, as [Automatic contributions](../CONTRIBUTING.md#automatic-contributions) describes. This doesn't delay the text.
 
 ### Setting statuses
 

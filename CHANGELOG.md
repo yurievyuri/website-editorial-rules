@@ -2,6 +2,15 @@
 
 The rules have a version such as 3.1. The plugin adds a third number, which grows with each release: 3.1.2 is the second set of fixes to rules 3.1. Install or update the plugin to get the newest one.
 
+## 3.9.0 · 29 December 2026
+
+After an independent review of 3.6 to 3.8 by GPT.
+
+- Contributions: a project file can no longer switch on `auto` by itself, the owner confirms it. A contribution is one commit on top of the current public `main`, checked in full before each push. Issues need their own permission. `off` and refusals are defined for every step. The templates no longer ask for private evidence.
+- Illustrations: a clear first round for choosing a style. Who holds the rights, how to credit CC BY and BY-SA, which sites may be searched by a program, and what may be uploaded to a generator. A check of the mark inside the file and of what the picture says about real things.
+- Images: marks on screens that change between steps, and a copy without personal data. The cover is no longer caught by the rule about removing images. The image check now includes the illustration check.
+- Sources: corrected wording on the EU law and on two studies.
+
 ## 3.8.0 · 29 December 2026
 
 - New module [Illustrations](rules/ILLUSTRATIONS.md): how to agree on one style with the owner and record it, find the idea of a picture in the article, choose between code, ready artwork and an image generator, check how people and objects are drawn, and which source photos may be reworked. Vector drawings are for the interface, images with light and texture are for articles.

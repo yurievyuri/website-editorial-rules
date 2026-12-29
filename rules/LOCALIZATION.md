@@ -1,4 +1,4 @@
-# Localization · 3.8
+# Localization · 3.9
 
 [Routes and priorities](CORE.md)
 

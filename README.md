@@ -13,7 +13,7 @@ A page can read smoothly and still be useless: the figure has no source, the adv
 | **Languages** | The rules are in English. The texts can be in any language, with the polite form of address set out for 12 languages and variants |
 | **Final check** | 15 acceptance questions, from the reader's need to who is responsible for the release |
 | **Price** | Free, for business too, if you credit the author |
-| **Version** | 3.8, 29 December 2026. See [what changed](CHANGELOG.md) and [how to suggest a change](CONTRIBUTING.md) |
+| **Version** | 3.9, 29 December 2026. See [what changed](CHANGELOG.md) and [how to suggest a change](CONTRIBUTING.md) |
 
 Whatever is specific to your project goes into a short project card, not into the rules.
 
@@ -103,11 +103,11 @@ Nobody has measured yet how the rules affect traffic or sign-ups. Record your ow
 
 **Will the text pass an AI detector?** That isn't the goal, and the rules tell you not to chase a detector score. They remove empty phrases, keep the author's voice and forbid invented experience.
 
-**Will the plugin publish anything for me?** The skills tell Claude not to publish or post your texts. You do that yourself, or ask for it directly. Improvements to the rules are sent to this repository only after your yes, unless you choose `auto` in the project card.
+**Will the plugin publish anything for me?** The skills tell Claude not to publish or post your texts. You do that yourself, or ask for it directly. Improvements to the rules are sent to this repository only after your yes, unless you choose `auto` in the project card and confirm it to the model yourself.
 
 ## Improve the rules on your own project
 
-When a rule gets in the way, your AI model can note it, try a better wording on your page and send the change here. Only what has worked on a live page is accepted for review, and nothing is merged without the owner of the rules. By default the model asks you before sending. Set "Contributions" in the project card to `auto` or `off` to change that. See [how it works](CONTRIBUTING.md#automatic-contributions).
+When a rule gets in the way, your AI model can note it, try a better wording on your page and send the change here. Only what has worked on a live page is accepted for review, and nothing is merged without the owner of the rules. By default the model asks you before sending. Set "Contributions" in the project card to `auto` or `off` to change that. For `auto`, confirm it to the model yourself: a line in a project file isn't enough. See [how it works](CONTRIBUTING.md#automatic-contributions).
 
 ## Start with one page
 

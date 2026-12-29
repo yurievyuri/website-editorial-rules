@@ -12,7 +12,7 @@ How to make a cover or a drawing for an article: from its meaning, from sources 
 2. If there is none, look at the site first: colors, fonts, images already published. Then prepare **three different styles of the same scene** from a real article. A different color alone isn't a different style.
 3. Show them as pictures, not as descriptions. For each, say what it suits, what it does badly and what it takes to repeat it. Recommend one.
 4. The owner chooses. Change what they ask for, one thing at a time.
-5. Before you fix the style, try it on three subjects: an object, a person doing something, an abstract idea. A style that works for only one of them will break in the next article.
+5. Before you fix the style, try it on three subjects from the site's other articles: an object, a person doing something, an abstract idea. A style that works for only one of them will break in the next article.
 6. Record the approved style in the [style file](#style-file) and save the approved pictures as references.
 
 Until the owner chooses, go on with the text, but don't publish trial images. Only the owner changes an approved style. If they do, keep the old version in the file and list the articles that still use it.
@@ -26,14 +26,14 @@ One file for the project, `illustration-style.md`, with the reference pictures i
 | Approval | Who approved it, the date, the version |
 | Style in one sentence | What makes these pictures recognizable |
 | Technique | Flat shapes, ink line, paper cut, photo collage |
-| Colors | Exact values for background, main shapes and accent, and what the accent marks |
+| Colors | Exact values for background, main shapes and accent, and what the accent means. It means the same in every picture |
 | Line and texture | Thickness, edges, shadows, grain |
 | Composition | Distance to the subject, empty space, angle, sizes for the cover and for the text |
 | People | How faces, hands, age and skin are drawn, or "no people" |
 | Never | What must not appear |
 | Style text | One paragraph for the image generator. It goes into every request word for word |
 | References | Three to five approved pictures: an object, a person, an idea |
-| Tool | Generator, model, settings and the date, or the code template |
+| Tool | Generator, model, settings and the date, or the code with the parts every picture shares |
 
 Under it, keep a list of images:
 
@@ -95,12 +95,14 @@ Changing a photo beyond recognition doesn't give you the right to use it. The ri
 5. After three failed rounds, change the scene or the way of making it, not the adjectives.
 6. Don't build a new picture on the last one from article to article. Start from the approved references each time, or small deviations add up.
 
+7. If the picture is drawn in code, keep colors, line widths and repeated objects in one shared file. A new picture then changes only the scene.
+
 ### Illustration check
 
 1. The picture shows the idea of this article, and the test reader named it.
 2. Placed next to the references, it looks like part of the same set: technique, colors, line, people.
 3. Hands, faces, objects, clocks and devices are correct. There are no stray letters or logos.
-4. It reads at a width of 360 px and survives the crop for a social preview.
+4. It reads at a width of 360 px and survives the crop for a social preview. If a platform shows a square, make a separate version: a wide scene loses its edges.
 5. Every source photo has a license that allows rework, and its credit is on the page if required.
 6. A picture that could be taken for a real photo carries a [visible label](IMAGES.md#rights-and-ai-images). The mark the generator put into the file is still there after compression.
 7. The row in the list of images is filled in. The rest of the [image check](IMAGES.md#image-check) is passed.

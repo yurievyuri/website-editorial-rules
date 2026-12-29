@@ -1,4 +1,4 @@
-# Localization · 3.2
+# Localization · 3.3
 
 [Routes and priorities](CORE.md)
 
@@ -98,7 +98,7 @@ Once for each pair of language and country. Spanish for Spain and Spanish for Me
 5. Take local examples, prices, units and laws. Write in that language from the start instead of translating a finished text.
 6. Check which search engines people use there and connect their tools.
 7. Find local platforms: enter the reader's question in their language and note the sites with live discussions that keep appearing.
-8. Give the text to a native speaker. If there is nobody, write "not checked by a native speaker" and mark doubtful phrases. Don't publish raw machine translation. Check the title, description, alt and markup too.
+8. Give the text to a native speaker. If there is nobody, write "not checked by a native speaker" and mark doubtful phrases. Don't publish raw machine translation. Check the title, description, alt, captions, [screenshots](IMAGES.md#screenshots) and markup too.
 
 ### Language cards
 

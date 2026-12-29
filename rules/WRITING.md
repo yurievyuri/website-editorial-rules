@@ -1,4 +1,4 @@
-# Writing · 3.2
+# Writing · 3.3
 
 [Routes and priorities](CORE.md)
 
@@ -23,6 +23,7 @@ Every **article** contains these blocks. Choose their place and size to suit the
 | Key points | Three to five conclusions that aren't in the intro | If the article is longer than two screens |
 | Story or example | The [Story](#story) card | Always |
 | Main part | Sections by task. In a product text, one step shows the service | Always |
+| Images | A cover, and inside the text only [images that do a job](IMAGES.md) | Cover always, the rest if needed |
 | Table | A comparison or a choice | If there are three or more cases and grounds to choose between them |
 | Facts and figures | The [Facts for AI](GEO-AEO.md#facts-for-ai) card | Always |
 | FAQ or another useful block | The [FAQ](#faq) and [Useful block](#useful-block) cards | Always |

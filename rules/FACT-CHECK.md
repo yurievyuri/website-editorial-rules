@@ -1,4 +1,4 @@
-# Fact check · 3.2
+# Fact check · 3.3
 
 [Routes and priorities](CORE.md)
 

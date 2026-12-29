@@ -1,4 +1,4 @@
-# GEO and AEO · 3.2
+# GEO and AEO · 3.3
 
 [Routes and priorities](CORE.md)
 
@@ -14,6 +14,8 @@ A visible block titled "[Topic]: facts and figures" with three to seven items. E
 |---|---|
 | Many clients forget appointments. | According to [source], in [year], [number]% of [which and where] clients missed their appointment. |
 | Our service saves time. | [Service] sends a reminder [period] before the visit in [channels]. Checked [date]. |
+
+Repeat in text what an [image](IMAGES.md#search-and-ai-answers) shows.
 
 ### Checking citation accuracy
 

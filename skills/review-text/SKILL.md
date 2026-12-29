@@ -7,7 +7,7 @@ description: Review or audit an existing website text against the editorial rule
 
 The rules live in `${CLAUDE_PLUGIN_ROOT}/rules`. If this skill and the rules differ, the rules win.
 
-1. Read `${CLAUDE_PLUGIN_ROOT}/rules/CORE.md`, `FACT-CHECK.md` and `QUALITY-GATE.md` in the same folder. Open `WRITING.md`, `SEO.md` or `LOCALIZATION.md` when a remark concerns them.
+1. Read `${CLAUDE_PLUGIN_ROOT}/rules/CORE.md`, `FACT-CHECK.md` and `QUALITY-GATE.md` in the same folder. Open `WRITING.md`, `IMAGES.md`, `SEO.md` or `LOCALIZATION.md` when a remark concerns them.
 2. Leave the original unchanged unless the user asked for edits. For a live page, follow "Review of a published page" in `QUALITY-GATE.md`: capture the HTML, the language versions and the related service pages first, then run `python3 "${CLAUDE_PLUGIN_ROOT}/tools/check_page.py" PAGE.html [OTHER_LANGUAGE.html ...]`.
 3. Open the sources behind the main claims. A search snippet isn't a source. If a page doesn't open, write "Not checked".
 4. Look for the strongest unsupported claim and for a case where following the text literally does harm.

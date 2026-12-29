@@ -1,6 +1,6 @@
-# Website text rules · version 3.2
+# Website text rules · version 3.3
 
-Edition of 28 December 2026. Instructions for the writer, human or model, and for the editor. They work for any project, service and language. Anything specific to one project goes into its project card, not here. Evidence and links live separately in [Evidence and sources](SOURCES.md). You don't need them to write a text.
+Edition of 29 December 2026. Instructions for the writer, human or model, and for the editor. They work for any project, service and language. Anything specific to one project goes into its project card, not here. Evidence and links live separately in [Evidence and sources](SOURCES.md). You don't need them to write a text.
 
 **Overall goal:** attract an audience through every available free channel.
 
@@ -12,11 +12,11 @@ Edition of 28 December 2026. Instructions for the writer, human or model, and fo
 
 ## How to use the rules
 
-Start here and open modules by task. Within your route, apply version 3.2 in full.
+Start here and open modules by task. Within your route, apply version 3.3 in full.
 
 | Task | Sequence |
 |---|---|
-| New article | Steps 0–1 below → [research](RESEARCH.md) → [evidence check](FACT-CHECK.md) → [writing](WRITING.md) → [search](SEO.md) and [answer check](GEO-AEO.md) → [acceptance and handover](QUALITY-GATE.md) |
+| New article | Steps 0–1 below → [research](RESEARCH.md) → [evidence check](FACT-CHECK.md) → [writing](WRITING.md) → [images](IMAGES.md) → [search](SEO.md) and [answer check](GEO-AEO.md) → [acceptance and handover](QUALITY-GATE.md) |
 | Reference page, comparison, product page | The same path with the cuts from the table below. Risk matters more than format |
 | Any new market or parallel release | [Localization](LOCALIZATION.md) before collecting material and again when accepting each version |
 | Distribution and evaluation | [Channels](DISTRIBUTION.md) → [measurement](MEASUREMENT.md). Record baseline figures before you change anything |

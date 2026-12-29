@@ -14,7 +14,7 @@ Appendix to the [rules](CORE.md). You don't need it to write a text.
 
 ## Owner's decisions
 
-These rules apply because the project owner decided so, not because they are proven to improve search. All were made on 28 December 2026.
+These rules apply because the project owner decided so, not because they are proven to improve search. They were made on 28 and 29 December 2026.
 
 - Start with the reader's pain, not with a feature.
 - An article always has a story or real-life examples.
@@ -28,6 +28,7 @@ These rules apply because the project owner decided so, not because they are pro
 - The priority is all main European languages and Latin America.
 - Articles are written in all languages at once.
 - The reader is addressed politely in every language that has a polite form.
+- Every article has a cover. Images inside the text are added only when they do a job.
 
 ## Search and AI systems
 
@@ -53,6 +54,27 @@ These rules apply because the project owner decided so, not because they are pro
 | Text in HTML without scripts | [Vercel, 2024](https://vercel.com/blog/the-rise-of-the-ai-crawler). Google can process JavaScript | An old measurement, crawlers may have changed | Observation |
 | Real buttons, links and field labels | [web.dev](https://web.dev/articles/ai-agent-site-ux) | | Platform |
 | The llms.txt file | [Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) doesn't use it | No harm found from an existing file | We don't add it specially |
+
+## Images and screenshots
+
+Opened on 28 December 2026. The papers were read as abstracts, not in full.
+
+| Rule | What is known | Limitation | Status |
+|---|---|---|---|
+| Remove decoration | [Nielsen Norman Group](https://www.nngroup.com/articles/photos-as-web-content/): people study images that carry information and skip decoration. [50 studies](https://link.springer.com/article/10.1007/s10648-025-10099-z): interesting but irrelevant details slightly lower comprehension, g = −0.19 | Eye tracking from 2010. The meta-analysis is about learning, not website articles | Association; experiments, transfer: hypothesis |
+| Place it next to the text | [58 comparisons, 2,426 people](https://link.springer.com/article/10.1007/s10648-018-9435-9): related words and pictures close together help learning, g = 0.63. [Google](https://developers.google.com/search/docs/appearance/google-images) also asks for images near relevant text | The studies are about learning | Experiments, transfer: hypothesis. Google: platform |
+| Don't alternate sides | [An eye-tracking study](https://www.nngroup.com/articles/zigzag-page-layout/): a zigzag got in the way when images were decoration. With informative images both layouts worked | One study | Association |
+| Screenshots only with a job | [44 students](https://www.tandfonline.com/doi/abs/10.1080/00220970209599507) learned a program better from a manual with screenshots than from text alone. In [an earlier study](https://research.utwente.nl/en/publications/the-effects-of-screen-captures-in-manuals-a-textual-and-two-visua-2), cropped screenshots did worse for learning than full ones and than text alone, and nothing differed when the manual was used just to do the task | Small and old studies that disagree | Experiment |
+| Keep the landmarks when cropping | [Google's style guide](https://developers.google.com/style/images) advises cropping, the study above favors full screens | Our compromise between the two | Editorial |
+| Cover personal data with a solid fill | [Google's style guide](https://developers.google.com/style/images): blur and mosaic can be reversed | Written for documentation | Style guide |
+| Repeat facts from images in the text | [The Otterly experiment](https://otterly.ai/blog/geo-experiment-image-metadata): when a fact was only in the image, file name, alt or caption, 2.5% of 120 runs gave the right answer | One invented fact, five AI systems, a seller of AI visibility tools | Experiment |
+| Good images can appear in AI features | [Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) | Appearance isn't guaranteed | Platform |
+| No set number of images | [A citation study](https://tjrobertson.com/ai-citation-study/): AI systems cited pages with many images slightly less often | The cause isn't proven | Association |
+| File name, alt, `img` with `src`, cover without a logo or much text | [Google](https://developers.google.com/search/docs/appearance/google-images) | The file name gives only a very light clue | Platform |
+| Size attributes, no lazy loading for the cover | [web.dev](https://web.dev/articles/browser-level-image-lazy-loading) | | Platform |
+| Empty alt for decoration | [W3C](https://www.w3.org/WAI/tutorials/images/decision-tree/) | | Accessibility guidance |
+| Label realistic AI images | [European Commission](https://digital-strategy.ec.europa.eu/en/node/16868/printable/pdf) on Article 50(4) of the AI Act | Lighter duty for evident art, satire and fiction, and exceptions set by law. We label everywhere | EU law, our rule everywhere |
+| 360 px, the answer before the image, one mark per screenshot | Our choice | We found no studies of exactly these points | Editorial |
 
 ## Measuring visibility in AI
 

@@ -1,4 +1,4 @@
-# SEO · 3.2
+# SEO · 3.3
 
 [Routes and priorities](CORE.md)
 
@@ -9,7 +9,7 @@
 3. **Address** is short and made of words from the topic. After publication it changes only with a redirect.
 4. **Links from the article** lead to related pages and, in product mode, to the service. The link text says what will open.
 5. **Links to the article:** for one to three published pages, write a finished sentence with the link and name the place. If you have no list of pages, write "not selected".
-6. **Image,** if it helps: file name, caption, alt, rights. Personal data is hidden.
+6. **Images** follow [Images and screenshots](IMAGES.md): cover, file name, alt, caption, rights. Personal data is hidden.
 7. **Structured data** follows the section below and is built from the final text.
 8. **Languages:** each language has its own address, full text and mutual hreflang links. One page uses one language, menu included. Don't redirect people by country or browser. Give links to the other versions.
 
@@ -111,6 +111,8 @@ Once, and after major changes. Don't present a check of a mockup as a check of t
 - [ ] A long article has a table of contents
 - [ ] The FAQ is open or folded with `<details>`, and its text is in the HTML
 - [ ] Nothing shifts on a phone, and tables are readable
+- [ ] Images are `<img>` with `src`, `width`, `height` and `alt`. Those below the first screen load lazily, the cover doesn't
+- [ ] A large screenshot opens at full size
 - [ ] Open Graph: og:title, og:description, og:image, og:url
 
 **Path for an AI agent**

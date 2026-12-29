@@ -2,6 +2,12 @@
 
 The rules have a version such as 3.1. The plugin adds a third number, which grows with each release: 3.1.2 is the second set of fixes to rules 3.1. Install or update the plugin to get the newest one.
 
+## 3.3.0 · 29 December 2026
+
+- New module [Images and screenshots](rules/IMAGES.md): when an image is needed, where it goes, how to take a screenshot, what search and AI systems need, rights and AI images.
+- Every article has a cover. Images inside the text are added only when they do a job.
+- Quality gate: Q12 uses the new image check.
+
 ## 3.2.0 · 28 December 2026
 
 - Localization: the reader is addressed politely by default, with the right form and an example for 12 languages and variants. Polish uses Państwo or a sentence with no address, not "wy".

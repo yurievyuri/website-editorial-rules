@@ -4,7 +4,7 @@ A page can read smoothly and still be useless: the figure has no source, the adv
 
 They work for any site and language. Whatever is specific to your project goes into a short project card, not into the rules.
 
-**Current version:** 3.2, 28 December 2026. See [what changed](CHANGELOG.md) and [how to suggest a change](CONTRIBUTING.md).
+**Current version:** 3.3, 29 December 2026. See [what changed](CHANGELOG.md) and [how to suggest a change](CONTRIBUTING.md).
 
 ## What changes in the text
 
@@ -56,6 +56,7 @@ Start with [the routes and main rules](rules/CORE.md): a table there shows which
 | What does the reader need? | [Research](rules/RESEARCH.md) |
 | Can I claim this? | [Fact check](rules/FACT-CHECK.md) |
 | How do I build and edit the text? | [Writing](rules/WRITING.md) |
+| Do I need an image or a screenshot here? | [Images](rules/IMAGES.md) |
 | How will people and AI systems find it? | [Search](rules/SEO.md), [AI answers](rules/GEO-AEO.md) |
 | Is it ready to publish? | [Quality gate](rules/QUALITY-GATE.md) |
 | How do I release it in other languages? | [Localization](rules/LOCALIZATION.md) |

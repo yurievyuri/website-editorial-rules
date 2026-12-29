@@ -1,4 +1,4 @@
-# Writing · 3.4
+# Writing · 3.5
 
 [Routes and priorities](CORE.md)
 
@@ -132,13 +132,15 @@ For any language. Change only what gets in the way of reading.
 | A rare word | The word people say |
 | A striking image instead of a number: "you'll pay the full price" | A number or a direct description |
 
-**Rhythm.** Sentences and paragraphs of different lengths. Start with the known and end with the new. There is no length limit: a long sentence is fine if it is clear the first time.
+**Rhythm.** Read the text aloud. If sentences of the same shape bury the point, change the pace. Keep a repeat that works, as in a comparison: "Same file. Same branch. Different result." There is no length limit: a long sentence is fine if it is clear the first time. It usually helps to start with the known and end with the new, but lead with the result when the reader needs it first.
 
-> **Flat.** Clients often forget appointments. Specialists lose working time. Reminders help solve the problem.
+> **Flat.** Clients forget appointments. This is normal. A week holds a hundred other things. A reminder can help. It doesn't help if their plans have changed.
 >
-> **Alive.** Clients forget appointments, and that's normal: a week holds a hundred other things. Remind them the day before. If plans have changed, you'll know early.
+> **Alive.** Clients forget appointments, and that's normal: a week holds a hundred other things. A reminder can help, unless their plans have changed.
 
-Join thoughts with ordinary words: "but", "so", "because". A row of separate statements sounds like a manual. Read the text aloud and rewrite what you wouldn't say.
+Both versions say the same. Only the rhythm differs.
+
+Join thoughts with ordinary words: "but", "so", "because". A row of separate statements sounds like a manual.
 
 Keep the author's voice. Don't add mistakes, slang or personal experience to seem human. Don't aim for a score in an AI detector.
 
@@ -151,7 +153,7 @@ Articles and posts may be funny, and now and then a little cynical, if that make
 1. **The target** is the situation, habits, advertising promises, the way the trade works, or ourselves. Never the reader, a client, a competitor, a nation, a profession or a person in trouble.
 2. **The joke grows out of the topic.** An unrelated meme leads away from the thought.
 3. **Facts are said straight:** a figure, price, condition or promise carries no irony. An exaggeration is obvious at once.
-4. **Usefulness follows cynicism.** A text that only grumbles isn't published.
+4. **Usefulness follows cynicism.** A text that only grumbles isn't published. Check that the joke doesn't reproach the reader you are helping: "if you'd also like the client to turn up" does.
 5. **Take the joke out.** If the meaning went with it, the text isn't ready. If you doubt that it's funny, leave it out.
 6. **How much:** one joke per post, one or two per article.
 7. **Another language** gets the joke rewritten so it's funny there, a new one or none. Don't translate it word for word.
@@ -161,7 +163,7 @@ In an article, a joke fits the story, an example or a transition. Titles, headin
 | Wrong | Right |
 |---|---|
 | Clients forgot everything again, what can you expect from them 😂 | The chair, at least, was on time. |
-| Our competitors still use fax machines, lol | A reminder sent a week ahead mostly exists so you can say you sent one. If you'd also like the client to turn up, write the day before. |
+| Our competitors still use fax machines, lol | Your reminder says "Delivered". Booking software people, us included, call that a success and go to lunch. "Delivered" isn't "coming", though. |
 
 ## Other pages
 

@@ -1,4 +1,4 @@
-# Quality gate · 3.4
+# Quality gate · 3.5
 
 [Routes and priorities](CORE.md)
 
@@ -21,7 +21,7 @@ Fill in a row for each question: **ID | Yes, No, Not checked or Not applicable |
 | Q11 | Are the feature, limitations, action address, starting conditions and the price, or a way to learn it, confirmed? Give a response time only if confirmed. | product texts |
 | Q12 | Are metadata, links, [images](IMAGES.md#image-check) and language versions ready? Is the reader addressed in one form, polite unless the owner chose otherwise? | everything |
 | Q13 | Does the markup match the text, and which checks passed? | everything with markup |
-| Q14 | Do all copies agree, including the product description on the home page, in the terms, help and sign-up page? | everything |
+| Q14 | Do all copies agree, including other languages, [published and scheduled posts](SOCIAL-POSTS.md#when-a-fact-changes) and the product description on the home page, in the terms, help and sign-up page? | everything |
 | Q15 | What consequences are possible, who reviewed the text and who is responsible for release? | everything is screened |
 
 A check by the same model remains a **self-check**, however many passes there are. Give an independent reviewer the text, sources and criteria without your own ratings. Ask them to find the strongest unsupported claim and a case where the advice does harm. After two rounds, hand over with a list of open questions.

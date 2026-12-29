@@ -1,4 +1,4 @@
-# Website text rules · version 3.4
+# Website text rules · version 3.5
 
 Edition of 29 December 2026. Instructions for the writer, human or model, and for the editor. They work for any project, service and language. Anything specific to one project goes into its project card, not here. Evidence and links live separately in [Evidence and sources](SOURCES.md). You don't need them to write a text.
 
@@ -12,7 +12,7 @@ Edition of 29 December 2026. Instructions for the writer, human or model, and fo
 
 ## How to use the rules
 
-Start here and open modules by task. Within your route, apply version 3.4 in full.
+Start here and open modules by task. Within your route, apply version 3.5 in full.
 
 | Task | Sequence |
 |---|---|
@@ -34,7 +34,7 @@ Start here and open modules by task. Within your route, apply version 3.4 in ful
 | Edit of a finished text | Limits of the edit, then steps 3 and 5–9 for the changed places and every repeat of them |
 | Update | [After publication](MEASUREMENT.md#after-publication), then steps 3–9 for the changes |
 | Distribution of a finished text | Step 0, [Free channels](DISTRIBUTION.md), step 7 for each version |
-| Post for LinkedIn, Facebook, Threads, X or Reddit | Step 0, [Free channels](DISTRIBUTION.md), [Social posts](SOCIAL-POSTS.md) with its post check |
+| Post for LinkedIn, Facebook, Threads, X or Reddit | Step 0, [Free channels](DISTRIBUTION.md), [Social posts](SOCIAL-POSTS.md) with its post check, which includes Q14 and Q15 |
 | Audit | Leave the original unchanged. Follow [Review of a published page](QUALITY-GATE.md#review-of-a-published-page) |
 | Site setup | [Structured data](SEO.md#structured-data) and [Site setup](SEO.md#site-setup) |
 
@@ -59,7 +59,7 @@ Set the mode and don't change it to get a better score.
 
 | Topic | Don't write | Write |
 |---|---|---|
-| Appointment reminders | We now have automatic visit reminders. | A client forgot the appointment and the hour was lost. The service reminds them the day before, and if they cancel, you have time to give the slot to someone else. |
+| Appointment reminders | We now have automatic visit reminders. | A client forgot the appointment and the hour was lost. The service reminds them the day before, and if they cancel, you still have a chance to fill it. |
 | Data export | Excel export has been implemented. | The accountant wants the table by tonight. Press "Download" and send the file. |
 
 The examples in these documents are invented. They show a technique and are not facts for articles.

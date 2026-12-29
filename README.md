@@ -4,13 +4,13 @@ A page can read smoothly and still be useless: the figure has no source, the adv
 
 They work for any site and language. Whatever is specific to your project goes into a short project card, not into the rules.
 
-**Current version:** 3.4, 29 December 2026. See [what changed](CHANGELOG.md) and [how to suggest a change](CONTRIBUTING.md).
+**Current version:** 3.5, 29 December 2026. See [what changed](CHANGELOG.md) and [how to suggest a change](CONTRIBUTING.md).
 
 ## What changes in the text
 
 | Topic | Before | After |
 |---|---|---|
-| Appointment reminders | We now have automatic visit reminders. | A client forgot the appointment and the hour was lost. The service reminds them the day before, and if they cancel, you have time to give the slot to someone else. |
+| Appointment reminders | We now have automatic visit reminders. | A client forgot the appointment and the hour was lost. The service reminds them the day before, and if they cancel, you still have a chance to fill it. |
 | Data export | Excel export has been implemented. | The accountant wants the table by tonight. Press "Download" and send the file. |
 
 Both examples are invented. The "after" version starts with the reader's trouble and names the action.

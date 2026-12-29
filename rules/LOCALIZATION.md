@@ -1,4 +1,4 @@
-# Localization · 3.4
+# Localization · 3.5
 
 [Routes and priorities](CORE.md)
 
@@ -17,7 +17,7 @@ Keep a dependency map next to each version. The example below is hypothetical.
 | F1 | 1 | ES / es-ES | Intro, table, FAQ, JSON-LD | 203 − 181 = 22 s | Needed |
 | F1 | 1 | BR / pt-BR | Table, caption, post | 22 / 203 ≈ 10.8% | Needed |
 
-When a claim changes, raise its version, find every row with that ID, mark them "Check needed" and reopen Q14 for those materials. Don't release affected versions with a critical error. In published ones, fix or remove the dangerous fragment at once. After checking each place, record the version, date and checker. Any edit affects every version with that ID, whatever the language. For example, the general es version also depends on the Mexican price if it mentions it. Recalculate all derived values.
+When a claim changes, raise its version, find every row with that ID, mark them "Check needed" and reopen Q14 for those materials. Don't release affected versions with a critical error. In published ones, fix or remove the dangerous fragment at once. After checking each place, record the version, date and checker. Any edit affects every version with that ID, whatever the language or channel, scheduled [posts](SOCIAL-POSTS.md#when-a-fact-changes) included. For example, the general es version also depends on the Mexican price if it mentions it. Recalculate all derived values.
 
 ## Without a native speaker
 

@@ -2,6 +2,17 @@
 
 The rules have a version such as 3.1. The plugin adds a third number, which grows with each release: 3.1.2 is the second set of fixes to rules 3.1. Install or update the plugin to get the newest one.
 
+## 3.5.0 · 29 December 2026
+
+Changes after two rounds of independent review by GPT.
+
+- Social posts: what to do with all copies when a fact changes. The post check accepts "Not applicable" and a post without a link, and now covers community rules, Q14, Q15 and whether the advice is safe to follow as written.
+- Free channels: one rule for platform rules that don't open. A post may have no link if the reason is recorded.
+- The advice "remind them the day before" is gone: it came too late where free cancellation ends earlier.
+- Writing: the rhythm rule no longer counts similar sentences, and its example changes only the rhythm. A joke doesn't reproach the reader.
+- New sample posts: the Russian and English versions are written separately.
+- Sources: exact measures and audiences in the studies, and the current link limits on Facebook.
+
 ## 3.4.0 · 29 December 2026
 
 - New module [Social posts](rules/SOCIAL-POSTS.md): how to write for LinkedIn, Facebook, Threads, X and Reddit, with examples in English and Russian and a check before posting.

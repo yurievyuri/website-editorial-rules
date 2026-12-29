@@ -1,4 +1,4 @@
-# Free channels · 3.4
+# Free channels · 3.5
 
 [Routes and priorities](CORE.md)
 
@@ -9,7 +9,7 @@ Goal: bring the right people without paying for placement. Take one topic and ch
 1. Search and AI answers work for every text: that is steps 0–9.
 2. For each language, add one or two platforms where your readers already discuss this task. For communities, check for recent discussions. For product listings, search and maps, check demand, availability and whether you meet the platform's conditions.
 3. In each language, start with one platform where somebody can answer questions, and keep at it until you see a result or its absence. Record the deadline and decision threshold in advance.
-4. Open the current rules of the platform and the community. Record the date and what they say about links, self-promotion, repeats and AI-generated text. If you can't reach the rules, don't publish. If AI text is banned, stop and give the author only the rules and the link.
+4. Before you draft, open the current rules of the platform and the community. Record the date and what they say about links, self-promotion, repeats and AI-generated text. If AI text is banned, stop and give the author only the rules and the link. If the rules don't open, hold that destination: no draft for it and no release. In trial mode you may practice the general format without naming a destination. Open the rules again on the day of release.
 
 | Channel | When it fits | What to bring | What not to do |
 |---|---|---|---|
@@ -55,12 +55,12 @@ Don't carry a platform's popularity from one country to another: Reddit is promi
 2. The condition and limitation travel with the fact. A short post doesn't lose the caveat.
 3. State your connection to the service in the message itself: "I make this service". A note in your profile doesn't replace that.
 4. Publish the full copy on your own site first. On another site, ask for `noindex` on the copy. If that's impossible, give a reworked or shortened but complete version. Set a canonical to the original where you can, but don't rely on it.
-5. Tag links with `utm_source`, `utm_medium` and `utm_campaign` if the platform allows it. Links inside your own site have no tags.
+5. A post may have no link: then record "no link" and why. Tag the links you do use with `utm_source`, `utm_medium` and `utm_campaign` if the platform allows it. Links inside your own site have no tags.
 6. Answer questions after publishing. A good new question goes back into the article's FAQ.
 
 > **Weak.** Great question! We've written a detailed article about this, follow the link.
 >
-> **Good.** Remind them the day before, not a week ahead: that leaves time to give the slot to someone else. Ask for a "yes" or "no". It won't bring back people who changed their minds. I make a booking service, so I'm judging by my own clients. I can post a ready reminder text right here.
+> **Good.** Ask for a "yes" or "no" while they can still cancel for free and you can still offer the slot to someone else. If free cancellation ends 48 hours before, a message the day before is too late. It won't bring back people who changed their minds. I make a booking service, so I'm judging by my own clients. I can post a ready reminder text right here.
 
 The phrase about your own clients is allowed only if you have that data.
 
@@ -73,7 +73,7 @@ The phrase about your own clients is allowed only if you have that data.
 
 Check advertising and mailing law for the reader's country. A post about your own service may be treated differently on your page and on someone else's platform.
 
-**Done when** the text has on record: the platform and why, the date its rules were checked, a finished message if the platform permits it, a tagged link, a measure, a deadline and a threshold. The owner publishes, or someone they have directly instructed.
+**Done when** the text has on record: the platform and why, the date its rules were checked, a finished message if the platform permits it, a tagged link or the reason there is none, a measure, a deadline and a threshold. The owner publishes, or someone they have directly instructed.
 
 ### Channels by type of project
 

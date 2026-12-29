@@ -56,12 +56,14 @@ Under it, keep a list of images:
 
 ### Choose how to make it
 
+**Vector drawings are for the interface, images are for articles.** Flat vector scenes suit buttons, empty screens, first steps in the service and feature blocks. A cover or a scene in an article is an image with light, depth and texture: a photo reworked into the site's style, a collage or a painted picture. In an article, use vector only for diagrams, charts and marks on screenshots. If the owner has approved another choice in the style file, follow the style file.
+
 | What you need | How to make it |
 |---|---|
 | A diagram, a chart, exact words or numbers | Code: SVG or HTML. Every number comes from the [claim register](FACT-CHECK.md) |
-| A symbol or a scene from plain shapes | Code |
-| People, animals, hands, complex objects | Artwork by an illustrator with a license that allows changes, or an image generator, such as ChatGPT. Draw them in code only with a tested drawing method: approved examples to compare with and a check of every part up close |
-| Light, texture, a detailed place | An image generator |
+| A cover or a scene in an article | A [source photo](#source-photos) you may rework, brought into the site's style, or an image generator |
+| A symbol or a small scene for the interface | Vector, in code or from a ready set |
+| People, animals, hands, complex objects in vector | Artwork by an illustrator with a license that allows changes, or an image generator, such as ChatGPT. Draw them in code only with a tested drawing method: approved examples to compare with and a check of every part up close |
 | A real product, place, person or event | A real photo. Don't generate it |
 | The service's screen | A [screenshot](IMAGES.md#screenshots) |
 
@@ -69,7 +71,7 @@ A ready drawing skill can give you such a method. For example, the [illustration
 
 Several ready drawings go into one picture only if they come from one set, with the same line and colors. Add your own part that carries the idea, so the picture doesn't look like every other site that uses the set.
 
-If you have no image generator, give the owner a package: the finished request, the reference files in order, the size and the file name. Say that the image isn't made yet.
+If you have neither a suitable photo nor an image generator, give the owner a package: the finished request, the reference files in order, the size and the file name. Say that the image isn't made yet.
 
 ### Source photos
 

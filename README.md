@@ -1,10 +1,21 @@
 # Editorial rules for website texts
 
-A page can read smoothly and still be useless: the figure has no source, the advice doesn't follow from it, and the reader never learns what to do next. These rules take a writer, human or AI, from the reader's question to a checked page that is ready for search and AI answers. They don't promise rankings, and they don't replace a specialist on health, money, law or safety.
+Free writing rules and a Claude Code plugin for articles, landing pages and social posts that people can find through search (SEO) and AI answers (GEO and AEO). They are for site owners, writers and editors, and they work with any AI model or with none.
 
-They work for any site and language. Whatever is specific to your project goes into a short project card, not into the rules.
+A page can read smoothly and still be useless: the figure has no source, the advice doesn't follow from it, and the reader never learns what to do next. These rules lead from the reader's question to a checked page. They don't promise rankings, and they don't replace a specialist on health, money, law or safety.
 
-**Current version:** 3.5, 29 December 2026. See [what changed](CHANGELOG.md) and [how to suggest a change](CONTRIBUTING.md).
+## At a glance
+
+| | |
+|---|---|
+| **What you can do** | Write, review, translate and share website texts |
+| **Works with** | Claude Code as a plugin, any other AI model as files, or a person with no AI |
+| **Languages** | The rules are in English. The texts can be in any language, with the polite form of address set out for 12 languages and variants |
+| **Final check** | 15 acceptance questions, from the reader's need to who is responsible for the release |
+| **Price** | Free, for business too, if you credit the author |
+| **Version** | 3.5, 29 December 2026. See [what changed](CHANGELOG.md) and [how to suggest a change](CONTRIBUTING.md) |
+
+Whatever is specific to your project goes into a short project card, not into the rules.
 
 ## What changes in the text
 
@@ -30,7 +41,7 @@ You get back a status with a list of gaps, the clean text, the page materials (t
 
 ## Use them in Claude Code
 
-The repository is also a plugin with four skills. With access to the repository and Claude Code 2.1.275 or later, run this inside Claude Code:
+The repository is also a Claude Code plugin with four skills. With access to the repository and Claude Code 2.1.275 or later, run this inside Claude Code:
 
 ```text
 /plugin install editorial-rules --marketplace yurievyuri/website-editorial-rules
@@ -43,7 +54,7 @@ Then describe the task in your own words, or call a skill by name:
 | `/editorial-rules:write-text` | Write or update an article, landing page, feature page or comparison |
 | `/editorial-rules:review-text` | Find what blocks publication in a finished text |
 | `/editorial-rules:localize-text` | Prepare versions for other languages and countries |
-| `/editorial-rules:distribute-text` | Choose free channels and draft posts for them |
+| `/editorial-rules:distribute-text` | Choose free channels and draft posts for LinkedIn, Facebook, Threads, X, Reddit and others |
 
 The skills only open the right rules in the right order. When a rule changes, it changes in one place. If the plugin isn't available in your session, use the message from the previous section.
 
@@ -80,6 +91,16 @@ The sample is a trial text, so the script lists what still blocks its release. I
 On 28 December 2026 we compared version 3.1 of these rules with a much shorter version on six pairs of texts. The full rules won two pairs, the short ones won one, and three had no winner. That is too few to prove that either is better, and all the judges were AI models. We kept the full rules because the short version failed three of the five conditions set in advance. The [report](pilot/REPORT.md) has the details.
 
 Nobody has measured yet how the rules affect traffic or sign-ups. Record your own baseline before you change a page, as [Measurement](rules/MEASUREMENT.md) describes.
+
+## Questions and answers
+
+**What is the difference between SEO, GEO and AEO?** SEO helps people find a page in search results. AEO, answer engine optimization, makes a short exact answer easy to pick out of the page. GEO, generative engine optimization, is about AI systems mentioning and citing the page correctly. The terms overlap, so one text has to serve all three.
+
+**Will an article written by these rules rank first or get cited by ChatGPT?** Nobody can promise that. The rules cover what you control on the page: a clear answer, checked facts, sources and markup that matches the text. The search engine or AI system decides the rest.
+
+**Will the text pass an AI detector?** That isn't the goal, and the rules tell you not to chase a detector score. They remove empty phrases, keep the author's voice and forbid invented experience.
+
+**Will the plugin publish anything for me?** The skills tell Claude not to publish or post. You do that yourself, or ask for it directly.
 
 ## Start with one page
 

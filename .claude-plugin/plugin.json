@@ -1,10 +1,10 @@
 {
   "name": "editorial-rules",
-  "version": "3.5.0",
-  "description": "Write, review, localize and distribute website texts by one set of rules: evidence first, useful to the reader, ready for search and AI answers.",
+  "version": "3.5.1",
+  "description": "Write, review, translate and share website articles, landing pages and social posts by one set of editorial rules. Covers fact-checking, SEO, GEO and AEO in any language.",
   "author": { "name": "Yura Yurev", "url": "https://yurev.uk/" },
   "license": "CC-BY-4.0 AND MIT",
   "homepage": "https://github.com/yurievyuri/website-editorial-rules#readme",
   "repository": "https://github.com/yurievyuri/website-editorial-rules",
-  "keywords": ["writing", "editorial", "seo", "aeo", "geo", "localization", "fact-checking", "social-media"]
+  "keywords": ["content-writing", "copywriting", "editorial-guidelines", "seo", "geo", "aeo", "generative-engine-optimization", "fact-checking", "localization", "social-media"]
 }

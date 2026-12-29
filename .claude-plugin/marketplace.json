@@ -1,12 +1,12 @@
 {
   "name": "editorial-rules",
   "owner": { "name": "Yura Yurev" },
-  "description": "Website text rules packaged as Claude skills.",
+  "description": "Editorial rules for website texts, packaged as a Claude Code plugin.",
   "plugins": [
     {
       "name": "editorial-rules",
       "source": "./",
-      "description": "Skills that apply the website text rules in this repository."
+      "description": "Write, review, translate and share website articles, landing pages and social posts by one set of editorial rules. Covers fact-checking, SEO, GEO and AEO in any language."
     }
   ]
 }

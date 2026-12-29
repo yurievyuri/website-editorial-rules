@@ -2,6 +2,13 @@
 
 The rules have a version such as 3.1. The plugin adds a third number, which grows with each release: 3.1.2 is the second set of fixes to rules 3.1. Install or update the plugin to get the newest one.
 
+## 3.5.1 · 29 December 2026
+
+The rules themselves haven't changed.
+
+- README: the first paragraph says what the project is and who it is for. New sections "At a glance" and "Questions and answers".
+- Plugin: clearer descriptions and keywords, and an icon.
+
 ## 3.5.0 · 29 December 2026
 
 Changes after two rounds of independent review by GPT.

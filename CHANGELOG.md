@@ -2,6 +2,12 @@
 
 The rules have a version such as 3.1. The plugin adds a third number, which grows with each release: 3.1.2 is the second set of fixes to rules 3.1. Install or update the plugin to get the newest one.
 
+## 3.8.0 · 29 December 2026
+
+- New module [Illustrations](rules/ILLUSTRATIONS.md): how to agree on one style with the owner and record it, find the idea of a picture in the article, choose between code and an image generator, and which source photos may be reworked.
+- New skill `illustrate-article`. The project card has a new field, "Illustrations", with a link to the style file.
+- Sources: what the law, photo sites and studies say about reworked photos and AI pictures.
+
 ## 3.7.0 · 29 December 2026
 
 - Images: a screenshot now marks the part the text is about. New section [Marks on a screenshot](rules/IMAGES.md#marks-on-a-screenshot): which mark to use, how many, and how the text and the marks work together. Before, the rule only limited a screenshot to one mark.

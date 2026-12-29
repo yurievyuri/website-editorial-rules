@@ -22,6 +22,7 @@ These rules apply because the project owner decided so, not because they are pro
 - An article always has an FAQ or another useful block.
 - An article ends with a step into the service.
 - A screenshot marks the part of the screen the text is about.
+- Illustrations come from the meaning of the article and keep one style, which the owner approves and the project records.
 - Every text works for SEO, AEO and GEO.
 - The rules are universal for all the owner's projects.
 - The goal is to attract an audience through every available free opportunity.
@@ -80,6 +81,20 @@ Opened on 28 December 2026. The papers were read as abstracts, not in full. The 
 | Label realistic AI images | [European Commission](https://digital-strategy.ec.europa.eu/en/node/16868/printable/pdf) on Article 50(4) of the AI Act | Lighter duty for evident art, satire and fiction, and exceptions set by law. We label everywhere | EU law, our rule everywhere |
 | Marks on a screenshot | [103 studies](https://sciencedirect.com/science/article/abs/pii/S1747938X17300581): cues that point to the relevant part improved recall (g = 0.53) and use of what was learned (g = 0.33). [GitLab](https://docs.gitlab.com/development/documentation/styleguide/images_and_diagrams) marks screenshots with arrows, [Unity](https://docs-style-guide.unity.com/media/images/captions-annotations/annotated-images) with frames | The studies cover learning materials in general, not articles. In [one experiment](https://onlinelibrary.wiley.com/doi/full/10.1002/acp.3896) with text and graphs, given highlights brought no overall benefit | Experiment, transfer: hypothesis |
 | 360 px, the answer before the image, up to three marks per screenshot | Our choice | We found no studies of exactly these points | Editorial |
+
+## Illustrations
+
+Opened on 29 December 2026. License terms and image models change, so check them on the day.
+
+| Rule | What is known | Limitation | Status |
+|---|---|---|---|
+| Reworking doesn't replace permission | [US Copyright Office](https://www.copyright.gov/help/faq/faq-fairuse.html): you can't claim another's work "no matter how much you change it, unless you have the owner's consent". [EU Court of Justice, C-590/23](https://curia.europa.eu/site/upload/docs/application/pdf/2026-04/cp260050en.pdf): the pastiche exception needs a recognizable dialogue with the original | How much likeness makes an infringement is decided case by case. This isn't legal advice | US and EU law, our rule everywhere |
+| Photo sites allow changes but don't clear people and brands | Terms of [Unsplash](https://unsplash.com/terms), [Pexels](https://www.pexels.com/terms-of-service/) and [Pixabay](https://pixabay.com/service/terms/). Unsplash also bars use in connection with AI datasets, such as training | We found no clear line in them about uploading one photo to a generator to rework it | Platform |
+| Check the license at the source | [Openverse](https://docs.openverse.org/terms_of_service.html) says it doesn't verify licensing status | | Platform |
+| References and a fixed style text | [OpenAI](https://developers.openai.com/api/docs/guides/image-generation): the model may struggle to keep recurring characters and brand elements consistent across generations, and to place text precisely | That references hold a style better than words is our working assumption | Limits: platform. Method: hypothesis |
+| Drawings where a realistic AI picture isn't needed | [43 people](https://dl.acm.org/doi/full/10.1145/3772363.3798849): once AI use was disclosed, trust moved to sites with photos. [77 people](https://www.nngroup.com/articles/ai-generated-images/) saw no loss of trust when they weren't told | Small studies of realistic images, not drawings | Experiment, transfer: hypothesis |
+| Keep the mark inside the file | [Google](https://developers.google.com/search/docs/appearance/structured-data/image-license-metadata) reads the IPTC field for AI images and warns that removing metadata may be illegal in some countries | | Platform |
+| Three styles, three test subjects, three rounds | Our choice | We found no studies of these numbers | Editorial |
 
 ## Measuring visibility in AI
 

@@ -1,4 +1,4 @@
-# Social posts · 3.7
+# Social posts · 3.8
 
 [Routes and priorities](CORE.md)
 

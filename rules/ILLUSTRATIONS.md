@@ -1,0 +1,106 @@
+# Illustrations · 3.8
+
+[Routes and priorities](CORE.md)
+
+How to make a cover or a drawing for an article: from its meaning, from sources you may use, and in one style across the site. Whether an image is needed, and where it goes, is decided in [Images and screenshots](IMAGES.md).
+
+**Order:** style → idea → way of making it → sources → image → check → record.
+
+### Agree on the style once
+
+1. Look for `illustration-style.md` in the project. If the owner has approved a style there, use it and don't ask again.
+2. If there is none, look at the site first: colors, fonts, images already published. Then prepare **three different styles of the same scene** from a real article. A different color alone isn't a different style.
+3. Show them as pictures, not as descriptions. For each, say what it suits, what it does badly and what it takes to repeat it. Recommend one.
+4. The owner chooses. Change what they ask for, one thing at a time.
+5. Before you fix the style, try it on three subjects: an object, a person doing something, an abstract idea. A style that works for only one of them will break in the next article.
+6. Record the approved style in the [style file](#style-file) and save the approved pictures as references.
+
+Until the owner chooses, go on with the text, but don't publish trial images. Only the owner changes an approved style. If they do, keep the old version in the file and list the articles that still use it.
+
+### Style file
+
+One file for the project, `illustration-style.md`, with the reference pictures in a folder next to it. Link to it from the [project card](CORE.md#step-0-project-card).
+
+| Field | What to record |
+|---|---|
+| Approval | Who approved it, the date, the version |
+| Style in one sentence | What makes these pictures recognizable |
+| Technique | Flat shapes, ink line, paper cut, photo collage |
+| Colors | Exact values for background, main shapes and accent, and what the accent marks |
+| Line and texture | Thickness, edges, shadows, grain |
+| Composition | Distance to the subject, empty space, angle, sizes for the cover and for the text |
+| People | How faces, hands, age and skin are drawn, or "no people" |
+| Never | What must not appear |
+| Style text | One paragraph for the image generator. It goes into every request word for word |
+| References | Three to five approved pictures: an object, a person, an idea |
+| Tool | Generator, model, settings and the date, or the code template |
+
+Under it, keep a list of images:
+
+| Image | Article | Idea | Request or code file | Sources and licenses | Tool and date | Approved by |
+|---|---|---|---|---|---|---|
+| [file] | [address] | [one sentence] | [file] | [link, author, license, date opened] | [tool, date] | [who, date] |
+
+### Find the idea in the article
+
+1. Finish this sentence from the text: "After looking at this picture, the reader understands that…"
+2. Write down three scenes that show it. Take the moment from the article's story, where the problem or the change is visible.
+3. Choose the one that fits only this article. Drop light bulbs, handshakes, robots, glowing brains and people smiling at a laptop.
+4. Test the finished picture on someone who hasn't read the article. Ask what it is about. If the answer would fit any article on the site, look for another scene.
+
+| Article | Weak | Good |
+|---|---|---|
+| A client forgot the appointment | A calendar with a bell | An empty chair under a lamp, the clock showing ten past |
+
+### Choose how to make it
+
+| What you need | How to make it |
+|---|---|
+| A diagram, a chart, exact words or numbers | Code: SVG or HTML. Every number comes from the [claim register](FACT-CHECK.md) |
+| A simple scene from a few shapes | Code or an image generator, whichever keeps the style |
+| A scene with people, light or texture | An image generator, such as ChatGPT |
+| A real product, place, person or event | A real photo. Don't generate it |
+| The service's screen | A [screenshot](IMAGES.md#screenshots) |
+
+If you have no image generator, give the owner a package: the finished request, the reference files in order, the size and the file name. Say that the image isn't made yet.
+
+### Source photos
+
+Changing a photo beyond recognition doesn't give you the right to use it. The right comes from the license or from the author, before you start.
+
+| Source | May you rework it? |
+|---|---|
+| Your own or the owner's photo | Yes. If people can be recognized, get their consent |
+| Public domain, CC0 | Yes. Check people, brands and artworks in the picture |
+| CC BY | Yes, with the author, the license and a note about the change |
+| CC BY-SA | Yes, but your picture is then published under the same license |
+| Unsplash, Pexels, Pixabay | Yes, under the site's terms on the day you download it. They don't promise the consent of people or brands in the picture |
+| License with ND | No |
+| License with NC | No, for a site that promotes a service |
+| Image search, social networks, other people's articles, an unknown author | No, unless the author agrees in writing |
+
+1. Open the page of the photo itself. A search engine for free images doesn't guarantee the license.
+2. Record the address, author, license and date **before** you rework the photo.
+3. Before you upload a photo to an image generator, check that the site's terms and the people in it allow that.
+4. Rework a photo to fit the style, not to hide where it came from. Keep the credit the license asks for.
+5. **Any photo may teach you facts:** how a rowing machine is built, what a street in Lisbon looks like. Look at several, write down the facts in words, and draw your own scene. Don't upload the photo, and don't repeat its composition, angle or light.
+6. Don't ask for the style of a named artist, studio or brand. Describe the technique.
+
+### Make the image
+
+1. **Save the request before you run it.** Order: the style text word for word, the scene, the composition, what must not appear.
+2. **Attach the reference pictures** and say what each one is for: "Images 1 and 2 show the style. Don't copy their objects." Words alone don't hold a style from one article to the next.
+3. **No words inside a generated picture.** One picture then serves every language. If words are needed, set them as text on the page or in code.
+4. Make two to four versions, compare them and choose. Then change one thing at a time, and repeat what must stay.
+5. After three failed rounds, change the scene or the way of making it, not the adjectives.
+6. Don't build a new picture on the last one from article to article. Start from the approved references each time, or small deviations add up.
+
+### Illustration check
+
+1. The picture shows the idea of this article, and the test reader named it.
+2. Placed next to the references, it looks like part of the same set: technique, colors, line, people.
+3. Hands, faces, objects, clocks and devices are correct. There are no stray letters or logos.
+4. It reads at a width of 360 px and survives the crop for a social preview.
+5. Every source photo has a license that allows rework, and its credit is on the page if required.
+6. A picture that could be taken for a real photo carries a [visible label](IMAGES.md#rights-and-ai-images). The mark the generator put into the file is still there after compression.
+7. The row in the list of images is filled in. The rest of the [image check](IMAGES.md#image-check) is passed.

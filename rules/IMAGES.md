@@ -1,4 +1,4 @@
-# Images and screenshots · 3.7
+# Images and screenshots · 3.8
 
 [Routes and priorities](CORE.md)
 
@@ -13,6 +13,7 @@ An image belongs where it shows something words explain badly. Every article has
 | See how a process runs or parts connect | A diagram |
 | Compare changes or sizes | A chart, with the numbers in the text or a table next to it |
 | Recognize an object, a place or a person | A real photo |
+| See the situation or the idea of the article, as on a cover | An [illustration](ILLUSTRATIONS.md) in the style of the site |
 | Compare conditions, prices, options | A table in text, not an image |
 
 Test: cover the image. If the reader loses nothing, remove it. Don't put stock photos of smiling people or "mood" pictures inside an article.
@@ -71,7 +72,7 @@ A purely decorative image has an empty alt: `alt=""`.
 
 ### Rights and AI images
 
-- For each image, record the author, the source and the right to use it.
+- For each image, record the author, the source and the right to use it. Reworking someone else's photo doesn't replace that right: see [Source photos](ILLUSTRATIONS.md#source-photos).
 - A diagram or drawing may be made with AI if the facts in it are checked.
 - A realistic AI image of people, places, events or a product carries a visible label. In the EU the law requires this when the image could be taken for a real one.
 - Such an image proves nothing: not a client's result, not a review, not how the service looks.

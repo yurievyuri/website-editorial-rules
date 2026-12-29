@@ -1,4 +1,4 @@
-# Website text rules · version 3.7
+# Website text rules · version 3.8
 
 Edition of 29 December 2026. Instructions for the writer, human or model, and for the editor. They work for any project, service and language. Anything specific to one project goes into its project card, not here. Evidence and links live separately in [Evidence and sources](SOURCES.md). You don't need them to write a text.
 
@@ -12,11 +12,11 @@ Edition of 29 December 2026. Instructions for the writer, human or model, and fo
 
 ## How to use the rules
 
-Start here and open modules by task. Within your route, apply version 3.7 in full.
+Start here and open modules by task. Within your route, apply version 3.8 in full.
 
 | Task | Sequence |
 |---|---|
-| New article | Steps 0–1 below → [research](RESEARCH.md) → [evidence check](FACT-CHECK.md) → [writing](WRITING.md) → [images](IMAGES.md) → [search](SEO.md) and [answer check](GEO-AEO.md) → [acceptance and handover](QUALITY-GATE.md) |
+| New article | Steps 0–1 below → [research](RESEARCH.md) → [evidence check](FACT-CHECK.md) → [writing](WRITING.md) → [images](IMAGES.md), with [illustrations](ILLUSTRATIONS.md) if you make them → [search](SEO.md) and [answer check](GEO-AEO.md) → [acceptance and handover](QUALITY-GATE.md) |
 | Reference page, comparison, product page | The same path with the cuts from the table below. Risk matters more than format |
 | Any new market or parallel release | [Localization](LOCALIZATION.md) before collecting material and again when accepting each version |
 | Distribution and evaluation | [Channels](DISTRIBUTION.md) → [social posts](SOCIAL-POSTS.md) → [measurement](MEASUREMENT.md). Record baseline figures before you change anything |
@@ -81,6 +81,7 @@ Fill it in once. Before each text, check whether the service or the price has ch
 | Published pages | Address and need of each page |
 | Channels | Where pages and followers already exist, who answers questions, how much time there is |
 | Reader's voice | Support mail, reviews, site search, rights to stories and images |
+| Illustrations | Link to the approved [style file](ILLUSTRATIONS.md#style-file), or "not agreed yet" |
 | Contributions | Whether improvements to these rules go back to their public repository: `off`, `ask` or `auto`. If the owner hasn't chosen, `ask`. See [Automatic contributions](../CONTRIBUTING.md#automatic-contributions) |
 
 Ask the owner about everything you don't know in one message, and carry on with the independent part.

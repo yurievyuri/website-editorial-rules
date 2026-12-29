@@ -13,7 +13,7 @@ A page can read smoothly and still be useless: the figure has no source, the adv
 | **Languages** | The rules are in English. The texts can be in any language, with the polite form of address set out for 12 languages and variants |
 | **Final check** | 15 acceptance questions, from the reader's need to who is responsible for the release |
 | **Price** | Free, for business too, if you credit the author |
-| **Version** | 3.7, 29 December 2026. See [what changed](CHANGELOG.md) and [how to suggest a change](CONTRIBUTING.md) |
+| **Version** | 3.8, 29 December 2026. See [what changed](CHANGELOG.md) and [how to suggest a change](CONTRIBUTING.md) |
 
 Whatever is specific to your project goes into a short project card, not into the rules.
 
@@ -41,7 +41,7 @@ You get back a status with a list of gaps, the clean text, the page materials (t
 
 ## Use them in Claude Code
 
-The repository is also a Claude Code plugin with five skills. With access to the repository and Claude Code 2.1.275 or later, run this inside Claude Code:
+The repository is also a Claude Code plugin with six skills. With access to the repository and Claude Code 2.1.275 or later, run this inside Claude Code:
 
 ```text
 /plugin install editorial-rules --marketplace yurievyuri/website-editorial-rules
@@ -53,6 +53,7 @@ Then describe the task in your own words, or call a skill by name:
 |---|---|
 | `/editorial-rules:write-text` | Write or update an article, landing page, feature page or comparison |
 | `/editorial-rules:review-text` | Find what blocks publication in a finished text |
+| `/editorial-rules:illustrate-article` | Agree on one illustration style and make covers and drawings in it |
 | `/editorial-rules:localize-text` | Prepare versions for other languages and countries |
 | `/editorial-rules:distribute-text` | Choose free channels and draft posts for LinkedIn, Facebook, Threads, X, Reddit and others |
 | `/editorial-rules:improve-rules` | Note a gap in the rules, try a fix on a live page and send it back here |
@@ -69,6 +70,7 @@ Start with [the routes and main rules](rules/CORE.md): a table there shows which
 | Can I claim this? | [Fact check](rules/FACT-CHECK.md) |
 | How do I build and edit the text? | [Writing](rules/WRITING.md) |
 | Do I need an image or a screenshot here? | [Images](rules/IMAGES.md) |
+| How do I make illustrations in one style? | [Illustrations](rules/ILLUSTRATIONS.md) |
 | How will people and AI systems find it? | [Search](rules/SEO.md), [AI answers](rules/GEO-AEO.md) |
 | Is it ready to publish? | [Quality gate](rules/QUALITY-GATE.md) |
 | How do I release it in other languages? | [Localization](rules/LOCALIZATION.md) |

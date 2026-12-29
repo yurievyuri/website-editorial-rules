@@ -1,4 +1,4 @@
-# Quality gate · 3.7
+# Quality gate · 3.8
 
 [Routes and priorities](CORE.md)
 

@@ -1,4 +1,4 @@
-# Images and screenshots · 3.6
+# Images and screenshots · 3.7
 
 [Routes and priorities](CORE.md)
 
@@ -8,7 +8,7 @@ An image belongs where it shows something words explain badly. Every article has
 
 | What the reader needs | What to use |
 |---|---|
-| Find a button or setting on a busy screen | A screenshot with one mark |
+| Find a button or setting on a busy screen | A screenshot with that place [marked](#marks-on-a-screenshot) |
 | Know whether it worked | A screenshot of the result |
 | See how a process runs or parts connect | A diagram |
 | Compare changes or sizes | A chart, with the numbers in the text or a table next to it |
@@ -29,12 +29,31 @@ Test: cover the image. If the reader loses nothing, remove it. Don't put stock p
 
 1. **Not for every step.** Take one when the place is hard to find, the result is easy to confuse, or the reader sees the program for the first time. "Press Save" needs no picture.
 2. **Keep the landmarks.** Show the whole window when the reader first meets a screen. After that you may crop, as long as it stays clear where the detail is.
-3. **One mark per image:** a frame, an arrow or a number. Write the explanation in the text, not on the image.
+3. **Mark the part the text is about,** so the reader doesn't have to search the screen. See [Marks on a screenshot](#marks-on-a-screenshot). Leave the marks out only when the whole screen is the point, such as a finished result.
 4. **Readable on a phone.** Check at a width of about 360 px. If the words can't be read, crop the image or let the reader open it at full size.
 5. **Personal data** is replaced with invented data or covered with a solid fill. Blurring can be reversed.
 6. **The real interface.** Don't draw or complete a screen with AI. Record the date and version, and compare the screenshot with the service after the interface changes.
 7. **The language of the screenshot matches the article.** If the interface isn't translated, translate the button names in the text.
 8. **Code, commands and tables** are published as text, not as a screenshot.
+
+### Marks on a screenshot
+
+| What to show | Which mark |
+|---|---|
+| A button, field or area | A frame around it |
+| A small icon or switch | An arrow that points at it |
+| Several parts, or an order of actions | Numbers 1, 2, 3, with the same numbers in the text |
+
+1. **Mark only what the text names.** Up to three marks on one image. If you need more, crop the image or split it in two.
+2. **Don't cover the element or its label.** Leave a small gap between the frame and the button.
+3. **One style for the whole site:** the same color, line and shape. The color stands out from the interface, and the mark is still visible at a width of 360 px.
+4. **The text works without the picture.** Give the name of the element as it appears on the screen, and its place. The alt text names the marked element too.
+5. **The explanation stays in the text.** On the image it can't be translated, found by search or read aloud.
+6. **Keep the clean original.** You will need it for other languages and after the interface changes.
+
+| Weak | Good |
+|---|---|
+| Open the export settings, as shown in the screenshot. | Press **Export** in the top right corner (1), then choose the period (2). The screenshot has a frame around each, with the same numbers. |
 
 ### Search and AI answers
 
@@ -64,5 +83,5 @@ Use it to answer the image part of [Q12](QUALITY-GATE.md).
 1. Each image inside the text helps the reader understand, find or compare.
 2. Without images, the article keeps every fact and step.
 3. On a phone everything is readable, and the opening answer comes before the image.
-4. Screenshots show no personal data, and their interface and language are current.
+4. On screenshots, the parts the text names are marked, and nothing important is covered. There is no personal data, and the interface and language are current.
 5. The alt text, rights and cover are in place, and realistic AI images are labeled.

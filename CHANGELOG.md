@@ -2,6 +2,11 @@
 
 The rules have a version such as 3.1. The plugin adds a third number, which grows with each release: 3.1.2 is the second set of fixes to rules 3.1. Install or update the plugin to get the newest one.
 
+## 3.7.0 · 29 December 2026
+
+- Images: a screenshot now marks the part the text is about. New section [Marks on a screenshot](rules/IMAGES.md#marks-on-a-screenshot): which mark to use, how many, and how the text and the marks work together. Before, the rule only limited a screenshot to one mark.
+- Sources: what studies and style guides say about marks.
+
 ## 3.6.0 · 29 December 2026
 
 - Contributions: a project that uses the rules can send improvements back automatically. A new or changed rule must first work on a published page. The project card has a new field, "Contributions": `off`, `ask` (the default) or `auto`.

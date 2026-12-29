@@ -21,6 +21,7 @@ These rules apply because the project owner decided so, not because they are pro
 - An article always has a block of facts for AI.
 - An article always has an FAQ or another useful block.
 - An article ends with a step into the service.
+- A screenshot marks the part of the screen the text is about.
 - Every text works for SEO, AEO and GEO.
 - The rules are universal for all the owner's projects.
 - The goal is to attract an audience through every available free opportunity.
@@ -60,7 +61,7 @@ These rules apply because the project owner decided so, not because they are pro
 
 ## Images and screenshots
 
-Opened on 28 December 2026. The papers were read as abstracts, not in full.
+Opened on 28 December 2026. The papers were read as abstracts, not in full. The row about marks was added on 29 December from abstracts and search excerpts.
 
 | Rule | What is known | Limitation | Status |
 |---|---|---|---|
@@ -77,7 +78,8 @@ Opened on 28 December 2026. The papers were read as abstracts, not in full.
 | Size attributes, no lazy loading for the cover | [web.dev](https://web.dev/articles/browser-level-image-lazy-loading) | | Platform |
 | Empty alt for decoration | [W3C](https://www.w3.org/WAI/tutorials/images/decision-tree/) | | Accessibility guidance |
 | Label realistic AI images | [European Commission](https://digital-strategy.ec.europa.eu/en/node/16868/printable/pdf) on Article 50(4) of the AI Act | Lighter duty for evident art, satire and fiction, and exceptions set by law. We label everywhere | EU law, our rule everywhere |
-| 360 px, the answer before the image, one mark per screenshot | Our choice | We found no studies of exactly these points | Editorial |
+| Marks on a screenshot | [103 studies](https://sciencedirect.com/science/article/abs/pii/S1747938X17300581): cues that point to the relevant part improved recall (g = 0.53) and use of what was learned (g = 0.33). [GitLab](https://docs.gitlab.com/development/documentation/styleguide/images_and_diagrams) marks screenshots with arrows, [Unity](https://docs-style-guide.unity.com/media/images/captions-annotations/annotated-images) with frames | The studies cover learning materials in general, not articles. In [one experiment](https://onlinelibrary.wiley.com/doi/full/10.1002/acp.3896) with text and graphs, given highlights brought no overall benefit | Experiment, transfer: hypothesis |
+| 360 px, the answer before the image, up to three marks per screenshot | Our choice | We found no studies of exactly these points | Editorial |
 
 ## Measuring visibility in AI
 

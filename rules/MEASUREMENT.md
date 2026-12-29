@@ -1,4 +1,4 @@
-# Measurement · 3.6
+# Measurement · 3.7
 
 [Routes and priorities](CORE.md)
 

@@ -73,6 +73,39 @@ Several ready drawings go into one picture only if they come from one set, with 
 
 If you have neither a suitable photo nor an image generator, give the owner a package: the finished request, the reference files in order, the size and the file name. Say that the image isn't made yet.
 
+### Ready sets
+
+Licenses opened on 29 December 2026. Open the license page again on the day you download, because terms change.
+
+**For the interface: vector drawings**
+
+| Set | What is in it | License |
+|---|---|---|
+| [Open Doodles](https://www.opendoodles.com/about) | People in black ink with one accent color | CC0 |
+| [Open Peeps](https://www.openpeeps.com/) | Hand-drawn people you put together from hair, faces and bodies | CC0 |
+| [Humaaans](https://pablostanley.gumroad.com/l/humaaans) | Flat people with changeable poses and clothes | CC0 |
+| [Transhumans](https://www.transhumans.xyz/) | Science fiction characters | CC0 |
+| [IRA Design](https://iradesign.io/license) | Characters, objects and backgrounds in outline and gradients | MIT |
+| [unDraw](https://undraw.co/license) | Flat scenes on many topics | Its own: free for business, no credit. No packs, no AI training, no automated search or download |
+| [DrawKit](https://www.drawkit.com/license) | Illustrations and icons | Its own: free for business, no credit. No sharing of the files, no AI training |
+| [Blush](https://blush.design/license) | Drawings by different artists | Its own: free for business, no credit. No resale, no sharing of the files, no merchandise |
+
+**For articles: material for a collage or a reworked picture**
+
+| Collection | What is in it | License |
+|---|---|---|
+| [The Met](https://www.metmuseum.org/hubs/open-access) | Over 492,000 images of artworks | CC0 for works marked as open access |
+| [Smithsonian](https://www.si.edu/openaccess/faq) | Millions of items: science, technology, nature, history | CC0 only where the item says so |
+| [Art Institute of Chicago](https://www.artic.edu/open-access/open-access-images) | Over 50,000 images of artworks | CC0 only where the item says so |
+| [National Gallery of Art](https://www.nga.gov/artworks/free-images-and-open-access) | Over 60,000 images | Free for any use, commercial included |
+
+Photos of today's life come from the sites in [Source photos](#source-photos).
+
+1. **Choose one set for the site** and write it into the style file, with the license and the date.
+2. If the terms forbid automated download, the owner downloads the file, not the agent.
+3. Don't put the files of a set into a public repository or a template unless the license is CC0 or MIT. With MIT, keep the license text next to them.
+4. **"Free" on the page isn't a license.** Fresh Folk, for example, is free, but its [license](https://fresh-folk.com/) forbids business use and changes.
+
 ### Source photos
 
 Changing a photo beyond recognition doesn't give you the right to use it. The right comes from the license or from the author, before you start.

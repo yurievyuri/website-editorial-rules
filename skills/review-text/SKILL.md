@@ -14,5 +14,6 @@ The rules live in `${CLAUDE_PLUGIN_ROOT}/rules`. If this skill and the rules dif
 5. Answer every applicable question from Q01 to Q15 with a place in the text and evidence.
 6. If the text and its appendix use the format in `${CLAUDE_PLUGIN_ROOT}/examples`, run `python3 "${CLAUDE_PLUGIN_ROOT}/tools/check_article.py" ARTICLE MATERIALS`. The script compares copies and doesn't judge meaning.
 7. Report blockers first, then other remarks. Each remark has a place, a reason and a replacement. For a live page, use the urgency table and the report order from the same section.
+8. If the mistake came from a missing or unclear rule, use the `improve-rules` skill to note it.
 
 Say plainly that a review by a model doesn't replace the human review Q15 may require.

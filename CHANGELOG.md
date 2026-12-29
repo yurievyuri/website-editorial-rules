@@ -2,6 +2,12 @@
 
 The rules have a version such as 3.1. The plugin adds a third number, which grows with each release: 3.1.2 is the second set of fixes to rules 3.1. Install or update the plugin to get the newest one.
 
+## 3.6.0 · 29 December 2026
+
+- Contributions: a project that uses the rules can send improvements back automatically. A new or changed rule must first work on a published page. The project card has a new field, "Contributions": `off`, `ask` (the default) or `auto`.
+- New skill `improve-rules`, and templates for pull requests and issues.
+- The owner raises the version at release, not the contributor.
+
 ## 3.5.1 · 29 December 2026
 
 The rules themselves haven't changed.

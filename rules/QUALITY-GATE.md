@@ -1,4 +1,4 @@
-# Quality gate · 3.5
+# Quality gate · 3.6
 
 [Routes and priorities](CORE.md)
 
@@ -45,6 +45,8 @@ Hand over in this order:
 5. For a planned publication, a distribution plan based on [Free channels](DISTRIBUTION.md): one or two platforms and the permitted format for each. If AI text is banned, leave only the platform's rules.
 
 The owner publishes, or someone they have directly instructed.
+
+If a rule failed or was missing along the way, note it as [Automatic contributions](../CONTRIBUTING.md#automatic-contributions) describes. This doesn't delay the text.
 
 ### Setting statuses
 

@@ -13,5 +13,6 @@ The rules live in `${CLAUDE_PLUGIN_ROOT}/rules`. This skill only sets the order.
 4. For more than one language, use the `localize-text` skill after the main version passes acceptance.
 5. Fill in Q01–Q15 with evidence. Your own check is a self-check, so never set Q15 to "Yes" for yourself.
 6. Hand over in the order given in step 9 of `QUALITY-GATE.md`: status and gaps first, then the clean text, then the page materials and the editor's appendix.
+7. If a rule failed or was missing, use the `improve-rules` skill to note it.
 
 Don't publish. The owner does that, or tells you to directly.

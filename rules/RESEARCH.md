@@ -1,4 +1,4 @@
-# Research · 3.5
+# Research · 3.6
 
 [Routes and priorities](CORE.md)
 

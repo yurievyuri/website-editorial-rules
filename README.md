@@ -13,7 +13,7 @@ A page can read smoothly and still be useless: the figure has no source, the adv
 | **Languages** | The rules are in English. The texts can be in any language, with the polite form of address set out for 12 languages and variants |
 | **Final check** | 15 acceptance questions, from the reader's need to who is responsible for the release |
 | **Price** | Free, for business too, if you credit the author |
-| **Version** | 3.5, 29 December 2026. See [what changed](CHANGELOG.md) and [how to suggest a change](CONTRIBUTING.md) |
+| **Version** | 3.6, 29 December 2026. See [what changed](CHANGELOG.md) and [how to suggest a change](CONTRIBUTING.md) |
 
 Whatever is specific to your project goes into a short project card, not into the rules.
 
@@ -41,7 +41,7 @@ You get back a status with a list of gaps, the clean text, the page materials (t
 
 ## Use them in Claude Code
 
-The repository is also a Claude Code plugin with four skills. With access to the repository and Claude Code 2.1.275 or later, run this inside Claude Code:
+The repository is also a Claude Code plugin with five skills. With access to the repository and Claude Code 2.1.275 or later, run this inside Claude Code:
 
 ```text
 /plugin install editorial-rules --marketplace yurievyuri/website-editorial-rules
@@ -55,6 +55,7 @@ Then describe the task in your own words, or call a skill by name:
 | `/editorial-rules:review-text` | Find what blocks publication in a finished text |
 | `/editorial-rules:localize-text` | Prepare versions for other languages and countries |
 | `/editorial-rules:distribute-text` | Choose free channels and draft posts for LinkedIn, Facebook, Threads, X, Reddit and others |
+| `/editorial-rules:improve-rules` | Note a gap in the rules, try a fix on a live page and send it back here |
 
 The skills only open the right rules in the right order. When a rule changes, it changes in one place. If the plugin isn't available in your session, use the message from the previous section.
 
@@ -100,7 +101,11 @@ Nobody has measured yet how the rules affect traffic or sign-ups. Record your ow
 
 **Will the text pass an AI detector?** That isn't the goal, and the rules tell you not to chase a detector score. They remove empty phrases, keep the author's voice and forbid invented experience.
 
-**Will the plugin publish anything for me?** The skills tell Claude not to publish or post. You do that yourself, or ask for it directly.
+**Will the plugin publish anything for me?** The skills tell Claude not to publish or post your texts. You do that yourself, or ask for it directly. Improvements to the rules are sent to this repository only after your yes, unless you choose `auto` in the project card.
+
+## Improve the rules on your own project
+
+When a rule gets in the way, your AI model can note it, try a better wording on your page and send the change here. Only what has worked on a live page is accepted for review, and nothing is merged without the owner of the rules. By default the model asks you before sending. Set "Contributions" in the project card to `auto` or `off` to change that. See [how it works](CONTRIBUTING.md#automatic-contributions).
 
 ## Start with one page
 

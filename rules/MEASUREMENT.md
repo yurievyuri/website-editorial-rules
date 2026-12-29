@@ -1,4 +1,4 @@
-# Measurement · 3.5
+# Measurement · 3.6
 
 [Routes and priorities](CORE.md)
 
@@ -7,6 +7,8 @@
 **Right away,** record the address, version, date and baseline figures. Check the live page and the main action event, without personal data.
 
 **Update** when a price, feature, rule or source changes. The owner sets the date of the planned review. Check the facts, correct every copy, look at the queries that bring people to the page. Change the date only together with the content. Merge two pages about one thing with a redirect. Fix a serious mistake at once and record the cause.
+
+**Finish the trial of a rule** if the page used a changed one: record the result in the log from [Automatic contributions](../CONTRIBUTING.md#automatic-contributions).
 
 **Tell people about the text** using [Free channels](DISTRIBUTION.md). Ask all clients for a review in the same way and without a reward. No roundups where we put ourselves first.
 

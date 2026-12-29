@@ -4,7 +4,7 @@ The rules have a version such as 3.1. The plugin adds a third number, which grow
 
 ## 3.8.0 · 29 December 2026
 
-- New module [Illustrations](rules/ILLUSTRATIONS.md): how to agree on one style with the owner and record it, find the idea of a picture in the article, choose between code and an image generator, and which source photos may be reworked.
+- New module [Illustrations](rules/ILLUSTRATIONS.md): how to agree on one style with the owner and record it, find the idea of a picture in the article, choose between code, ready artwork and an image generator, check how people and objects are drawn, and which source photos may be reworked.
 - New skill `illustrate-article`. The project card has a new field, "Illustrations", with a link to the style file.
 - Sources: what the law, photo sites and studies say about reworked photos and AI pictures.
 

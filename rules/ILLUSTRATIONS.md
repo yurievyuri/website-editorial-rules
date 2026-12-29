@@ -15,6 +15,8 @@ How to make a cover or a drawing for an article: from its meaning, from sources 
 5. Before you fix the style, try it on three subjects from the site's other articles: an object, a person doing something, an abstract idea. A style that works for only one of them will break in the next article.
 6. Record the approved style in the [style file](#style-file) and save the approved pictures as references.
 
+**The rules hold the principles, the project holds the details.** The style file doesn't have to be perfect on the first day. When the owner corrects a picture, make the correction a line in the style file, so the same mistake doesn't come back in the next article. If the correction would help any site, send it to the rules through `improve-rules`.
+
 Until the owner chooses, go on with the text, but don't publish trial images. Only the owner changes an approved style. If they do, keep the old version in the file and list the articles that still use it.
 
 ### Style file

@@ -2,6 +2,12 @@
 
 The rules have a version such as 3.1. The plugin adds a third number, which grows with each release: 3.1.2 is the second set of fixes to rules 3.1. Install or update the plugin to get the newest one.
 
+## 3.11.0 · 30 December 2026
+
+- Search: new section [AI training in robots.txt](rules/SEO.md#ai-training-in-robotstxt). A ban on Google-Extended can also cost visits from the Gemini app, and the new shared training ban will have the same price. Before, the rules only told the owner to decide.
+- Search: new section [Optional formats](rules/SEO.md#optional-formats): a Markdown copy of an article, article cards in Bluesky and the author's name in Mastodon. Each has a condition, and none is required.
+- Sources: what logs and experiments say about llms.txt and Markdown copies.
+
 ## 3.10.0 · 30 December 2026
 
 - Search: new section [Link previews](rules/SEO.md#link-previews). The site's code sets the tags for messengers and social networks on every public page and in every language. One image of 1200 × 630 px, what private pages show, and how to check the live card. Before, the rules only listed four tags.

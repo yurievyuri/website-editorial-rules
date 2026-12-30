@@ -1,4 +1,4 @@
-# GEO and AEO · 3.10
+# GEO and AEO · 3.11
 
 [Routes and priorities](CORE.md)
 

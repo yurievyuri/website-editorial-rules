@@ -58,7 +58,7 @@ These rules apply because the project owner decided so, not because they are pro
 | Mentions on other platforms | [Ahrefs, 10,000 brands](https://ahrefs.com/blog/mention-types-ai-visibility/): correlation with Reddit mentions 0.75 | Google [advises against](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) seeking insincere mentions | Association |
 | Text in HTML without scripts | [Vercel, 2024](https://vercel.com/blog/the-rise-of-the-ai-crawler). Google can process JavaScript | An old measurement, crawlers may have changed | Observation |
 | Real buttons, links and field labels | [web.dev](https://web.dev/articles/ai-agent-site-ux) | | Platform |
-| The llms.txt file | [Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) doesn't use it | No harm found from an existing file | We don't add it specially |
+| The llms.txt file | [Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) doesn't use it. [Four sites, 141 days](https://llcrawler.com/blog/who-reads-llms-txt): 13 of 4,121 requests from named AI crawlers were for llms.txt or llms-full.txt | The logs belong to one company. No harm found from an existing file | We don't add it specially |
 
 ## Images and screenshots
 
@@ -233,6 +233,20 @@ Opened on 30 December 2026.
 | @WebpageBot refreshes a Telegram card | [An answer on Stack Overflow](https://stackoverflow.com/questions/34707915/how-do-you-clear-the-open-graph-cache-of-an-url-on-telegram/37482802) and guides by other sites | We found no Telegram specification of tags or sizes | Practice of others |
 | One image, its subject in the central square | [Open Graph](https://ogp.me/) allows several images and prefers the first in a conflict, with no way to assign one to an app | Which apps cut a square, and when, isn't documented for most | Editorial |
 | General cards for private pages | Our choice | | Editorial |
+
+## AI training and optional formats
+
+Opened on 30 December 2026.
+
+| Rule | What is known | Limitation | Status |
+|---|---|---|---|
+| A ban on Google-Extended has a price | [Google](https://developers.google.com/search/blog/2026/10/ai-training-control): sites that specifically allow it can appear in answers of the Gemini app and get clicks from them. One token covers training and grounding outside Search, and [doesn't affect Google Search](https://developers.google.com/crawling/docs/google-extended) | How many visits this brings isn't published | Platform |
+| The shared training ban | [The draft](https://datatracker.ietf.org/doc/draft-kelley-aipref-training-preference-signal/), version 01. [Google](https://developers.google.com/search/blog/2026/10/ai-training-control) aims to support it in 2027 | One author's draft, not an IETF standard. For Anthropic, Microsoft and OpenAI we read [a review of their statements](https://hubgrund.com/blog/robots-txt-ai-training-opt-out-token), not all the originals | Platform, may change |
+| Who reads Markdown copies | [GoodBarber, two weeks of logs](https://www.goodbarber.com/blog/do-ai-agents-read-markdown-what-two-weeks-of-our-own-server-logs-say-a1622/): crawlers of OpenAI, Amazon and Meta follow the link. ChatGPT, Claude and Perplexity, answering people, opened HTML more than 13,000 times and Markdown once | One site | Observation |
+| Markdown brings no clear gain | [Profound, 381 pages](https://www.tryprofound.com/blog/does-markdown-increase-ai-bot-traffic): the difference in visits fits chance. [Trakkr, 9,033 pages](https://trakkr.ai/trakkr-research/markdown-crawler-experiment): four crawlers showed no difference, and GPTBot fetched fewer Markdown pages | Both measured crawler visits, not citations, and served Markdown instead of HTML. Both companies sell AI visibility tools | Experiments |
+| Canonical header on a Markdown copy | [Google](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls) accepts `rel="canonical"` in an HTTP header for files that aren't HTML | A hint, not a command. We haven't tested it on Markdown copies | Platform |
+| Standard.site card | [Bluesky](https://github.com/bluesky-social/atproto/discussions/4978) describes the records and both links. [The announcement](https://atproto.com/blog/standard-site-bluesky-timeline) is from May 2026 | Effect on visits unknown | Platform |
+| `fediverse:creator` | [Mastodon](https://docs.joinmastodon.org/user/profile/): the tag and the list of allowed sites | Effect on visits unknown | Platform |
 
 ## Reading and living language
 

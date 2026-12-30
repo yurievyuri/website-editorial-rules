@@ -1,4 +1,4 @@
-# SEO · 3.10
+# SEO · 3.11
 
 [Routes and priorities](CORE.md)
 
@@ -149,7 +149,7 @@ Once, and after major changes. Don't present a check of a mockup as a check of t
 - [ ] Response 200, the page is open to indexing, the canonical is correct
 - [ ] Text, prices and links are in the source HTML without scripts
 - [ ] robots.txt admits search crawlers: Googlebot, Bingbot, OAI-SearchBot, Claude-SearchBot, PerplexityBot
-- [ ] The owner has decided separately whether to admit GPTBot, ClaudeBot and Google-Extended
+- [ ] The owner has decided separately about [AI training](#ai-training-in-robotstxt): GPTBot, ClaudeBot and Google-Extended
 - [ ] The CDN and security layer don't block permitted crawlers
 - [ ] There is a sitemap, and languages have mutual hreflang links
 - [ ] Search Console and Bing Webmaster Tools are connected, plus local tools in your markets: Seznam for Czechia, Naver Search Advisor for Korea, Yandex Webmaster for Russia. Their crawlers are admitted in robots.txt. In Search Console, the site is included in generative AI features
@@ -173,3 +173,55 @@ Once, and after major changes. Don't present a check of a mockup as a check of t
 
 - [ ] Buttons and links are `<button>` and `<a>`, and fields have a `<label>`
 - [ ] Price and limitations are available without signing in
+
+### AI training in robots.txt
+
+Search crawlers and training are separate choices. Show the owner the price of each ban and let them decide.
+
+| Line in robots.txt | What a ban changes | The price |
+|---|---|---|
+| `GPTBot`, `ClaudeBot` | OpenAI and Anthropic don't collect the pages for training | Search in ChatGPT and Claude uses other crawlers, so it stays |
+| `Google-Extended` | Google doesn't use the pages to train Gemini | The Gemini app may not use the site as a source and send people to it. Google Search, with its AI answers, isn't affected |
+| `__usage_ai-training` | One shared "no training" for several companies | Google plans to read it as a ban on `Google-Extended`, so the price is the same |
+
+- If reach matters most, leave `Google-Extended` open and don't add the shared ban. Training then stays allowed too: Google has no separate switch for the two.
+- The shared line is written as a group: `User-Agent: __usage_ai-training`, then `Disallow: /`. It is a draft. On 30 December 2026 Anthropic had started to follow it, and Google, Microsoft and OpenAI had promised to.
+- A rule that names `ClaudeBot` or `Google-Extended` is stronger than the shared one. Look for old rules before adding it.
+
+## Optional formats
+
+None of these is required for a page to be found or cited. Add one only if its condition is met, and only after the site setup above.
+
+| Format | When to add it |
+|---|---|
+| Markdown copy of an article | Developers read the site, or the platform does it with one switch |
+| Standard.site records for Bluesky | The site has an active Bluesky account |
+| `fediverse:creator` for Mastodon | The author has an account on Mastodon or a compatible network |
+
+Don't add llms.txt specially, and don't look for "markup for AI": Google says there is none for its search. An existing llms.txt does no harm if it is kept up to date.
+
+**Markdown copy.** The article's full text at its own address plus `.md`. Some crawlers and coding assistants read it. Assistants that answer people mostly open the ordinary page, and tests found no clear gain, so the HTML comes first.
+
+1. Build the copy from the same source as the page. The text, prices and dates are the same.
+2. Link to it from `<head>`: `<link rel="alternate" type="text/markdown" href="[article address].md">`.
+3. Send it as `text/markdown; charset=utf-8` with the header `Link: <[article address]>; rel="canonical"`, so search engines treat the HTML page as the main one.
+4. If the page's own address also answers `Accept: text/markdown`, add `Vary: Accept` and check that a browser still gets HTML through the cache.
+5. Never replace the HTML with Markdown for crawlers.
+
+**Bluesky.** A link to the article gets a larger card with the publication and the author.
+
+1. In the site's Bluesky account, create one `site.standard.publication` record for the site and one `site.standard.document` record for each article. [Standard.site](https://standard.site/) lists the fields. Plugins and command line tools can do it.
+2. The address `/.well-known/site.standard.publication` returns the address of the publication record as plain text.
+3. The article's `<head>` has both links, and the publication's home page has the second one:
+
+```html
+<link rel="site.standard.document" href="at://[account id]/site.standard.document/[record]">
+<link rel="site.standard.publication" href="at://[account id]/site.standard.publication/[record]">
+```
+
+4. Paste the article's link into a new Bluesky post and look at the card. You don't have to publish it.
+
+**Mastodon.** The card gets a link to the author's profile.
+
+1. Add `<meta name="fediverse:creator" content="@[name]@[server]">` to that author's articles. Write the handle, not the profile's address.
+2. The author opens Preferences → Public profile → Verification and adds the site to "Websites allowed to credit you". Without this the tag does nothing.

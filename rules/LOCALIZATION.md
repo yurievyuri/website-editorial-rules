@@ -1,4 +1,4 @@
-# Localization · 3.13
+# Localization · 3.14
 
 [Routes and priorities](CORE.md)
 
@@ -70,13 +70,27 @@ Address the reader politely in every language that has a polite form. English do
 
 No native speaker has checked the examples. They show the form of address, not finished wording.
 
+### Names in stories and examples
+
+An invented person gets a name that is ordinary in the language and market of the page. This covers the story, examples, sample data, dialogues, screenshots, captions and posts.
+
+1. **Choose, don't carry over.** For each language pick a local name that fits the character's age and place. Don't transliterate the name from the main version. Don't use a well-known person's name or a national cliché.
+2. **Keep the character's gender** where you can, so the story stays the same.
+3. **Change the grammar with the name.** Reread every sentence about the person: gender of verbs, adjectives and pronouns, case endings, the form used to call someone, articles or honorifics that go with names. Don't swap the name by search and replace.
+4. **One name per version.** It is the same in the text, images, alt text and posts of that language. Record the names by language in the appendix.
+5. **Real names stay.** Authors, sources, quoted people, companies and a client's case told with consent keep their names, spelled the way local texts spell them. A name already changed to hide a person can be localized, and the text still says it was changed.
+
+| Main version | Polish | Spanish (Mexico) | What changes around the name |
+|---|---|---|---|
+| Imagine Marta, who runs a shop. | Wyobraźmy sobie Kasię, która prowadzi sklep. | Imagine a Lupita, que tiene una tienda. | The case ending in Polish, "a" before the name in Spanish |
+
 ### An article in every language
 
 The facts are shared, and each language has its own text.
 
 1. **Once for all:** the need, evidence register, reader criteria and plan. If you correct a fact here, correct it in every version.
 2. **Main version.** Complete steps 4–8 in one language, usually the one with more sources. Don't start the others while it has critical remarks.
-3. **From scratch for each language:** main query, title, H1, description, address, FAQ questions, story, examples, prices, laws, links to sources and related pages.
+3. **From scratch for each language:** main query, title, H1, description, address, FAQ questions, story, [names](#names-in-stories-and-examples), examples, prices, laws, links to sources and related pages.
 4. **Write the text** from the plan and register instead of translating sentence by sentence. Sections may change if the local reader needs something else. Keep the values and strength of shared conclusions. Check regional conditions separately.
 5. **A separate pass per language:** the language card, the [form of address](#form-of-address) in every sentence, then numbers and limitations against the register. A check by the same model remains a self-check.
 6. **A native speaker** first reads risky topics, main pages and languages where errors were found before. Mark the rest "not checked by a native speaker" in the appendix.

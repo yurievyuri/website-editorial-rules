@@ -1,4 +1,4 @@
-# Website text rules · version 3.13
+# Website text rules · version 3.14
 
 Edition of 30 December 2026. Instructions for the writer, human or model, and for the editor. They work for any project, service and language. Anything specific to one project goes into its project card, not here. Evidence and links live separately in [Evidence and sources](SOURCES.md). You don't need them to write a text.
 
@@ -12,7 +12,7 @@ Edition of 30 December 2026. Instructions for the writer, human or model, and fo
 
 ## How to use the rules
 
-Start here and open modules by task. Within your route, apply version 3.13 in full.
+Start here and open modules by task. Within your route, apply version 3.14 in full.
 
 | Task | Sequence |
 |---|---|

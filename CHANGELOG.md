@@ -2,6 +2,10 @@
 
 The rules have a version such as 3.1. The plugin adds a third number, which grows with each release: 3.1.2 is the second set of fixes to rules 3.1. Install or update the plugin to get the newest one.
 
+## 3.14.0 · 30 December 2026
+
+- Localization: new section [Names in stories and examples](rules/LOCALIZATION.md#names-in-stories-and-examples). Invented people get a local name in each language, and the grammar around it is rewritten. Real names stay.
+
 ## 3.13.0 · 30 December 2026
 
 - Review: new section [Review rounds](rules/QUALITY-GATE.md#review-rounds). Another round is needed only while the last one found a serious remark. After a third such round the text is rewritten or handed over as a draft. An independent reviewer is optional. Before, the rules only said to hand over after two rounds.

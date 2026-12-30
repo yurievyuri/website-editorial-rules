@@ -1,4 +1,4 @@
-# Writing · 3.13
+# Writing · 3.14
 
 [Routes and priorities](CORE.md)
 
@@ -73,6 +73,7 @@ Take the first one available: a client's case with consent, an anonymized suppor
 - One person or one situation, a moment, what went wrong, what it cost. Two to five sentences.
 - The story shows the obstacle or choice the article is about. Test: which decision will the reader understand less well without it? No answer: take another story.
 - An invented scenario begins with "Imagine". Its figures are called hypothetical. It is not a testimonial.
+- An invented person has a name natural for the page's language. Other languages get [their own names](LOCALIZATION.md#names-in-stories-and-examples).
 - Return to the character at the end only if their decision has changed.
 - In a research review, two or three sentences about real contradictory cases are enough.
 

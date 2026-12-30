@@ -7,6 +7,9 @@ import sys
 
 SKIPPED = {"script", "style", "template", "noscript"}
 ARTICLES = {"Article", "BlogPosting", "NewsArticle", "TechArticle"}
+PREVIEW = ("og:title", "og:description", "og:url", "og:image", "og:image:width", "og:image:height",
+           "og:image:alt", "og:locale", "twitter:card")
+HEAD_LIMIT = 300 * 1024  # WhatsApp reads the head only within the first 300 KB.
 
 
 def normalize(text):
@@ -18,6 +21,7 @@ class Page(HTMLParser):
         super().__init__()
         self.lang = self.canonical = None
         self.meta, self.alternates = {}, {}
+        self.preview, self.in_body = {}, False
         self.blocks, self.h1 = [], []
         self.text, self.article = [], []
         self.title = ""
@@ -31,6 +35,8 @@ class Page(HTMLParser):
             self.in_json = attrs.get("type", "").lower() == "application/ld+json"
             if self.in_json:
                 self.blocks.append("")
+        elif tag == "body":
+            self.in_body = True
         elif tag == "html":
             self.lang = attrs.get("lang")
         elif tag == "title":
@@ -43,6 +49,10 @@ class Page(HTMLParser):
             self.in_article += 1
         elif tag == "meta":
             self.meta[attrs.get("name") or attrs.get("property")] = attrs.get("content", "")
+            key = (attrs.get("property") or attrs.get("name") or "").lower()
+            if key.startswith(("og:", "twitter:")) and not self.in_body:
+                # With several values, Open Graph prefers the first one.
+                self.preview.setdefault(key, attrs.get("content", "").strip())
         elif tag == "link":
             rel = attrs.get("rel", "").lower().split()
             if "canonical" in rel:
@@ -99,6 +109,31 @@ def plain(value):
     return normalize(" ".join(parser.text))
 
 
+def check_preview(page, html):
+    """Tags that messengers and social networks use to build a card."""
+    tags = page.preview
+    found = [f"No {name} in <head>" for name in PREVIEW if not tags.get(name)]
+    for name in ("og:url", "og:image"):
+        if tags.get(name) and not tags[name].lower().startswith("https://"):
+            found.append(f"{name} isn't a full https address")
+    if tags.get("og:url") and page.canonical and tags["og:url"].rstrip("/") != page.canonical.rstrip("/"):
+        found.append("og:url differs from the canonical")
+    if tags.get("og:image", "").lower().split("?")[0].endswith(".svg"):
+        found.append("og:image is an SVG")
+    if tags.get("twitter:card") and tags["twitter:card"] != "summary_large_image":
+        found.append("twitter:card isn't summary_large_image")
+    width, height = tags.get("og:image:width", ""), tags.get("og:image:height", "")
+    if width.isdigit() and height.isdigit() and (int(width) < 1200 or int(height) < 627):
+        found.append(f"og:image is declared as {width} x {height}, smaller than 1200 x 630")
+    language = tags.get("og:locale", "").replace("-", "_").split("_")[0].lower()
+    if language and page.lang and language != page.lang.split("-")[0].lower():
+        found.append("og:locale differs from the page language")
+    end = html.lower().find("</head>")
+    if end >= 0 and len(html[:end].encode("utf-8")) > HEAD_LIMIT:
+        found.append("<head> ends after the first 300 KB")
+    return found
+
+
 def check(html):
     page = Page()
     page.feed(html)
@@ -122,6 +157,8 @@ def check(html):
             found.append(f"No {name}")
     if "noindex" in page.meta.get("robots", "").lower():
         found.append("The page is closed to indexing")
+
+    found += check_preview(page, html)
 
     articles = [n for n in graph if has_type(n, ARTICLES)]
     if not articles:

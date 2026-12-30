@@ -1,6 +1,6 @@
-# Website text rules · version 3.9
+# Website text rules · version 3.10
 
-Edition of 29 December 2026. Instructions for the writer, human or model, and for the editor. They work for any project, service and language. Anything specific to one project goes into its project card, not here. Evidence and links live separately in [Evidence and sources](SOURCES.md). You don't need them to write a text.
+Edition of 30 December 2026. Instructions for the writer, human or model, and for the editor. They work for any project, service and language. Anything specific to one project goes into its project card, not here. Evidence and links live separately in [Evidence and sources](SOURCES.md). You don't need them to write a text.
 
 **Overall goal:** attract an audience through every available free channel.
 
@@ -12,7 +12,7 @@ Edition of 29 December 2026. Instructions for the writer, human or model, and fo
 
 ## How to use the rules
 
-Start here and open modules by task. Within your route, apply version 3.9 in full.
+Start here and open modules by task. Within your route, apply version 3.10 in full.
 
 | Task | Sequence |
 |---|---|
@@ -36,7 +36,7 @@ Start here and open modules by task. Within your route, apply version 3.9 in ful
 | Distribution of a finished text | Step 0, [Free channels](DISTRIBUTION.md), step 7 for each version |
 | Post for LinkedIn, Facebook, Threads, X or Reddit | Step 0, [Free channels](DISTRIBUTION.md), [Social posts](SOCIAL-POSTS.md) with its post check, which includes Q14 and Q15 |
 | Audit | Leave the original unchanged. Follow [Review of a published page](QUALITY-GATE.md#review-of-a-published-page) |
-| Site setup | [Structured data](SEO.md#structured-data) and [Site setup](SEO.md#site-setup) |
+| Building or changing a site, its page template or `<head>`, even without a text | [Structured data](SEO.md#structured-data), [Link previews](SEO.md#link-previews) and [Site setup](SEO.md#site-setup) |
 
 Set the mode and don't change it to get a better score.
 

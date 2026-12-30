@@ -1,4 +1,4 @@
-# SEO · 3.9
+# SEO · 3.10
 
 [Routes and priorities](CORE.md)
 
@@ -11,7 +11,8 @@
 5. **Links to the article:** for one to three published pages, write a finished sentence with the link and name the place. If you have no list of pages, write "not selected".
 6. **Images** follow [Images and screenshots](IMAGES.md): cover, file name, alt, caption, rights. Personal data is hidden.
 7. **Structured data** follows the section below and is built from the final text.
-8. **Languages:** each language has its own address, full text and mutual hreflang links. One page uses one language, menu included. Don't redirect people by country or browser. Give links to the other versions.
+8. **Link preview** has its own title, description and image, as [Link previews](#link-previews) describes.
+9. **Languages:** each language has its own address, full text and mutual hreflang links. One page uses one language, menu included. Don't redirect people by country or browser. Give links to the other versions.
 
 ## Structured data
 
@@ -86,6 +87,59 @@ Template for the developer. Replace the brackets with data and remove what you d
 
 **Check.** Record the results separately: JSON syntax, match with the text, [Schema.org validator](https://validator.schema.org/), [Google test](https://search.google.com/test/rich-results). Mark what you couldn't reach as "not checked".
 
+## Link previews
+
+When someone sends a link in a messenger or on a social network, the app reads the tags in the page's `<head>` and builds a card. The site's code is responsible for them: the template fills them in on every public page and in every language. An author shouldn't have to remember.
+
+```html
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="[site name]">
+<meta property="og:title" content="[page title without the site name]">
+<meta property="og:description" content="[the situation and the answer]">
+<meta property="og:url" content="[canonical address]">
+<meta property="og:locale" content="[language and country, such as es_MX]">
+<meta property="og:image" content="https://[site]/[image].jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="[what the image shows]">
+<meta name="twitter:card" content="summary_large_image">
+```
+
+Use `article` for an article and `website` for other pages. X takes the title, description and image from the Open Graph tags, so `twitter:card` is the only separate tag it needs.
+
+**What the code does**
+
+1. The tags are in the source HTML, inside `<head>` and before large scripts and styles. Don't count on scripts that add them later: Apple's Messages doesn't run them. WhatsApp needs the whole `<head>` within the first 300 KB.
+2. Values come from the page's own data and in its language. Quotes and special characters are escaped.
+3. `og:url` equals the canonical address, with no tracking parameters. The addresses of the page and the image are full, with `https://`.
+4. A page without its own image gets the site's default one. An empty tag never reaches the page. An article has its own image.
+5. A page behind a sign-in or a private link shows only the site name, a general title and the default image. The card is visible to everyone in the chat, so it holds no names, amounts or document titles.
+6. When the image changes, its address changes too. Apps keep the old file by its address.
+7. The firewall, CDN and robots.txt let in the programs that build cards, for the page and for the image: `facebookexternalhit`, `WhatsApp`, `TelegramBot`, `Twitterbot`, `LinkedInBot`.
+
+**The image**
+
+- One file per page, 1200 × 630 px, JPG or PNG, under 600 KB. That fits the published limits of Facebook, LinkedIn, X, WhatsApp and Apple's Messages. SVG doesn't work on X.
+- Cut it from the [cover](IMAGES.md#search-and-ai-answers) and look at the result.
+- Some cards show a small square instead of the wide image. Keep the main subject and any words in the central square. A second square `og:image` doesn't solve this: you can't tell an app which one to take.
+
+**The words.** Put the point first: apps cut long lines. For WhatsApp, two lines of title and about 80 characters of description are enough.
+
+**Check**
+
+1. Run the [page check](../tools/README.md#check-of-a-published-page) on one page of each type in each language.
+2. After publication, look at the live link:
+
+| Where | How |
+|---|---|
+| WhatsApp | Paste the link into a message and wait 10 seconds. You don't have to send it |
+| Telegram | Paste the link into Saved Messages. If the card is old, send the link to [@WebpageBot](https://t.me/WebpageBot) |
+| LinkedIn | [Post Inspector](https://www.linkedin.com/post-inspector/), which also refreshes the card |
+| Facebook | [Sharing Debugger](https://developers.facebook.com/tools/debug/), which also refreshes the card |
+| X | Paste the link into a new post without publishing it |
+
+3. A model without access to these apps checks the tags and the image, writes "Live cards: not checked" and gives the owner the links to look at. Correct tags don't guarantee a card: each app decides for itself.
+
 ## Site setup
 
 Once, and after major changes. Don't present a check of a mockup as a check of the live site.
@@ -113,7 +167,7 @@ Once, and after major changes. Don't present a check of a mockup as a check of t
 - [ ] Nothing shifts on a phone, and tables are readable
 - [ ] Images are `<img>` with `src`, `width`, `height` and `alt`. Those below the first screen load lazily, the cover doesn't
 - [ ] A large screenshot opens at full size
-- [ ] Open Graph: og:title, og:description, og:image, og:url
+- [ ] The template sets the tags for [link previews](#link-previews) on every public page and in every language, and the live card was checked
 
 **Path for an AI agent**
 

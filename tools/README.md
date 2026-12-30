@@ -27,7 +27,9 @@ curl -sS https://example.com/es/article -o es.html
 python3 tools/check_page.py en.html es.html
 ```
 
-It reports a missing title, description, canonical or language, a wrong number of H1s, a closed page, unreadable JSON-LD, a headline that differs from the H1, empty Article fields, an FAQ that differs from its markup or sits outside `<article>`, and hreflang links that aren't mutual. Code 0 means the files were read, even if there are remarks. Code 1 means a file couldn't be read.
+It reports a missing title, description, canonical or language, a wrong number of H1s, a closed page, unreadable JSON-LD, a headline that differs from the H1, empty Article fields, missing or wrong [link preview](../rules/SEO.md#link-previews) tags, an FAQ that differs from its markup or sits outside `<article>`, and hreflang links that aren't mutual. Code 0 means the files were read, even if there are remarks. Code 1 means a file couldn't be read.
+
+It reads the image size only from the tags. Open the image itself to check its real size, weight and crop.
 
 It doesn't run scripts on the page, open links, judge meaning or replace the Schema.org and Google validators.
 

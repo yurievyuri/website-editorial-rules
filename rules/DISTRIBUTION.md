@@ -1,4 +1,4 @@
-# Free channels · 3.9
+# Free channels · 3.10
 
 [Routes and priorities](CORE.md)
 
@@ -36,7 +36,7 @@ Compare international and local platforms by whether your audience is there in t
 | Mexico, Colombia, Argentina | YouTube, TikTok, Facebook and its groups, Instagram. WhatsApp: only to people who subscribed. Platforms carry different weight in each country |
 | Other languages | The same international platforms, then local ones found with [New language and market](LOCALIZATION.md#new-language-and-market) |
 
-In Latin America much communication happens in messengers. Make the page easy to share: an exact heading, an Open Graph description and image, fast loading on a phone.
+In Latin America much communication happens in messengers. Make the page easy to share: an exact heading, a [link preview](SEO.md#link-previews) and fast loading on a phone.
 
 Don't carry a platform's popularity from one country to another: Reddit is prominent in Germany and Brazil but weak in Japan and Korea. Don't bring an English post to a non-English community unless its rules expressly allow it.
 

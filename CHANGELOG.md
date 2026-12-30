@@ -2,6 +2,13 @@
 
 The rules have a version such as 3.1. The plugin adds a third number, which grows with each release: 3.1.2 is the second set of fixes to rules 3.1. Install or update the plugin to get the newest one.
 
+## 3.10.0 · 30 December 2026
+
+- Search: new section [Link previews](rules/SEO.md#link-previews). The site's code sets the tags for messengers and social networks on every public page and in every language. One image of 1200 × 630 px, what private pages show, and how to check the live card. Before, the rules only listed four tags.
+- New skill `set-up-site` for work on a site's code, even when no text is written.
+- The page check now reports missing or wrong preview tags.
+- Sources: what WhatsApp, Facebook, LinkedIn, X and Apple say about previews.
+
 ## 3.9.0 · 29 December 2026
 
 After an independent review of 3.6 to 3.8 by GPT.

@@ -1,4 +1,4 @@
-# Images and screenshots · 3.9
+# Images and screenshots · 3.10
 
 [Routes and priorities](CORE.md)
 
@@ -63,7 +63,7 @@ Test for images inside the text: hide the image. If the reader loses nothing, re
 |---|---|
 | SEO | An ordinary `img` element with the address in `src`, not a CSS background. A short file name made of words. The alt text says what is visible and why it is here, without a list of keywords |
 | Google Discover | A cover at least 1200 px wide, 16:9, with `max-image-preview:large` |
-| Cover | The same image in `og:image` and in the `image` field of the markup. It fits the topic of the article and isn't a logo or a block of large text |
+| Cover | The same picture in the `image` field of the markup and, cut to 1200 × 630, in `og:image`. See [Link previews](SEO.md#link-previews). It fits the topic of the article and isn't a logo or a block of large text |
 | AEO | The full answer is in the text next to the image. The conclusion and numbers of a chart are written in words too |
 | GEO | Facts from the image are repeated in a paragraph, list or table. Don't rely on alt text, a caption or words inside the image |
 | Speed | `width` and `height` are set and the file is compressed. Images below the first screen use `loading="lazy"`, the cover doesn't |

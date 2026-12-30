@@ -219,6 +219,21 @@ Checked on 29 December 2026. Papers were read as abstracts or excerpts, not in f
 | Do citations grow after adding it | [Ahrefs, 1,885 pages and 4,000 controls](https://ahrefs.com/blog/schema-ai-citations/): no noticeable growth, and −4.6% in AI Overviews, which is statistically significant | Observation with a control. The pages were already being cited |
 | Do chatbots read it | [searchVIU](https://www.searchviu.com/en/guides/schema-markup-ai/): none named a price that was only in JSON-LD | An experiment on one page |
 
+## Link previews
+
+Opened on 30 December 2026.
+
+| Rule | What is known | Limitation | Status |
+|---|---|---|---|
+| Four main tags, full image address, under 600 KB, `<head>` in the first 300 KB, about 80 characters | [WhatsApp](https://developers.facebook.com/documentation/business-messaging/whatsapp/link-previews). It also asks for an image at least 300 px wide and no wider than 4:1 | WhatsApp promises only its best attempt | Platform |
+| 1200 × 630, a new address for a new image | [Facebook](https://developers.facebook.com/documentation/sharing/webmasters/images): at least 1200 × 630 for the best display, up to 8 MB, images cached by address | | Platform |
+| 1200 × 627 or more, up to 5 MB | [LinkedIn](https://www.linkedin.com/help/linkedin/answer/a521928): images under 401 px wide become a thumbnail | The page is three years old | Platform |
+| `twitter:card`, the rest from Open Graph, no SVG | X, archived pages on [tags](https://web.archive.org/web/20260116124848/https:/developer.x.com/en/docs/x-for-websites/cards/overview/markup) and [the large card](https://web.archive.org/web/20260204074639/https://developer.x.com/en/docs/x-for-websites/cards/overview/summary-card-with-large-image): without `twitter:card`, a small card may appear. The large one is 2:1, under 5 MB | We couldn't open these pages on X's current site, so the copies are from early 2026 | Platform, archived |
+| Tags in the source HTML | [Apple](https://developer.apple.com/documentation/technotes/tn3156-create-rich-previews-for-messages): previews don't run JavaScript, and an image should be at least 900 px wide | About Messages only. We didn't find the same statement for the others | Platform |
+| @WebpageBot refreshes a Telegram card | [An answer on Stack Overflow](https://stackoverflow.com/questions/34707915/how-do-you-clear-the-open-graph-cache-of-an-url-on-telegram/37482802) and guides by other sites | We found no Telegram specification of tags or sizes | Practice of others |
+| One image, its subject in the central square | [Open Graph](https://ogp.me/) allows several images and prefers the first in a conflict, with no way to assign one to an app | Which apps cut a square, and when, isn't documented for most | Editorial |
+| General cards for private pages | Our choice | | Editorial |
+
 ## Reading and living language
 
 | Rule | What was shown | Limitation |

@@ -1,4 +1,4 @@
-# Quality gate · 3.9
+# Quality gate · 3.10
 
 [Routes and priorities](CORE.md)
 
@@ -19,7 +19,7 @@ Fill in a row for each question: **ID | Yes, No, Not checked or Not applicable |
 | Q09 | Does the meaning survive when the intro, table or facts are taken separately? | everything |
 | Q10 | What does each block add? Are repeats and clichés gone? Do jokes follow the [humor rules](WRITING.md#humor)? | articles |
 | Q11 | Are the feature, limitations, action address, starting conditions and the price, or a way to learn it, confirmed? Give a response time only if confirmed. | product texts |
-| Q12 | Are metadata, links, [images](IMAGES.md#image-check) and language versions ready? Is the reader addressed in one form, polite unless the owner chose otherwise? | everything |
+| Q12 | Are metadata, [link previews](SEO.md#link-previews), links, [images](IMAGES.md#image-check) and language versions ready? Is the reader addressed in one form, polite unless the owner chose otherwise? | everything |
 | Q13 | Does the markup match the text, and which checks passed? | everything with markup |
 | Q14 | Do all copies agree, including other languages, [published and scheduled posts](SOCIAL-POSTS.md#when-a-fact-changes) and the product description on the home page, in the terms, help and sign-up page? | everything |
 | Q15 | What consequences are possible, who reviewed the text and who is responsible for release? | everything is screened |
@@ -81,7 +81,7 @@ Before release, tie the card to the article and appendix with [--fingerprints](.
 
 **1. Capture the page.** Work from the source HTML, not a retelling or a search snippet. Save it with the date and collect:
 
-- the visible text, title, description, H1, canonical, hreflang and JSON-LD
+- the visible text, title, description, H1, canonical, hreflang, preview tags and JSON-LD
 - every language version, or a list of those you didn't open
 - the service pages that repeat the same claims: setup, safety, price, terms, home page
 - the external sources behind the main claims, and the terms of [other companies the steps depend on](FACT-CHECK.md#when-a-step-depends-on-someone-elses-product)

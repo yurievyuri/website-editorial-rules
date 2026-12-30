@@ -1,4 +1,4 @@
-# Illustrations · 3.9
+# Illustrations · 3.10
 
 [Routes and priorities](CORE.md)
 
@@ -149,7 +149,7 @@ A picture for choosing a style may be shown with open points. A picture for publ
    - Look at hands, faces and feet at three times the size or more. The thumb is on the correct side, and every hand leads back to a shoulder.
    - A standing foot touches the ground, and a sitting person's weight rests on something.
    - Two outlines either overlap clearly or stand clearly apart.
-4. It reads at a width of 360 px and survives the crop for a social preview. Make the crop and look: a request to keep things in the center isn't proof. If a platform shows a square, make a separate version: a wide scene loses its edges.
+4. It reads at a width of 360 px and survives the crop for a social preview. Make the crop and look: a request to keep things in the center isn't proof. For a post where you upload a square image yourself, make a separate version: a wide scene loses its edges. A [link preview](SEO.md#link-previews) has one image for all apps, so its main subject stays in the central square.
 5. Every source has a license that allows this use, and its credit is on the page if required.
 6. A picture that could be taken for a real photo carries a [visible label](IMAGES.md#rights-and-ai-images).
 7. **The mark inside the file.** Generators may put a note about AI into the file, and saving it in another format or size may remove it. Keep the original and check the file for the page. If the note is gone, use an export that keeps it, or write the IPTC field `DigitalSourceType` into the new file:

@@ -1,4 +1,4 @@
-# Writing · 3.11
+# Writing · 3.12
 
 [Routes and priorities](CORE.md)
 
@@ -28,7 +28,7 @@ Every **article** contains these blocks. Choose their place and size to suit the
 | Facts and figures | The [Facts for AI](GEO-AEO.md#facts-for-ai) card | Always |
 | FAQ or another useful block | The [FAQ](#faq) and [Useful block](#useful-block) cards | Always |
 | Ending | The [Ending and next step](#ending-and-next-step) card | Always |
-| Sources | Documents with links | If there are external facts |
+| Sources | [Primary sources](FACT-CHECK.md#primary-source) with links | If there are external facts |
 
 A required block may be short but not empty. If it repeats its neighbor, replace the content. If a block can be removed with no loss, it holds the wrong thing: find another example, fact or question. These blocks are optional for reference and landing pages.
 
@@ -44,19 +44,27 @@ A required block may be short but not empty. If it repeats its neighbor, replace
 6. Put comparisons in a table, steps in a list, reasoning in prose. A table must not create precision that isn't there.
 7. First show how to manage alone. Then the same step in the service: action, result, limitation, link.
 8. Write important things as text, not only in an image or a PDF.
+9. A figure, a quote or a claim taken from elsewhere carries its link right there, on words that name the source, not on "here". The link leads to the [primary source](FACT-CHECK.md#primary-source). The Sources block repeats every such link and doesn't replace them. In a social post, name the source and put the link where the network's rules allow.
 
 For each required block, the editor records one loss if it were removed: the reader misses a condition, chooses wrongly or can't complete a step. If there is no loss, find a richer example or combine functions in one clearly marked fragment. Don't invent material to meet the requirement. If a required function stays open, mark it in Q10.
 
 ### Step 7. Editing
 
-Fix one thing per pass. Leave good paragraphs alone.
+The first draft is never the result. It is usually much weaker than it looks to its author: a fact nobody opened, a title nobody searches for, pages of smooth filler. Every new text goes through all the passes below before anyone sees it as more than a draft.
 
-1. **Evidence.** Check numbers, units and conditions against the register. Find leaps from a measurement to a promise and from an observation to advice.
+Fix one thing per pass. Leave good paragraphs alone. After each pass, note in the editor's appendix what was checked, what was found and what changed. "Nothing found" counts only with the list of what was checked.
+
+1. **Evidence.** Open every source again, don't check from memory. Check that each link leads to the primary source and sits next to its claim. Check numbers, units and conditions against the register. Find leaps from a measurement to a promise and from an observation to advice.
 2. **Impression.** Read only the H1, intro, tables and ending. Are they no stronger than the evidence?
 3. **Emptiness.** Remove repeats and phrases that would suit any company. Keep repetition that protects safety.
 4. **Precision.** Replace "quickly", "conveniently" and "more" with a time, number or action. If a decision depends on a deadline, say from which event to which moment it runs. Show how long each stage takes. If the upper limit is unknown, don't promise that the reader will make it. Check that every piece of advice agrees with the answer.
 5. **Style.** The [Living text](#living-text) card and the language card.
-6. **Copies.** Update a corrected claim everywhere: key points, tables, facts, FAQ, description, captions, structured data.
+6. **Reader.** Read the text as a person who came from search with the task and knows nothing about the service. Is the answer at the top? Can they do or decide what step 2 promised? Where would they give up?
+7. **Search and AI systems.** Go through [Search](SEO.md) and the [answer check](GEO-AEO.md): query and title, description, H1, links, markup, link preview, facts that survive being quoted alone.
+8. **Page.** Images, the table on a phone, buttons and links, on the page or its preview. If there is no page yet, list this as not checked.
+9. **Copies.** Update a corrected claim everywhere: key points, tables, facts, FAQ, description, captions, structured data.
+
+A change made in a late pass can break an earlier one. Run the passes it touches again, on the changed places.
 
 ### Story
 

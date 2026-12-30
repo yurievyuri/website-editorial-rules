@@ -2,6 +2,12 @@
 
 The rules have a version such as 3.1. The plugin adds a third number, which grows with each release: 3.1.2 is the second set of fixes to rules 3.1. Install or update the plugin to get the newest one.
 
+## 3.12.0 · 30 December 2026
+
+- Sources: new section [Primary source](rules/FACT-CHECK.md#primary-source). A news item, a blog, a snippet or an AI answer only helps to find the original. A link now stands next to its claim, and the Sources list at the end repeats it. Before, only some cases required the original, and a list at the end was enough.
+- Writing: the first draft is never the result. [Editing](rules/WRITING.md#step-7-editing) now has nine passes, with three new ones for the reader, search and AI systems, and the page itself. Each is noted in the editor's appendix, and until they are done the text stays a draft.
+- Q04 and Q10 and the `write-text` and `review-text` skills follow.
+
 ## 3.11.0 · 30 December 2026
 
 - Search: new section [AI training in robots.txt](rules/SEO.md#ai-training-in-robotstxt). A ban on Google-Extended can also cost visits from the Gemini app, and the new shared training ban will have the same price. Before, the rules only told the owner to decide.

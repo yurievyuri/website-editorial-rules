@@ -1,4 +1,4 @@
-# Quality gate · 3.11
+# Quality gate · 3.12
 
 [Routes and priorities](CORE.md)
 
@@ -11,13 +11,13 @@ Fill in a row for each question: **ID | Yes, No, Not checked or Not applicable |
 | Q01 | Where is each reader criterion met? | everything |
 | Q02 | What does the person get without signing up? | articles |
 | Q03 | What justifies the format, the absence of a duplicate and your own contribution? | articles |
-| Q04 | Are figures, promises and advice tied to checked sources? | everything |
+| Q04 | Are figures, promises and advice tied to checked [primary sources](FACT-CHECK.md#primary-source), with the link next to the claim? | everything |
 | Q05 | Do the audience, measure, period and strength of conclusion match the evidence? | everything |
 | Q06 | Are contradictions, uncertainty and the risk of misuse shown? | articles |
 | Q07 | Are the origin of stories and questions, rights and anonymity confirmed? | articles |
 | Q08 | Are risky advice, the country and the required review checked? | risky topics |
 | Q09 | Does the meaning survive when the intro, table or facts are taken separately? | everything |
-| Q10 | What does each block add? Are repeats and clichés gone? Do jokes follow the [humor rules](WRITING.md#humor)? | articles |
+| Q10 | Have all the [editing passes](WRITING.md#step-7-editing) been made and noted? What does each block add? Are repeats and clichés gone? Do jokes follow the [humor rules](WRITING.md#humor)? | articles |
 | Q11 | Are the feature, limitations, action address, starting conditions and the price, or a way to learn it, confirmed? Give a response time only if confirmed. | product texts |
 | Q12 | Are metadata, [link previews](SEO.md#link-previews), links, [images](IMAGES.md#image-check) and language versions ready? Is the reader addressed in one form, polite unless the owner chose otherwise? | everything |
 | Q13 | Does the markup match the text, and which checks passed? | everything with markup |
@@ -30,7 +30,7 @@ A check by the same model remains a **self-check**, however many passes there ar
 
 | Status | When |
 |---|---|
-| Draft | There are errors or gaps that change the answer |
+| Draft | The [editing passes](WRITING.md#step-7-editing) aren't done, or there are errors or gaps that change the answer |
 | For review | The text is complete and awaits review, confirmation of the service or the owner's data |
 | Ready to publish | No critical remarks or placeholders. What can only be checked after publication is listed separately |
 

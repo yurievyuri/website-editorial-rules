@@ -1,4 +1,4 @@
-# Localization · 3.11
+# Localization · 3.12
 
 [Routes and priorities](CORE.md)
 

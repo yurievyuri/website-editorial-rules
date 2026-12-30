@@ -1,4 +1,4 @@
-# Fact check · 3.11
+# Fact check · 3.12
 
 [Routes and priorities](CORE.md)
 
@@ -22,6 +22,17 @@ The register has one row for each key claim, number, promise and piece of advice
 | Your own conclusion | Call it your own |
 
 Choose the source to fit the question: an experiment report for a number, a review for a general conclusion, a professional guideline for treatment and safety, its documentation for a service. A bibliographic record only confirms that a work exists. A "review" label in a catalog doesn't prove a number isn't in the work: open the text. Take from an abstract only what it says. Note who paid for the study if that could affect the conclusion.
+
+### Primary source
+
+Every outside fact rests on the place where it was first established: the study itself, the text of the law, the official statistics, the company's own documentation or terms, the author's own post.
+
+1. A news item, a blog, an encyclopedia, a search snippet or an AI answer only helps to find the original. Don't cite it in its place.
+2. Follow the chain of links to its end. Open the original and find the exact figure or statement in it. Record the page, table or paragraph.
+3. Check the date and the version. A law, a price or a term of service must be the one in force.
+4. An original in another language is still the original. Cite it, and say what language it is in if the reader needs to know.
+5. If the original can't be found or opened, mark the row "secondhand" and either drop the claim or say in the text who is retelling whom: "according to a summary by [who]". A main conclusion, a safety limit and anything in a [risky topic](#risky-topic) never rests on a retelling.
+6. The link goes [next to the claim](WRITING.md#step-5-draft), and it leads to the original.
 
 ### When sources about the service disagree
 

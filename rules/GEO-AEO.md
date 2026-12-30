@@ -1,10 +1,10 @@
-# GEO and AEO · 3.11
+# GEO and AEO · 3.12
 
 [Routes and priorities](CORE.md)
 
 ### Facts for AI
 
-A visible block titled "[Topic]: facts and figures" with three to seven items. Each item is true and clear on its own: what it is about, the exact statement, for whom, when, who established it, a link.
+A visible block titled "[Topic]: facts and figures" with three to seven items. Each item is true and clear on its own: what it is about, the exact statement, for whom, when, who established it, a link to the [primary source](FACT-CHECK.md#primary-source).
 
 - Take what isn't above: a definition, a deadline, a rule, your own measurement, a fact about the service with its limitation.
 - In a product text, one item compares or describes a feature: what it does, for whom, conditions, what it doesn't do, date checked.

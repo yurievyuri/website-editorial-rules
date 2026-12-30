@@ -96,7 +96,7 @@ This pair of files shows the format that [`check_article.py`](../tools/README.md
 | Q07 | Yes | The story is marked as invented. FAQ questions are editorial |  | No |
 | Q08 | Not checked | No health, money or safety advice found | A person confirms the risk level in the review card | Yes |
 | Q09 | Yes | Each fact names Novella, the source and the date |  | No |
-| Q10 | Yes | Each block adds a choice, a method, a limitation or an answer |  | No |
+| Q10 | Not checked | Each block adds a choice, a method, a limitation or an answer, but the editing passes weren't recorded | Make the passes of step 7 and note each | Yes |
 | Q11 | Not checked | The feature and limitations come from the site, the price isn't listed | The owner confirms the terms | Yes |
 | Q12 | No | Title, H1 and description are ready | Address, image, author and dates | Yes |
 | Q13 | Not checked | JSON syntax and the match with the text | Run the external validators | Yes |

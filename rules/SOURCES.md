@@ -34,6 +34,8 @@ These rules apply because the project owner decided so, not because they are pro
 - Posts for social networks inherit all the main rules.
 - Humor, and sometimes light cynicism, is welcome in posts and articles where a strictly professional tone isn't needed.
 - Texts are lively and readable, with the rhythm of a person.
+- Outside facts rest on primary sources, and the link stands next to the claim (30 December 2026).
+- The first draft is never the result: a new text goes through every editing pass (30 December 2026).
 
 ## Search and AI systems
 

@@ -1,4 +1,4 @@
-# Website text rules · version 3.11
+# Website text rules · version 3.12
 
 Edition of 30 December 2026. Instructions for the writer, human or model, and for the editor. They work for any project, service and language. Anything specific to one project goes into its project card, not here. Evidence and links live separately in [Evidence and sources](SOURCES.md). You don't need them to write a text.
 
@@ -12,7 +12,7 @@ Edition of 30 December 2026. Instructions for the writer, human or model, and fo
 
 ## How to use the rules
 
-Start here and open modules by task. Within your route, apply version 3.11 in full.
+Start here and open modules by task. Within your route, apply version 3.12 in full.
 
 | Task | Sequence |
 |---|---|
@@ -50,12 +50,13 @@ Set the mode and don't change it to get a better score.
 
 1. **The reader's task first, the feature second.** Test: remove the name of the service. Does the reader still have something to use?
 2. **Invent nothing.** No figures, quotes, reviews, service properties or search volumes.
-3. **The source supports this exact conclusion.** A correct figure doesn't make the advice drawn from it correct.
+3. **The source supports this exact conclusion, and it is the primary one.** A correct figure doesn't make the advice drawn from it correct. A retelling is not a source. The link stands next to the claim.
 4. **Don't present undone work as done.** If you didn't open the page, see the results or run the validator, say so.
 5. **One page, one need, one main action.**
 6. **The page works for SEO, AEO and GEO.** People find it, it answers directly, and an exact fact can be taken from it. We don't promise rankings or citations.
 7. **Everything meant for AI systems is visible to people too.** No hidden text and no commands for AI.
 8. **Working notes never reach the reader.** Gaps, markers and questions to the owner live in a separate list.
+9. **The first draft is never the result.** It goes through all the [editing passes](WRITING.md#step-7-editing) before it is handed over as ready for review.
 
 | Topic | Don't write | Write |
 |---|---|---|

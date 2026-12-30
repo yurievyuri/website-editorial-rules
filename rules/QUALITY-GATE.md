@@ -1,4 +1,4 @@
-# Quality gate · 3.12
+# Quality gate · 3.13
 
 [Routes and priorities](CORE.md)
 
@@ -24,7 +24,19 @@ Fill in a row for each question: **ID | Yes, No, Not checked or Not applicable |
 | Q14 | Do all copies agree, including other languages, [published and scheduled posts](SOCIAL-POSTS.md#when-a-fact-changes) and the product description on the home page, in the terms, help and sign-up page? | everything |
 | Q15 | What consequences are possible, who reviewed the text and who is responsible for release? | everything is screened |
 
-A check by the same model remains a **self-check**, however many passes there are. Give an independent reviewer the text, sources and criteria without your own ratings. Ask them to find the strongest unsupported claim and a case where the advice does harm. After two rounds, hand over with a list of open questions.
+A check by the same model remains a **self-check**, however many passes there are.
+
+### Review rounds
+
+An independent reviewer, a person or another model, is optional. The [editing passes](WRITING.md#step-7-editing) are not. Where [Q15](#q15-responsibility) or Q08 asks for a person, that still holds.
+
+A round is one check of the whole text and the fixes after it. Without an independent reviewer, run it in a fresh session that hasn't seen the drafting, if you can. It is still a self-check.
+
+1. Give the reviewer the text, sources and criteria without your own ratings. Ask them to find the strongest unsupported claim and a case where the advice does harm.
+2. A remark is serious if it changes the meaning, misleads, can do harm or stops the reader. A matter of taste is not serious.
+3. No serious remarks: stop. Fix the small ones without another round.
+4. Serious remarks: fix them and run another round with a fresh reviewer or session.
+5. If the third round still finds serious remarks, the trouble is in the topic or the sources. Rewrite the text, or hand it over as a draft with a list of open questions. Don't keep patching.
 
 ### Step 9. Handover
 

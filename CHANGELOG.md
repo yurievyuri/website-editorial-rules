@@ -2,6 +2,10 @@
 
 The rules have a version such as 3.1. The plugin adds a third number, which grows with each release: 3.1.2 is the second set of fixes to rules 3.1. Install or update the plugin to get the newest one.
 
+## 3.13.0 · 30 December 2026
+
+- Review: new section [Review rounds](rules/QUALITY-GATE.md#review-rounds). Another round is needed only while the last one found a serious remark. After a third such round the text is rewritten or handed over as a draft. An independent reviewer is optional. Before, the rules only said to hand over after two rounds.
+
 ## 3.12.0 · 30 December 2026
 
 - Sources: new section [Primary source](rules/FACT-CHECK.md#primary-source). A news item, a blog, a snippet or an AI answer only helps to find the original. A link now stands next to its claim, and the Sources list at the end repeats it. Before, only some cases required the original, and a list at the end was enough.

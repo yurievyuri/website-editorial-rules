@@ -12,7 +12,7 @@ The rules live in `${CLAUDE_PLUGIN_ROOT}/rules`. This skill only sets the order.
 3. Open the other modules when your route reaches them: `RESEARCH.md`, `FACT-CHECK.md`, `WRITING.md`, `IMAGES.md`, `SEO.md`, `GEO-AEO.md`, `QUALITY-GATE.md`. Don't work from memory of them.
 4. For a cover or a drawing, use the `illustrate-article` skill.
 5. For more than one language, use the `localize-text` skill after the main version passes acceptance.
-6. Don't hand over a first draft. Make every pass of step 7 in `WRITING.md` and note what each found and changed. Then fill in Q01–Q15 with evidence. Your own check is a self-check, so never set Q15 to "Yes" for yourself.
+6. Don't hand over a first draft. Make every pass of step 7 in `WRITING.md` and note what each found and changed. Repeat by "Review rounds" in `QUALITY-GATE.md`. Then fill in Q01–Q15 with evidence. Your own check is a self-check, so never set Q15 to "Yes" for yourself.
 7. Hand over in the order given in step 9 of `QUALITY-GATE.md`: status and gaps first, then the clean text, then the page materials and the editor's appendix.
 8. If a rule failed or was missing, use the `improve-rules` skill to note it.
 

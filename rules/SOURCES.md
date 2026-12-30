@@ -36,6 +36,7 @@ These rules apply because the project owner decided so, not because they are pro
 - Texts are lively and readable, with the rhythm of a person.
 - Outside facts rest on primary sources, and the link stands next to the claim (30 December 2026).
 - The first draft is never the result: a new text goes through every editing pass (30 December 2026).
+- An independent reviewer is optional (30 December 2026).
 
 ## Search and AI systems
 

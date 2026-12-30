@@ -2,6 +2,14 @@
 
 The rules have a version such as 3.1. The plugin adds a third number, which grows with each release: 3.1.2 is the second set of fixes to rules 3.1. Install or update the plugin to get the newest one.
 
+## 3.16.0 · 30 December 2026
+
+- Writing: new section [Writing with an AI model](rules/WRITING.md#writing-with-an-ai-model): meaning first, voice in a separate pass, meaning checked again, a person last. No "humanizer" services.
+- Writing: the Emptiness pass now asks what each paragraph gives the reader. New rows in [Living text](rules/WRITING.md#living-text): nouns for verbs, participle tails, things acting like people, formatting and chat leftovers. A row of equally short sentences counts too.
+- Writing: new section [Holding attention](rules/WRITING.md#holding-attention). Titles use plain words.
+- Tools: `content_metrics.py tells` reports chat leftovers, bold habits and sentence pace.
+- Tried on one published English page on 30 December 2026. Two rows were narrowed after it. The research is mostly on English texts.
+
 ## 3.15.0 · 30 December 2026
 
 - Localization: new section [Public services and emergency numbers](rules/LOCALIZATION.md#public-services-and-emergency-numbers). Official services, numbers and laws are found again for each country, from its own official source. An unconfirmed number in a safety instruction stops that version.

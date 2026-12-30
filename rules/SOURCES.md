@@ -264,6 +264,18 @@ Opened on 30 December 2026.
 | A story is remembered better | [More than 33,000 participants](https://pmc.ncbi.nlm.nih.gov/articles/PMC8219577/): g = 0.55 | About memory, not trust or sales |
 | A story doesn't persuade more than figures | [13,113 participants](https://pubmed.ncbi.nlm.nih.gov/36278821): difference 0.016, not significant | |
 | We don't trust readability formulas | [13 languages, 582 people](https://pmc.ncbi.nlm.nih.gov/articles/PMC12267863): general complexity measures predicted reading poorly | A small set of measures |
+| Slop is mostly emptiness and missing the point | [Expert annotation of news and answers](https://arxiv.org/abs/2509.19163): relevance, information density and tone predicted the "slop" verdict best | Experts often disagreed. English |
+| Verbs rather than nouns and participle tails | [Human and model texts compared](https://pmc.ncbi.nlm.nih.gov/articles/PMC11874169): GPT-4o used participle clauses 5.3 times and nominalizations 2.1 times as often as people | English, older models. A difference, not a proven harm to readers |
+| Habits change between models | [Wikipedia's field guide](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing): "delve" faded, and newer text has shorter sentences | Volunteers' observations, mostly English |
+| The same habits in other languages | [2,100 pairs of web articles in 7 languages](https://hastewire.com/research/words-that-give-ai-away-2026.pdf): "not only... but also", "key", "especially" and "in short" were far more frequent in model text | A vendor's report, OpenAI models only, no Russian or Polish |
+| Lists of bans stay out of the drafting request | [Forbidden words](https://arxiv.org/abs/2601.08070): naming one can raise its chance. [Simple bans](https://arxiv.org/abs/2604.13006): answers lost 14-48% of their completeness, and rewriting a free draft recovered much of the length | Chat answers, mostly small open models |
+| Voice needs a sample, and the result is only a likeness | [More than 400 authors](https://aclanthology.org/2025.findings-emnlp.532): samples helped, informal styles stayed poorly imitated | |
+| Compare meaning after a model's edit | [Essays revised by models](https://arxiv.org/abs/2603.18161): meaning changed even when only grammar fixes were asked for | |
+| No "humanizer" services | [Four services](https://arxiv.org/abs/2612.43079): each rewrote heavily, even human text, and added its own style | English varieties, preprint |
+| A reader who writes with AI | [300 articles](https://aclanthology.org/2025.acl-long.267): the majority of five such readers was wrong once | English. About spotting machine text, not about quality |
+| Familiar words, something at stake | [More than 600,000 reading sessions](https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/main-paper.pdf): easier texts were about 25% more often finished, anxious language about 14%. Excitement and hope helped, sadness didn't | English articles. Mostly correlation, with smaller experiments |
+| A plain title | [Over 30,000 headline tests](https://pmc.ncbi.nlm.nih.gov/articles/PMC11152133): simpler headlines were chosen more often | English news. Small effect |
+| A title neither vague nor overloaded | [8,977 headline experiments](https://nature.com/articles/s41598-024-81575-9): both extremes lost clicks | One publisher |
 | Instructions split into steps | [20 models](https://arxiv.org/abs/2507.11538): with 500 requirements the best followed 68% | The requirements in the experiment were simple |
 
 ## Forums

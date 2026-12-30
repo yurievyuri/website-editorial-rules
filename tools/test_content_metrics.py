@@ -1,7 +1,7 @@
 import unittest
 
 from content_metrics import (breakeven, check_facts, compare_numbers, judge, make_key, numbers, overlap,
-                             sample_size)
+                             sample_size, tells)
 
 
 def verdict(pair, order, winner, who="r1"):
@@ -10,6 +10,24 @@ def verdict(pair, order, winner, who="r1"):
 
 def values(text, decimal):
     return {v for v, _ in numbers(text, decimal)}
+
+
+class TellsTests(unittest.TestCase):
+    def test_leftovers_have_lines(self):
+        result = tells("Clean line.\nSee https://a.example/?utm_source=chatgpt.com here. turn0search3")
+        self.assertEqual([(p["line"], p["found"]) for p in result["problems"]],
+                         [(2, "utm_source=chatgpt.com"), (2, "turn0search3")])
+
+    def test_clean_text(self):
+        result = tells("# Title\n\nShort one. This second sentence is quite a lot longer than the first.\n")
+        self.assertEqual(result["problems"], [])
+        self.assertEqual(result["sentences"], {"count": 2, "shortest": 2, "median": 11, "longest": 11,
+                                               "longest_run_of_similar_length": 1})
+
+    def test_bold_labels_and_even_pace(self):
+        result = tells("- **Speed:** fast\n- **Price:** low\n\nOne two three. Four five six. Seven eight nine.\n")
+        self.assertEqual((result["bold_spans"], result["bold_label_list_items"]), (2, 2))
+        self.assertEqual(result["sentences"]["longest_run_of_similar_length"], 3)
 
 
 class OverlapTests(unittest.TestCase):

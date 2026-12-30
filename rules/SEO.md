@@ -1,10 +1,10 @@
-# SEO · 3.15
+# SEO · 3.16
 
 [Routes and priorities](CORE.md)
 
 ### Step 6. Search and AI systems
 
-1. **Title and H1** say the same thing and contain the main query in a natural phrase.
+1. **Title and H1** say the same thing and contain the main query in a natural phrase. Use plain words, and say enough to show what is inside without piling up details.
 2. **Description** in one or two sentences: the situation and the answer. It claims no more than the text does.
 3. **Address** is short and made of words from the topic. After publication it changes only with a redirect.
 4. **Links from the article** lead to related pages and, in product mode, to the service. The link text says what will open.

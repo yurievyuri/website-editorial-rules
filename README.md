@@ -13,7 +13,7 @@ A page can read smoothly and still be useless: the figure has no source, the adv
 | **Languages** | The rules are in English. The texts can be in any language, with the polite form of address set out for 12 languages and variants |
 | **Final check** | 15 acceptance questions, from the reader's need to who is responsible for the release |
 | **Price** | Free, for business too, if you credit the author |
-| **Version** | 3.11, 30 December 2026. See [what changed](CHANGELOG.md) and [how to suggest a change](CONTRIBUTING.md) |
+| **Version** | 3.16, 30 December 2026. See [what changed](CHANGELOG.md) and [how to suggest a change](CONTRIBUTING.md) |
 
 Whatever is specific to your project goes into a short project card, not into the rules.
 

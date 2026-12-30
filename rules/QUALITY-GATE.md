@@ -1,4 +1,4 @@
-# Quality gate · 3.15
+# Quality gate · 3.16
 
 [Routes and priorities](CORE.md)
 
@@ -29,6 +29,8 @@ A check by the same model remains a **self-check**, however many passes there ar
 ### Review rounds
 
 An independent reviewer, a person or another model, is optional. The [editing passes](WRITING.md#step-7-editing) are not. Where [Q15](#q15-responsibility) or Q08 asks for a person, that still holds.
+
+If you can choose a person, take one who often writes with AI: such readers notice machine text far better than others.
 
 A round is one check of the whole text and the fixes after it. Without an independent reviewer, run it in a fresh session that hasn't seen the drafting, if you can. It is still a self-check.
 

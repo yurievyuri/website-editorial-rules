@@ -1,4 +1,4 @@
-# Writing · 3.15
+# Writing · 3.16
 
 [Routes and priorities](CORE.md)
 
@@ -48,6 +48,17 @@ A required block may be short but not empty. If it repeats its neighbor, replace
 
 For each required block, the editor records one loss if it were removed: the reader misses a condition, chooses wrongly or can't complete a step. If there is no loss, find a richer example or combine functions in one clearly marked fragment. Don't invent material to meet the requirement. If a required function stays open, mark it in Q10.
 
+### Writing with an AI model
+
+Don't ask for a finished, styled article in one go. Split the work.
+
+1. **Meaning.** Give the model the reader's task, the facts, the story and the plan, and ask for a draft that is complete and correct. Keep lists of unwanted phrases out of this request: the [Living text](#living-text) card is for editing. Naming a word can bring it in, and a ban can make the answer shorter and poorer.
+2. **Voice.** In a separate pass, give a sample of the voice wanted, from the project card. Ask for its rhythm and choice of words, without its sentences and facts. Expect a likeness, not a copy, above all in informal writing.
+3. **Meaning again.** Compare the rewrite with the draft: facts, numbers, conditions, doubts and the author's position. A model can change meaning even when asked only to fix grammar. For numbers, use the [`numbers` command](../tools/METRICS.md).
+4. **A person.** Whoever answers for the text reads the result and changes what only they know is off: an image that went too far, a phrase nobody in this trade says.
+
+A service that promises to "humanize" text is not a pass. It rewrites heavily and brings its own habits.
+
 ### Step 7. Editing
 
 The first draft is never the result. It is usually much weaker than it looks to its author: a fact nobody opened, a title nobody searches for, pages of smooth filler. Every new text goes through all the passes below before anyone sees it as more than a draft.
@@ -56,9 +67,9 @@ Fix one thing per pass. Leave good paragraphs alone. After each pass, note in th
 
 1. **Evidence.** Open every source again, don't check from memory. Check that each link leads to the primary source and sits next to its claim. Check numbers, units and conditions against the register. Find leaps from a measurement to a promise and from an observation to advice.
 2. **Impression.** Read only the H1, intro, tables and ending. Are they no stronger than the evidence?
-3. **Emptiness.** Remove repeats and phrases that would suit any company. Keep repetition that protects safety.
+3. **Emptiness.** Name in a few words what each paragraph gives the reader: a fact, an example, a step, a choice or a warning. Nothing to name: cut it or find what it lacks. Remove repeats and phrases that would suit any company. Keep repetition that protects safety.
 4. **Precision.** Replace "quickly", "conveniently" and "more" with a time, number or action. If a decision depends on a deadline, say from which event to which moment it runs. Show how long each stage takes. If the upper limit is unknown, don't promise that the reader will make it. Check that every piece of advice agrees with the answer.
-5. **Style.** The [Living text](#living-text) card and the language card.
+5. **Style.** The [Living text](#living-text) card, the language card and the [`tells` command](../tools/METRICS.md). After a rewrite, compare the meaning with the text before it.
 6. **Reader.** Read the text as a person who came from search with the task and knows nothing about the service. Is the answer at the top? Can they do or decide what step 2 promised? Where would they give up?
 7. **Search and AI systems.** Go through [Search](SEO.md) and the [answer check](GEO-AEO.md): query and title, description, H1, links, markup, link preview, facts that survive being quoted alone.
 8. **Page.** Images, the table on a phone, buttons and links, on the page or its preview. If there is no page yet, list this as not checked.
@@ -80,6 +91,12 @@ Take the first one available: a client's case with consent, an anonymized suppor
 > **Opening.** Imagine a hairdresser who works alone. At ten on Saturday morning she is waiting for a client who isn't there. At half past ten a reply arrives: "Oh, was that today?" The hour is gone, although other people wanted that Saturday.
 >
 > **Ending.** Now the service writes to the client the day before and asks them to confirm. Some will still cancel, but the hairdresser will know on Friday.
+
+### Holding attention
+
+1. Early on, say what the reader stands to lose or gain, if it is true and the sources support it. Worry, hope and excitement about something real keep people reading. Don't invent urgency, and don't frighten in a [risky topic](FACT-CHECK.md#risky-topic).
+2. Use familiar, concrete words: the thing, the person, the action.
+3. Keep the answer at the top. Hold interest with the story, the next obstacle and the choice, not by hiding the answer.
 
 ### FAQ
 
@@ -140,8 +157,18 @@ For any language. Change only what gets in the way of reading.
 | A sentence inside a sentence | Two sentences |
 | A rare word | The word people say |
 | A striking image instead of a number: "you'll pay the full price" | A number or a direct description |
+| An action turned into a noun: "the implementation of reminders allows" | A verb: "the service reminds" |
+| A tail that says what it all means: "..., highlighting its value" | A full stop. A fact in the next sentence, if there is one |
+| A thing that acts like a person: "the solution understands your needs" | Who does what. A program that really acts, such as an assistant that reads your data, may be its subject |
+| "Serves as", "represents", "boasts" | "Is", "has" |
+| "Not only... but also", "key", "essential", "especially", "in short", again and again | Keep the one that carries meaning |
+| A closing paragraph about importance, challenges and prospects | The next step, or nothing |
+| Bold everywhere, each list item opening with a bold label | Bold only what must not be missed, and the names of buttons and menus in instructions |
+| Leftovers of the chat: "Certainly, here is", citation codes, `utm_source=chatgpt.com` | Delete, then check the whole text and every link |
 
-**Rhythm.** Read the text aloud. If sentences of the same shape bury the point, change the pace. Keep a repeat that works, as in a comparison: "Same file. Same branch. Different result." There is no length limit: a long sentence is fine if it is clear the first time. It usually helps to start with the known and end with the new, but lead with the result when the reader needs it first.
+These are examples of habits, not a list of banned words. Such habits change from one model generation to the next, and most of them were measured in English. In another language, look for the same habit in its own words.
+
+**Rhythm.** Read the text aloud. If sentences of the same shape bury the point, change the pace. A row of equally short sentences reads as machine-made too. Keep a repeat that works, as in a comparison: "Same file. Same branch. Different result." There is no length limit: a long sentence is fine if it is clear the first time. It usually helps to start with the known and end with the new, but lead with the result when the reader needs it first.
 
 > **Flat.** Clients forget appointments. This is normal. A week holds a hundred other things. A reminder can help. It doesn't help if their plans have changed.
 >

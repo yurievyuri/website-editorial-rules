@@ -143,6 +143,39 @@ def check_facts(rows, load):
     return {"checked": checked, "problems": problems}
 
 
+# Traces a chat interface leaves in pasted text. They do not depend on the article's language.
+LEFTOVERS = re.compile(r"oaicite|contentReference|turn\d+(?:search|view|news|fetch)\d+|utm_source=(?:chatgpt\.com|openai)"
+                       r"|\[oai_citation|\[cite(?:_start|:\s*\d)|INSERT_[A-Z_]*(?:URL|HERE)[A-Z_]*|grok_card")
+SENTENCE_END = re.compile(r"(?<=[.!?\u2026])\s+|(?<=[\u3002\uff01\uff1f])")
+
+
+def tells(text):
+    """Chat leftovers, bold habits and sentence pace. Counts for an editor, not a verdict on authorship."""
+    body = re.sub(r"^```.*?^```[ \t]*$", "", text, flags=re.M | re.S)
+    problems = [{"line": n, "found": m.group()} for n, line in enumerate(text.splitlines(), 1)
+                for m in LEFTOVERS.finditer(line)]
+    lengths = []
+    for line in body.splitlines():  # headings, tables and lists have their own pace
+        if re.match(r"\s*(?:#|\||[-*+]\s|\d+[.)]\s|$)", line):
+            continue
+        lengths += [n for n in (len(tokens(s)) for s in SENTENCE_END.split(line)) if n]
+    run = longest = 0
+    for i, n in enumerate(lengths):
+        run = run + 1 if i and abs(n - lengths[i - 1]) <= 2 else 1
+        longest = max(longest, run)
+    ordered = sorted(lengths)
+    return {
+        "problems": problems,
+        "bold_spans": len(re.findall(r"\*\*[^*\n]+\*\*", body)),
+        "bold_label_list_items": len(re.findall(r"^\s*(?:[-*+]|\d+[.)])\s+\*\*[^*\n]+\*\*", body, flags=re.M)),
+        "sentences": {"count": len(lengths),
+                      "shortest": ordered[0] if ordered else 0,
+                      "median": ordered[len(ordered) // 2] if ordered else 0,
+                      "longest": ordered[-1] if ordered else 0,
+                      "longest_run_of_similar_length": longest},
+    }
+
+
 def breakeven(cost, conversion, value, languages=1, months=12):
     """Visits needed to pay back one article. It is a threshold, not a forecast."""
     if cost < 0 or value <= 0 or not 0 < conversion <= 1 or languages < 1 or months <= 0:
@@ -274,6 +307,9 @@ def main(argv=None):
     p.add_argument("second")
     p.add_argument("--decimal", nargs=2, default=[".", "."], metavar=("FIRST", "SECOND"))
 
+    p = sub.add_parser("tells", help="chat leftovers, bold habits and sentence pace of one text")
+    p.add_argument("file")
+
     p = sub.add_parser("breakeven", help="visits that pay back an article")
     p.add_argument("--cost", type=float, required=True, help="cost of one language version")
     p.add_argument("--conversion", type=float, required=True, help="share of visits with the main action")
@@ -306,6 +342,8 @@ def main(argv=None):
             result = overlap(read(args.first), read(args.second), args.size)
         elif args.command == "numbers":
             result = compare_numbers(read(args.first), read(args.second), *args.decimal)
+        elif args.command == "tells":
+            result = tells(read(args.file))
         elif args.command == "breakeven":
             result = breakeven(args.cost, args.conversion, args.value, args.languages, args.months)
         elif args.command == "sample":

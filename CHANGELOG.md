@@ -2,6 +2,10 @@
 
 The rules have a version such as 3.1. The plugin adds a third number, which grows with each release: 3.1.2 is the second set of fixes to rules 3.1. Install or update the plugin to get the newest one.
 
+## 3.15.0 · 30 December 2026
+
+- Localization: new section [Public services and emergency numbers](rules/LOCALIZATION.md#public-services-and-emergency-numbers). Official services, numbers and laws are found again for each country, from its own official source. An unconfirmed number in a safety instruction stops that version.
+
 ## 3.14.0 · 30 December 2026
 
 - Localization: new section [Names in stories and examples](rules/LOCALIZATION.md#names-in-stories-and-examples). Invented people get a local name in each language, and the grammar around it is rewritten. Real names stay.

@@ -1,4 +1,4 @@
-# Localization · 3.14
+# Localization · 3.15
 
 [Routes and priorities](CORE.md)
 
@@ -83,6 +83,17 @@ An invented person gets a name that is ordinary in the language and market of th
 | Main version | Polish | Spanish (Mexico) | What changes around the name |
 |---|---|---|---|
 | Imagine Marta, who runs a shop. | Wyobraźmy sobie Kasię, która prowadzi sklep. | Imagine a Lupita, que tiene una tienda. | The case ending in Polish, "a" before the name in Spanish |
+
+### Public services and emergency numbers
+
+A translated name of a service sends the reader nowhere. Everything official is found again for each country: emergency numbers and helplines, ambulance, police and fire service, health care and insurance, tax and other government offices, consumer and data protection bodies, laws, forms, official sites, opening hours and deadlines.
+
+1. **Country, not language.** Spanish, Portuguese, English, German and French each serve several countries. Take data for the page's market, and don't carry one country's service or number over to another.
+2. **Find the local [primary source](FACT-CHECK.md#primary-source):** the official site of that country. Don't translate the name or keep the number from the main version. Record the link, the date checked and the person responsible.
+3. **Use the name people there use.** If there is no counterpart, describe what the reader should do and say there is no such service, or leave the part out. A safety step is never left out: say what to do instead.
+4. **A page for several countries** names each number next to its country. If you can't, write "your country's emergency number" and don't guess.
+5. **What you couldn't confirm** is marked "Not checked". For a number or a service in a safety instruction, that stops the release of this version.
+6. **When updating,** check these again. Add them to the dependency map as regional data.
 
 ### An article in every language
 

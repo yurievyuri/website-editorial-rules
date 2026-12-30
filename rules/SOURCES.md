@@ -38,6 +38,7 @@ These rules apply because the project owner decided so, not because they are pro
 - The first draft is never the result: a new text goes through every editing pass (30 December 2026).
 - An independent reviewer is optional (30 December 2026).
 - Invented people have names natural for each language, and the grammar follows the name (30 December 2026).
+- Government services, emergency numbers and other official things are localized for each country (30 December 2026).
 
 ## Search and AI systems
 

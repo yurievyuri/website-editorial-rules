@@ -57,6 +57,7 @@ Don't carry a platform's popularity from one country to another: Reddit is promi
 4. Publish the full copy on your own site first. On another site, ask for `noindex` on the copy. If that's impossible, give a reworked or shortened but complete version. Set a canonical to the original where you can, but don't rely on it.
 5. A post may have no link: then record "no link" and why. Tag the links you do use with `utm_source`, `utm_medium` and `utm_campaign` if the platform allows it. Links inside your own site have no tags.
 6. Answer questions after publishing. A good new question goes back into the article's FAQ.
+7. For a series, hand over one schedule: date, network, post, link with tags, who publishes and who answers comments. Space posts on the same topic so that copies in different networks don't go out the same hour. Record when you'll look at the result.
 
 > **Weak.** Great question! We've written a detailed article about this, follow the link.
 >

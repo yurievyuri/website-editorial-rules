@@ -131,6 +131,40 @@ class EditorialTests(unittest.TestCase):
             changed = re.sub(r"^\| Q11 .*", f"| Q11 | Not applicable | {proof} | | No |", m, flags=re.M)
             self.assertEqual(any("Q11" in x for x in audit(a, changed)["errors"]), wrong)
 
+    def test_url_with_parentheses(self):
+        url = "https://example.org/eli/reg/2010/46(2)/oj"
+        article = a.replace("https://novella.observer/en/terms", url)
+        materials = m.replace("https://novella.observer/en/terms", url)
+        self.assertEqual(audit(article, materials)["errors"], [])
+        self.assertEqual(audit(article, materials)["sources"], 2)
+        # An address that the source list doesn't have is still found, whole.
+        lost = article.replace("https://novella.observer/en)", "https://example.org/a(1)b)", 1)
+        self.assertTrue(any("https://example.org/a(1)b" in e for e in audit(lost, materials)["errors"]))
+
+    def test_faq_answer_with_markdown_link(self):
+        linked = "Save [your own copy](https://novella.observer/en) today."
+        article = a.replace("Save your own copy today.", linked)
+        self.assertEqual(audit(article, m)["errors"], [])
+        answer = faq_node(article, "FAQ")["mainEntity"][1]["acceptedAnswer"]["text"]
+        self.assertIn("Save your own copy today.", answer)
+        self.assertNotIn("](", answer)
+        bold = a.replace("Save your own copy today.", "**Save** your own copy today.")
+        self.assertEqual(audit(bold, m)["errors"], [])
+        self.assertNotIn("**", faq_node(bold, "FAQ")["mainEntity"][1]["acceptedAnswer"]["text"])
+
+    def test_placeholder_in_q15(self):
+        for name in ("not assigned", "(не назначен)", "TBD", "Not Assigned"):
+            row = f"| Q15 | Yes | Reviewed by: {name}; Responsible: {name} | | No |"
+            changed = re.sub(r"^\| Q15 .*", row, m, flags=re.M)
+            errors = audit(a, changed, policy=POLICY)["errors"]
+            self.assertTrue(any("placeholder" in e for e in errors), name)
+        # The honest way to write it passes and blocks release.
+        honest = ("| Q15 | Not checked | Reviewed by: not assigned; Responsible: not assigned; "
+                  "who will assign: the owner | A person is named | Yes |")
+        result = audit(a, re.sub(r"^\| Q15 .*", honest, m, flags=re.M), policy=POLICY)
+        self.assertFalse(any("Q15" in e for e in result["errors"]))
+        self.assertIn("Q15", result["blockers"])
+
     def test_cli_hashes_exact_bytes(self):
         run = subprocess.run([sys.executable, str(ROOT / "tools/check_article.py"),
                               str(A), str(M), "--fingerprints"], capture_output=True, check=True)

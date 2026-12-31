@@ -19,7 +19,7 @@ python3 -m unittest discover -s tools
 | `overlap` | What share of five-word sequences match, and where the longest matches are | Retelling in other words, and translation |
 | `numbers` | Which numbers are in only one of two versions, and where the count of repeats or the precision differs. `--decimal` sets the decimal mark of the first and second | Numbers in words, unit conversion, a correct number in the wrong place |
 | `facts` | Whether each listed number stands in its own phrase and with the same unit | Facts not in the list, and the meaning around the number |
-| `tells` | Traces of a chat interface with their lines, the number of bold spans and bold-label list items, and how long the sentences are, with the longest run of similar length | Phrases and meaning, and who wrote the text. In scripts without spaces, length is counted in characters |
+| `tells` | Traces of a chat interface with their lines, words that claim more than a source usually says (`strong_words`: *always, never, only, just, the safest* and their Italian equivalents, with their lines; a hint, not a failure), the number of bold spans and bold-label list items, and how long the sentences are, with the longest run of similar length | Phrases and meaning, and who wrote the text. In scripts without spaces, length is counted in characters |
 | `breakeven` | How many visits pay for the article | Whether those visits will come |
 | `sample` | How many people you need to tell one rate from another | Season and imbalance between groups |
 | `key` | A random, balanced assignment of two conditions to texts A and B | Whether the texts themselves give the condition away |

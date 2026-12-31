@@ -57,6 +57,8 @@ Don't ask for a finished, styled article in one go. Split the work.
 3. **Meaning again.** Compare the rewrite with the draft: facts, numbers, conditions, doubts and the author's position. A model can change meaning even when asked only to fix grammar. For numbers, use the [`numbers` command](../tools/METRICS.md).
 4. **A person.** Whoever answers for the text reads the result and changes what only they know is off: an image that went too far, a phrase nobody in this trade says.
 
+**Minimum for a voice pass.** Whoever runs the voice pass (point 2) reads in full, not from a summary: [Living text](#living-text), [Humor](#humor), [Story](#story), the [language card](LOCALIZATION.md#language-cards) and the project card's tone and form of address. They record what they read and what they skipped. A pass done from a retelling of the rules is noted as such in Q10.
+
 A service that promises to "humanize" text is not a pass. It rewrites heavily and brings its own habits.
 
 ### Step 7. Editing
@@ -68,7 +70,7 @@ Fix one thing per pass. Leave good paragraphs alone. After each pass, note in th
 1. **Evidence.** Open every source again, don't check from memory. Check that each link leads to the primary source and sits next to its claim. Check numbers, units and conditions against the register. Find leaps from a measurement to a promise and from an observation to advice.
 2. **Impression.** Read only the H1, intro, tables and ending. Are they no stronger than the evidence?
 3. **Emptiness.** Name in a few words what each paragraph gives the reader: a fact, an example, a step, a choice or a warning. Nothing to name: cut it or find what it lacks. Remove repeats and phrases that would suit any company. Keep repetition that protects safety.
-4. **Precision.** Replace "quickly", "conveniently" and "more" with a time, number or action. If a decision depends on a deadline, say from which event to which moment it runs. Show how long each stage takes. If the upper limit is unknown, don't promise that the reader will make it. Check that every piece of advice agrees with the answer.
+4. **Precision.** Replace "quickly", "conveniently" and "more" with a time, number or action. If a decision depends on a deadline, say from which event to which moment it runs. Show how long each stage takes. If the upper limit is unknown, don't promise that the reader will make it. Check that every piece of advice agrees with the answer. Then find every word that makes a claim stronger than its source: *always, never, only, certainly, the safest, the best, enough, just*, and their equivalents in the page's language. Keep it only if the source says it with the same strength. Otherwise use the source's own degree: "usually", "in most cars", "one of two ways". The [`tells` command](../tools/METRICS.md) lists such words in Italian and English with their lines. Whether one stays is the editor's decision.
 5. **Style.** The [Living text](#living-text) card, the language card and the [`tells` command](../tools/METRICS.md). After a rewrite, compare the meaning with the text before it.
 6. **Reader.** Read the text as a person who came from search with the task and knows nothing about the service. Is the answer at the top? Can they do or decide what step 2 promised? Where would they give up?
 7. **Search and AI systems.** Go through [Search](SEO.md) and the [answer check](GEO-AEO.md): query and title, description, H1, links, markup, link preview, facts that survive being quoted alone.
@@ -85,6 +87,7 @@ Take the first one available: a client's case with consent, an anonymized suppor
 - The story shows the obstacle or choice the article is about. Test: which decision will the reader understand less well without it? No answer: take another story.
 - An invented scenario begins with "Imagine". Its figures are called hypothetical. It is not a testimonial.
 - An invented person has a name natural for the page's language. Other languages get [their own names](LOCALIZATION.md#names-in-stories-and-examples).
+- Keep a site-wide list of invented names and jokes already used, by language. A new story takes a name and a joke that aren't on it. A character may come back in another article only on purpose, and the text says it is the same invented person.
 - Return to the character at the end only if their decision has changed.
 - In a research review, two or three sentences about real contradictory cases are enough.
 
@@ -193,6 +196,7 @@ Articles and posts may be funny, and now and then a little cynical, if that make
 5. **Take the joke out.** If the meaning went with it, the text isn't ready. If you doubt that it's funny, leave it out.
 6. **How much:** one joke per post, one or two per article.
 7. **Another language** gets the joke rewritten so it's funny there, a new one or none. Don't translate it word for word.
+8. **Near a warning.** In a guide that carries a safety or money warning, the warning comes first and is said straight. A joke never stands in its place or right before it, and never makes a risky step sound easy or optional. Put the joke after the warning, or leave it out.
 
 In an article, a joke fits the story, an example or a transition. Titles, headings, the description, the first answer, tables, the facts for AI, the FAQ, prices and the call to action stay straight: people and AI systems quote them on their own, and a joke there can pass for a fact.
 

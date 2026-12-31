@@ -28,7 +28,7 @@ A check by the same model remains a **self-check**, however many passes there ar
 
 ### Review rounds
 
-An independent reviewer, a person or another model, is optional. The [editing passes](WRITING.md#step-7-editing) are not. Where [Q15](#q15-responsibility) or Q08 asks for a person, that still holds.
+An independent reviewer, a person or another model in a fresh session that hasn't seen the drafting, is required for a [risky topic](FACT-CHECK.md#risky-topic) and for any text whose advice a reader can follow step by step. For other texts it is optional. The [editing passes](WRITING.md#step-7-editing) are never optional. The reviewer opens the sources before reading the author's verification tables. Until a required review is done, the status stays "For review". Where [Q15](#q15-responsibility) or Q08 asks for a person, that still holds.
 
 If you can choose a person, take one who often writes with AI: such readers notice machine text far better than others.
 
@@ -57,6 +57,7 @@ Hand over in this order:
 3. Title, H1, description, address, links, images, markup.
 4. Editor's appendix: need, pages viewed, sources of questions, register, Q01–Q15, who checked.
 5. For a planned publication, a distribution plan based on [Free channels](DISTRIBUTION.md): one or two platforms and the permitted format for each. If AI text is banned, leave only the platform's rules.
+6. If the owner doesn't read the page's language, add a retelling in their language that keeps the conditions, the jokes and the rhythm, marked as a retelling. The claim register goes as its own file: claim, place, source, quote, date opened.
 
 The owner publishes, or someone they have directly instructed.
 
@@ -79,7 +80,7 @@ For articles in the supported format, run the [check of the file pair](../tools/
 
 Check promises, examples, buttons, default settings and default actions. Ask what a person could lose by following the instruction literally. Consider health, money, law, the environment, public issues, safety, privacy, access to data and irreversible operations.
 
-If there is a risk, record "Reviewed by: Name; Responsible: Name; date, version, scope of review". Release is blocked until a person has really reviewed the text. For a safe case, "Not applicable" with an explanation is allowed. The owner may be the person responsible for release. Check the Q08 requirement for a specialist separately. Q15 is an editorial check. Whether a law applies is established separately for the country and purpose of publication.
+If there is a risk, record "Reviewed by: Name; Responsible: Name; date, version, scope of review". Release is blocked until a person has really reviewed the text. For a safe case, "Not applicable" with an explanation is allowed. The owner may be the person responsible for release. If nobody is assigned yet, write "Reviewed by: not assigned; Responsible: not assigned; who will assign: [name]". The row is "Not checked" and blocks release. Check the Q08 requirement for a specialist separately. Q15 is an editorial check. Whether a law applies is established separately for the country and purpose of publication.
 
 ### Release conditions
 

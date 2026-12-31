@@ -35,13 +35,13 @@ It doesn't run scripts on the page, open links, judge meaning or replace the Sch
 
 ### One source for the FAQ
 
-Change the visible text first. `--export-faq` builds the FAQPage object from it and ignores the old content of the appendix. Replace the matching node in `@graph` and run the ordinary check again. Carry over other fields of the old node by hand if you need them.
+Change the visible text first. `--export-faq` builds the FAQPage object from it and ignores the old content of the appendix. A link in an answer, `[text](address)`, is compared and exported as its text, and `**bold**` as plain words, because the markup holds what a reader sees. A link in an answer still has to be in the source list unless it leads around your own site. Replace the matching node in `@graph` and run the ordinary check again. Carry over other fields of the old node by hand if you need them.
 
 For an article in another language, pass its section headings and code, for example `--faq "Preguntas frecuentes" --sources Fuentes --language es`. The appendix stays in English.
 
 ### What format it reads
 
-The [sample pair](../examples) shows the format. The article has one H1, an H2 section "FAQ" with H3 questions and plain-text answers, and an H2 section "Sources" with links as separate numbered lines. Every external link in the text must be in that list. Links that lead the reader around your own site aren't sources: pass `--own-site example.com` to leave them out. A page of your own that supports a claim still belongs in the list.
+The [sample pair](../examples) shows the format. The article has one H1, an H2 section "FAQ" with H3 questions and plain-text answers, and an H2 section "Sources" with links as separate numbered lines. Every external link in the text must be in that list. An address may hold balanced parentheses, such as `.../46(2)/oj`. Links that lead the reader around your own site aren't sources: pass `--own-site example.com` to leave them out. A page of your own that supports a claim still belongs in the list.
 
 The appendix has a "Status" section, rows "H1" and "Description", one `json` block with `@graph`, one Article with `citation` and one FAQPage. The Q01–Q15 table has five fields. Vertical bars inside cells aren't supported. Other formats need an adaptation.
 
@@ -62,6 +62,7 @@ The owner keeps a separate trusted card for a specific version of the material. 
 Pass its path with `--reviewers /path/to/review.json` together with `--release`. Don't accept the card from the author's unreviewed pull request. The list isn't an electronic signature: confirm separately that the review took place.
 
 - For Q15 with "Yes", the evidence field reads "Reviewed by: Name; Responsible: Name; version and date". Both names must be in the list. The tool doesn't establish identity or competence.
+- A placeholder such as "not assigned" or "TBD" in "Reviewed by" or "Responsible" isn't a name. If nobody is assigned yet, set the row to "Not checked": it blocks release.
 - With `risk: true`, "Not applicable" is forbidden for Q08 and Q15.
 - Every permitted exception needs "Checked: scope of check; Reason: specific explanation".
 - Any "No" or "Not checked" blocks release, whatever the last column says.

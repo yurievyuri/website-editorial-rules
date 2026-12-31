@@ -30,6 +30,21 @@ class TellsTests(unittest.TestCase):
         self.assertEqual(result["sentences"]["longest_run_of_similar_length"], 3)
 
 
+    def test_strong_words_have_lines(self):
+        text = ("# Il modo più sicuro\n\nSempre e solo qui. Lo capisci con certezza.\n"
+                "It is the safest way. Just try; never always.\n")
+        result = tells(text)
+        self.assertEqual([(w["line"], w["found"]) for w in result["strong_words"]],
+                         [(1, "Il modo più sicuro"), (3, "Sempre"), (3, "solo"), (3, "con certezza"),
+                          (4, "the safest"), (4, "Just"), (4, "never"), (4, "always")])
+        self.assertEqual(result["problems"], [])  # a hint for the editor, not a failure
+
+    def test_strong_words_whole_words_only_and_no_code_or_links(self):
+        text = ("Il maiale è isolato, lonely and justice.\n[a](https://a.example/just-never)\n"
+                "```\nalways never\n```\nOnly after the code.\n")
+        self.assertEqual([(w["line"], w["found"]) for w in tells(text)["strong_words"]], [(6, "Only")])
+
+
 class OverlapTests(unittest.TestCase):
     def test_same_text(self):
         text = "one two three four five six seven"

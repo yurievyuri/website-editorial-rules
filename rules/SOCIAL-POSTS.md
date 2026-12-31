@@ -2,7 +2,7 @@
 
 [Routes and priorities](CORE.md)
 
-Goal: a post that is useful without a click and sounds like a person. This module covers LinkedIn, Facebook, Threads, X and Reddit. [Free channels](DISTRIBUTION.md) decides whether to go to a network at all and what to record. If a network's habits conflict with the main rules, the main rules win.
+Goal: a post that is useful without a click and sounds like a person. This module covers LinkedIn, Facebook, Threads, X, Reddit, Instagram and TikTok. For Instagram and TikTok it holds only the rules for [carousels and videos](#carousels-and-videos): their limits are not checked here, so open the network's rules before you write. [Free channels](DISTRIBUTION.md) decides whether to go to a network at all and what to record. If a network's habits conflict with the main rules, the main rules win.
 
 ## What a post inherits
 
@@ -74,6 +74,16 @@ Limits checked on 29 December 2026. Open them again before you post.
 - The title states the substance in ordinary sentence case. Names and acronyms keep their capitals. No titles in all capitals, no emoji or advertising words.
 - Label text that AI wrote or changed. If the community bans it, stop: give the author only the rules and the link.
 - Don't ask for votes, and don't post the same text in several communities.
+
+## Carousels and videos
+
+People see one slide or one frame at a time, and they share it alone.
+
+1. A slide or a frame with a fact or a step carries its condition, or the next one does before any other point.
+2. A safety step appears in the frames that show the action.
+3. The caption speaks about the same thing as the slides. If it adds a new point, it is a different post.
+4. The connection to the service is in the caption, not only in the account name.
+5. Check each slide or frame against question 2a of the [post check](#post-check).
 
 ## Layout
 

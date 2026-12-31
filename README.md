@@ -56,7 +56,7 @@ Then describe the task in your own words, or call a skill by name:
 | `/editorial-rules:set-up-site` | Prepare the site's code: markup, link previews in messengers and social networks, languages |
 | `/editorial-rules:illustrate-article` | Agree on one illustration style and make covers and drawings in it |
 | `/editorial-rules:localize-text` | Prepare versions for other languages and countries |
-| `/editorial-rules:distribute-text` | Choose free channels and draft posts for LinkedIn, Facebook, Threads, X, Reddit and others |
+| `/editorial-rules:distribute-text` | Choose free channels and draft posts for LinkedIn, Facebook, Threads, X, Reddit, Instagram, TikTok and others |
 | `/editorial-rules:improve-rules` | Note a gap in the rules, try a fix on a live page and send it back here |
 
 The skills only open the right rules in the right order. When a rule changes, it changes in one place. If the plugin isn't available in your session, use the message from the previous section.
@@ -77,7 +77,7 @@ Start with [the routes and main rules](rules/CORE.md): a table there shows which
 | Is it ready to publish? | [Quality gate](rules/QUALITY-GATE.md) |
 | How do I release it in other languages? | [Localization](rules/LOCALIZATION.md) |
 | Where can I share it for free? | [Free channels](rules/DISTRIBUTION.md), [more channels](guides/CHANNELS.md) |
-| How do I write a post for LinkedIn, Facebook, Threads, X or Reddit? | [Social posts](rules/SOCIAL-POSTS.md), with examples in English and Russian |
+| How do I write a post for LinkedIn, Facebook, Threads, X, Reddit, Instagram or TikTok? | [Social posts](rules/SOCIAL-POSTS.md), with examples in English and Russian |
 | Did it work, and did it pay off? | [Measurement](rules/MEASUREMENT.md), [economics](guides/BUSINESS.md), [measuring quality](guides/QUALITY.md) |
 | What are the rules based on? | [Evidence and sources](rules/SOURCES.md) |
 

@@ -34,7 +34,7 @@ Start here and open modules by task. Within your route, apply version 3.16 in fu
 | Edit of a finished text | Limits of the edit, then steps 3 and 5–9 for the changed places and every repeat of them |
 | Update | [After publication](MEASUREMENT.md#after-publication), then steps 3–9 for the changes |
 | Distribution of a finished text | Step 0, [Free channels](DISTRIBUTION.md), step 7 for each version |
-| Post for LinkedIn, Facebook, Threads, X or Reddit | Step 0, [Free channels](DISTRIBUTION.md), [Social posts](SOCIAL-POSTS.md) with its post check, which includes Q14 and Q15 |
+| Post for LinkedIn, Facebook, Threads, X, Reddit, Instagram or TikTok | Step 0, [Free channels](DISTRIBUTION.md), [Social posts](SOCIAL-POSTS.md) with its post check, which includes Q14 and Q15 |
 | Audit | Leave the original unchanged. Follow [Review of a published page](QUALITY-GATE.md#review-of-a-published-page) |
 | Building or changing a site, its page template or `<head>`, even without a text | [Structured data](SEO.md#structured-data), [Link previews](SEO.md#link-previews), [Site setup](SEO.md#site-setup) and, if needed, [Optional formats](SEO.md#optional-formats) |
 

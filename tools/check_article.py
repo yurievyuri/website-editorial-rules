@@ -9,8 +9,48 @@ import sys
 from urllib.parse import urlsplit
 
 
+# A stand-in where a person's name belongs. Such a row is "Not checked", not "Yes".
+PLACEHOLDER = re.compile(r"not assigned|unassigned|to be assigned|tbd|tba|nobody|none|n/a|не назначен[аы]?")
+
+
 def normalize(text):
     return " ".join(text.split())
+
+
+def address_end(text, start):
+    """End of a link address that begins at `start`: balanced parentheses, no spaces.
+
+    Returns (end, closed). `end` is just after the closing parenthesis of the link.
+    """
+    depth, i = 1, start
+    while i < len(text) and text[i] not in " \t\r\n":
+        depth += (text[i] == "(") - (text[i] == ")")
+        i += 1
+        if depth == 0:
+            return i, True
+    return i, False
+
+
+def link_addresses(text):
+    """Addresses of the Markdown links `[label](https://...)`; parentheses inside an address are kept."""
+    found = []
+    for match in re.finditer(r"\]\((?=https?://)", text):
+        end, closed = address_end(text, match.end())
+        found.append(text[match.end():end - 1 if closed else end])
+    return found
+
+
+def plain_text(text):
+    """What a reader sees: `[label](address)` becomes `label`, `**bold**` becomes `bold`."""
+    out, pos = [], 0
+    for match in re.finditer(r"\[([^\]]*)\]\((?=https?://)", text):
+        if match.start() < pos:
+            continue
+        end, closed = address_end(text, match.end())
+        if closed:
+            out += [text[pos:match.start()], match.group(1)]
+            pos = end
+    return re.sub(r"\*\*([^*]+)\*\*", r"\1", "".join(out) + text[pos:])
 
 
 def section(text, name):
@@ -26,7 +66,7 @@ def visible_faq(article, faq_title):
     pairs = []
     for item in re.split(r"^### +", section(article, faq_title), flags=re.M)[1:]:
         question, _, answer = item.partition("\n")
-        pairs.append((normalize(question), normalize(answer)))
+        pairs.append((normalize(plain_text(question)), normalize(plain_text(answer))))
     return pairs
 
 
@@ -97,7 +137,10 @@ def audit(article, materials, faq_title="FAQ", sources_title="Sources", *, polic
             for label in ("Reviewed by", "Responsible"):
                 values = [normalize(piece.partition(":")[2]).casefold()
                           for piece in proof.split(";") if piece.partition(":")[0].strip() == label]
-                if len(values) != 1 or values[0] not in allowed:
+                if len(values) == 1 and PLACEHOLDER.fullmatch(values[0].strip(" ()[].")):
+                    errors.append(f"Q15: the field \"{label}\" holds a placeholder; if nobody is assigned yet, "
+                                  "set the row to \"Not checked\" and name who will assign")
+                elif len(values) != 1 or values[0] not in allowed:
                     errors.append(f"Q15: the field \"{label}\" is not confirmed by the --reviewers list")
         if blocks == "Yes" or status in ("No", "Not checked"):
             blockers.append(key)
@@ -135,13 +178,14 @@ def audit(article, materials, faq_title="FAQ", sources_title="Sources", *, polic
         errors.append("H1 differs from the metadata row or headline")
     if rows.get("Description") != [page["description"]] or not page["description"].strip():
         errors.append("The description differs from JSON-LD or is empty")
-    urls = re.findall(r"^\d+\. +\[.*?\]\((https?://[^)]+)\)", section(article, sources_title), re.M)
+    urls = [found[0] for line in section(article, sources_title).splitlines()
+            if re.match(r"\d+\. +\[", line) and (found := link_addresses(line))]
     cited = [entry["url"] for entry in page["citation"]]
     if not urls or Counter(urls) != Counter(cited):
         errors.append("The source list differs from citation or is empty")
 
     body = article.split("## " + sources_title + "\n", 1)[0]
-    inline = set(re.findall(r"\]\((https?://[^)]+)\)", body))
+    inline = set(link_addresses(body))
     for url in sorted(inline - set(urls)):
         host = urlsplit(url).hostname or ""
         if own_site and (host == own_site or host.endswith("." + own_site)):

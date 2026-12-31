@@ -77,7 +77,7 @@ An invented person gets a name that is ordinary in the language and market of th
 1. **Choose, don't carry over.** For each language pick a local name that fits the character's age and place. Don't transliterate the name from the main version. Don't use a well-known person's name or a national cliché.
 2. **Keep the character's gender** where you can, so the story stays the same.
 3. **Change the grammar with the name.** Reread every sentence about the person: gender of verbs, adjectives and pronouns, case endings, the form used to call someone, articles or honorifics that go with names. Don't swap the name by search and replace.
-4. **One name per version.** It is the same in the text, images, alt text and posts of that language. Record the names by language in the appendix.
+4. **One name per version.** It is the same in the text, images, alt text and posts of that language. Record the names by language in the appendix, and on the [site-wide list](WRITING.md#story) of names and jokes already used.
 5. **Real names stay.** Authors, sources, quoted people, companies and a client's case told with consent keep their names, spelled the way local texts spell them. A name already changed to hide a person can be localized, and the text still says it was changed.
 
 | Main version | Polish | Spanish (Mexico) | What changes around the name |

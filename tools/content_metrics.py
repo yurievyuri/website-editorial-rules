@@ -146,14 +146,23 @@ def check_facts(rows, load):
 # Traces a chat interface leaves in pasted text. They do not depend on the article's language.
 LEFTOVERS = re.compile(r"oaicite|contentReference|turn\d+(?:search|view|news|fetch)\d+|utm_source=(?:chatgpt\.com|openai)"
                        r"|\[oai_citation|\[cite(?:_start|:\s*\d)|INSERT_[A-Z_]*(?:URL|HERE)[A-Z_]*|grok_card")
+# Words that make a claim stronger than most sources allow. A hint for the editor, never a ban:
+# "never" is right when the source says "never". Italian and English only, add a language as needed.
+STRONG = re.compile(r"(?<!\w)(?:il modo più sicuro|con certezza|sempre|mai|solo|basta"
+                    r"|the safest|always|never|only|just)(?!\w)", re.I)
 SENTENCE_END = re.compile(r"(?<=[.!?\u2026])\s+|(?<=[\u3002\uff01\uff1f])")
 
 
 def tells(text):
-    """Chat leftovers, bold habits and sentence pace. Counts for an editor, not a verdict on authorship."""
+    """Chat leftovers, strong words, bold habits and sentence pace. Counts for an editor, not a verdict on authorship."""
     body = re.sub(r"^```.*?^```[ \t]*$", "", text, flags=re.M | re.S)
     problems = [{"line": n, "found": m.group()} for n, line in enumerate(text.splitlines(), 1)
                 for m in LEFTOVERS.finditer(line)]
+    strong, fenced = [], False
+    for n, line in enumerate(text.splitlines(), 1):
+        fenced ^= bool(re.match(r"```", line))
+        if not fenced and not line.startswith("```"):
+            strong += [{"line": n, "found": m.group()} for m in STRONG.finditer(re.sub(r"\]\([^)]*\)", "]", line))]
     lengths = []
     for line in body.splitlines():  # headings, tables and lists have their own pace
         if re.match(r"\s*(?:#|\||[-*+]\s|\d+[.)]\s|$)", line):
@@ -166,6 +175,7 @@ def tells(text):
     ordered = sorted(lengths)
     return {
         "problems": problems,
+        "strong_words": strong,
         "bold_spans": len(re.findall(r"\*\*[^*\n]+\*\*", body)),
         "bold_label_list_items": len(re.findall(r"^\s*(?:[-*+]|\d+[.)])\s+\*\*[^*\n]+\*\*", body, flags=re.M)),
         "sentences": {"count": len(lengths),
@@ -307,7 +317,7 @@ def main(argv=None):
     p.add_argument("second")
     p.add_argument("--decimal", nargs=2, default=[".", "."], metavar=("FIRST", "SECOND"))
 
-    p = sub.add_parser("tells", help="chat leftovers, bold habits and sentence pace of one text")
+    p = sub.add_parser("tells", help="chat leftovers, strong words, bold habits and sentence pace of one text")
     p.add_argument("file")
 
     p = sub.add_parser("breakeven", help="visits that pay back an article")

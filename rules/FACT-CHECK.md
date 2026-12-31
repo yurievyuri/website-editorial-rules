@@ -74,6 +74,8 @@ For health, money, law and safety.
 ### When the basis is weaker than the conclusion
 
 - Keep separate IDs for a measurement and for the advice that follows from it. For the advice, record a source that deals with the action, period and audience themselves. If there is only indirect data, name the gap and update the status of Q04.
+- A check that proves something only when it succeeds must say so. "It defrosts, so it is heated" is valid. "It doesn't defrost, so it isn't heated" is not, if the part can be broken. State both outcomes next to each other, and name what the reader should do when the result is negative.
+- If the source describes one model, product or case, the text says so and doesn't turn it into a general rule. Write "in the example", "on most cars" or name the model. A scene from the article stays a scene in a post, not a rule.
 - "Editorial opinion" explains authorship. It doesn't fill a gap in the evidence. Until a specialist decides, leave out the disputed clearance, threshold or procedure. Don't postpone fixing dangerous text to the next release.
 - For each figure, note who saw the original and on which page, in which table or paragraph. If the reviewer couldn't reproduce the check, keep the first checker's result separately.
 - Before giving advice, test the worst plausible case. If a dangerous condition is easily mistaken for an ordinary complaint, put the warning signs and a suitable local source before the everyday tips.

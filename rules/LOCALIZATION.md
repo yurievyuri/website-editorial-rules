@@ -19,6 +19,8 @@ Keep a dependency map next to each version. The example below is hypothetical.
 
 When a claim changes, raise its version, find every row with that ID, mark them "Check needed" and reopen Q14 for those materials. Don't release affected versions with a critical error. In published ones, fix or remove the dangerous fragment at once. After checking each place, record the version, date and checker. Any edit affects every version with that ID, whatever the language or channel, scheduled [posts](SOCIAL-POSTS.md#when-a-fact-changes) included. For example, the general es version also depends on the Mexican price if it mentions it. Recalculate all derived values.
 
+Conditions that repeat across pages, such as the right of withdrawal, return costs and the legal guarantee, get one approved wording per language with its claim ID and source. Pages and posts use it word for word, or shorten it without dropping a condition. When the wording changes, follow [When a fact changes](SOCIAL-POSTS.md#when-a-fact-changes) for every copy.
+
 ## Without a native speaker
 
 Compare terms and typical questions with two independently written local texts. Check the form of address, dates, numbers, currency, units and local availability of the product. Separately, retell the key limitations in your working language and compare them with the register. Record what changed from the main version and why. For Japanese, check the level of politeness and local writing of names. For German, check the variety of the language and the form of address. For Spanish, check the country, vocabulary and form of address. Note that no native speaker was involved. A check of meaning doesn't replace specialist review.
@@ -127,7 +129,7 @@ Once for each pair of language and country. Spanish for Spain and Spanish for Me
 
 ### Language cards
 
-One card per language on this pattern: what gets in the way, before, after. Two are ready.
+One card per language on this pattern: what gets in the way, before, after. Two are ready, and a short Italian one is started.
 
 **English**
 
@@ -150,3 +152,11 @@ One card per language on this pattern: what gets in the way, before, after. Two 
 | Nobody is responsible | Сроки обсуждаются индивидуально | Назовём срок, когда увидим задание |
 
 Don't confuse a scientific caveat with fog: "in an experiment with 12 participants" is more exact than "may affect".
+
+**Italian**, short. No native speaker has read it, and it holds only what reviewers flagged in real drafts.
+
+| What gets in the way | Before | After |
+|---|---|---|
+| Singular where the plural is needed | segui l'istruzione della tua auto | segui le istruzioni della tua auto |
+
+Also flagged as calques or unnatural wording, with no checked replacement yet: "prendi lo stesso riscaldamento che hai", "assistenza al mantenimento della corsia", "sbrina", "Che lo specchietto è riscaldato lo capisci…". Ask a native speaker for the usual wording before adding a row for each.
